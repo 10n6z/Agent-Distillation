@@ -1,0 +1,119 @@
+{
+  "dataset": "codeparrot/apps",
+  "revision": "21e74ddf8de1a21436da12e3e653065c5213e9d1",
+  "split": "test",
+  "seed": 42,
+  "pool_size": 5000,
+  "filter": "input_output parses, non-empty inputs, len(inputs)==len(outputs)",
+  "problems": [
+    {
+      "dir": "test_0204",
+      "problem_id": 204,
+      "difficulty": "interview",
+      "call_based": false
+    },
+    {
+      "dir": "test_0712",
+      "problem_id": 712,
+      "difficulty": "interview",
+      "call_based": false
+    },
+    {
+      "dir": "test_0839",
+      "problem_id": 839,
+      "difficulty": "interview",
+      "call_based": false
+    },
+    {
+      "dir": "test_0912",
+      "problem_id": 912,
+      "difficulty": "interview",
+      "call_based": false
+    },
+    {
+      "dir": "test_1143",
+      "problem_id": 1143,
+      "difficulty": "interview",
+      "call_based": false
+    },
+    {
+      "dir": "test_1828",
+      "problem_id": 1828,
+      "difficulty": "interview",
+      "call_based": false
+    },
+    {
+      "dir": "test_2006",
+      "problem_id": 2006,
+      "difficulty": "interview",
+      "call_based": false
+    },
+    {
+      "dir": "test_2253",
+      "problem_id": 2253,
+      "difficulty": "interview",
+      "call_based": false
+    },
+    {
+      "dir": "test_4467",
+      "problem_id": 4467,
+      "difficulty": "introductory",
+      "call_based": false
+    },
+    {
+      "dir": "test_4837",
+      "problem_id": 4837,
+      "difficulty": "introductory",
+      "call_based": false
+    }
+  ],
+  "additional_batches": [
+    {
+      "seed": 43,
+      "pool_size": 4952,
+      "reason": "replace 912, 1828, 2006, 2253, 4467: OpenCode server restarted mid-session",
+      "filter": "input_output parses, non-empty inputs, len(inputs)==len(outputs), no fn_name, not already selected",
+      "problems": [
+        {
+          "dir": "test_0316",
+          "problem_id": 316,
+          "difficulty": "interview"
+        },
+        {
+          "dir": "test_1184",
+          "problem_id": 1184,
+          "difficulty": "interview"
+        },
+        {
+          "dir": "test_2352",
+          "problem_id": 2352,
+          "difficulty": "interview"
+        },
+        {
+          "dir": "test_3825",
+          "problem_id": 3825,
+          "difficulty": "competition"
+        }
+      ],
+      "dropped": [
+        {
+          "problem_id": 3066,
+          "reason": "special judge (output any valid answer), no reference solutions; exact-match grading invalid"
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "pool_size": 4948,
+      "reason": "replace 3066 (special judge)",
+      "filter": "input_output parses, non-empty inputs, len(inputs)==len(outputs), no fn_name, not already selected",
+      "problems": [
+        {
+          "dir": "test_3385",
+          "problem_id": 3385,
+          "difficulty": "competition"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+You are an expert competitive programmer.
+
+-----Task-----
+
+{question}
+
+-----Rules-----
+
+Write a correct and efficient Python 3 solution to ./solution.py in the current directory.
+The solution MUST read from stdin and write to stdout. No extra output.
+Use only the Python standard library.
+Before finishing, run solution.py with bash on every sample input above and compare with the expected output. Fix it if any sample fails.
+Work only in the current directory. Do not read parent or other directories. Do not access the internet.
+Stop once all samples pass.
