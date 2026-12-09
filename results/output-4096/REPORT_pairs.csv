@@ -1,0 +1,8 @@
+A,B,Both,Only A,Only B,Neither,A - B,McNemar p
+qa,baseline,13,23,8,456,+3.0 pts,0.011
+r,baseline,11,42,10,437,+6.4 pts,9.1e-06
+t,baseline,15,22,6,457,+3.2 pts,0.0037
+qa,teacher,36,0,386,78,-77.2 pts,1.3e-116
+r,teacher,53,0,369,78,-73.8 pts,1.7e-111
+t,teacher,37,0,385,78,-77.0 pts,2.5e-116
+baseline,teacher,21,0,401,78,-80.2 pts,3.9e-121

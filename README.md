@@ -188,3 +188,82 @@ a problem where a model call was cut at the output limit.
 `server-0.log`, `chain.log`. `REPORT.md` (tables also as `REPORT_runs.csv` and `REPORT_pairs.csv`) has the per-run table and the paired comparisons (each student vs baseline
 and vs teacher, baseline vs teacher, exact McNemar test). `smoke/first-design/` keeps the smoke results of an
 earlier design (plain-chat runs for the QA and R formats), dropped the same day.
+
+## Results (2026-12-09)
+
+500 APPS test problems (167 introductory, 167 interview, 166 competition), every model inside opencode, temperature
+0, seed 42, one attempt, at most 30 model calls per session. Output limit per model call: 8,192 tokens for the Qwen
+models, none for the teacher. A problem is resolved when `solution.py` passes every hidden test. Full tables:
+`results/REPORT.md` (also `REPORT_runs.csv`, `REPORT_pairs.csv`).
+
+Resolved, of 500 (teacher gpt-oss-120b: 422, 84.4%):
+
+| Family | Baseline | QA | R | T |
+|---|---|---|---|---|
+| Qwen3-1.7B | 21 (4.2%) | 36 (7.2%) | 62 (12.4%) | 37 (7.4%) |
+| Qwen2.5-Coder-1.5B | 16 (3.2%) | 15 (3.0%) | 9 (1.8%) | 0 (0.0%) |
+| Qwen2.5-Coder-3B | 41 (8.2%) | 40 (8.0%) | 36 (7.2%) | 4 (0.8%) |
+| Qwen2.5-Coder-7B | 71 (14.2%) | 54 (10.8%) | 60 (12.0%) | 1 (0.2%) |
+
+Each student against the untuned baseline of its own model and size, on the same problems (exact McNemar test):
+
+| Family | QA | R | T |
+|---|---|---|---|
+| Qwen3-1.7B | +3.0 pts, p=0.011 | +8.2 pts, p=2.3e-09 | +3.2 pts, p=0.0037 |
+| Qwen2.5-Coder-1.5B | -0.2 pts, p=1 | -1.4 pts, p=0.14 | -3.2 pts, p=3.1e-05 |
+| Qwen2.5-Coder-3B | -0.2 pts, p=1 | -1.0 pts, p=0.55 | -7.4 pts, p=1.5e-10 |
+| Qwen2.5-Coder-7B | -3.4 pts, p=0.019 | -2.2 pts, p=0.14 | -14.0 pts, p=1.7e-21 |
+
+**Findings**
+
+- Distillation improved Qwen3-1.7B (all three students, each significant) and did not improve Qwen2.5-Coder at any
+  size. The Coder QA and R students are level with their baseline at 1.5B and 3B; at 7B the QA student is
+  significantly worse. The untuned Qwen2.5-Coder-7B is the best small model in the test.
+- Every student is 70 to 84 points below the teacher, and no model resolves a problem the teacher misses.
+- The Qwen2.5-Coder trajectory students cannot emit a tool call (see "Known before the run" above), so their
+  answers are taken from chat, where the call appears as JSON text. Their scores measure that fault, not what the
+  models learned.
+- Many solutions parse plain-text input as JSON and crash. The evaluation prompt has a rule for function-style
+  tasks ("read each argument as one JSON value per line"), but only 2 of the 500 problems are function-style. In
+  the teacher's training answers 1,274 of 2,531 use `json.load(s)`. Solutions to the 498 plain-input problems that
+  call `json.load(s)`:
+
+  | Family | Baseline | QA | R |
+  |---|---|---|---|
+  | Qwen3-1.7B | 0 | 97 | 56 |
+  | Qwen2.5-Coder-1.5B | 81 | 276 | 213 |
+  | Qwen2.5-Coder-3B | 55 | 25 | 95 |
+  | Qwen2.5-Coder-7B | 1 | 36 | 23 |
+
+  This accounts for much of the Coder-1.5B result, not for the 7B drop: of the 32 problems the 7B baseline resolves
+  and the 7B QA student loses, 25 fail with a wrong answer and only 4 of the lost solutions parse JSON.
+- The reasoning students often run into the output limit: 184 (Qwen3) and 280 / 192 / 186 (Coder 1.5B / 3B / 7B)
+  of 500 problems had a model call cut at 8,192 tokens. Raising the limit from 4,096 to 8,192 moved Qwen3 R from
+  53 to 62 resolved; Qwen3 T (37) and the Qwen3 baseline (21) did not change (`results/output-4096/`).
+
+**Limits of these results**
+
+- One run per model, fixed seed. Differences of one or two points are within noise.
+- Every run uses one harness: the trajectory student's system prompt, plan 1's user message and the tool list.
+  The QA and R students were trained with their own system and user prompts and without tools, so they are measured
+  off their training prompt.
+- The cause of the missing gain on Qwen2.5-Coder is not isolated. The two families differ in base model, size and
+  the way reasoning is written (a think block for Qwen3, plain text for Qwen2.5-Coder).
+- The teacher never ran its code: its trajectories are one or two `write`/`edit` calls and a success message.
+
+**Files in `results/`**
+
+```
+REPORT.md, REPORT_runs.csv, REPORT_pairs.csv   the report over all 17 runs
+selection.json                                 the 500 problems and how they were drawn
+<run>/experiment_config.json                   settings of the run
+<run>/progress.log                             one line per session
+<run>/dataset.json.gz                          one record per problem, with the session
+<run>/evaluation_results.json.gz               per-test grading of every solution.py
+<run>/solutions.tar.gz                         the graded solution.py files
+output-4096/                                   first chain: Qwen3 r, t, baseline at 4,096 output tokens, and its report
+```
+
+In `dataset.json` the `solution` field is the APPS reference solution; the model's code is in `solutions.tar.gz`,
+and `metadata.teacher_model` names the evaluated model. Raw sessions, workspaces, server logs and the problem files
+are not in the repository; `prepare_problems.py` and `sample_test.py` rebuild the problems from APPS.

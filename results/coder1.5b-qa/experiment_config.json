@@ -1,0 +1,6137 @@
+{
+  "problems": {
+    "source": "/gpt-lab/long/apps-eval/raw/test",
+    "dir": "/gpt-lab/long/apps-eval/problems",
+    "count": 500,
+    "skipped": [
+      {
+        "problem_id": 13,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 28,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 43,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 74,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 75,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 100,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 110,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 134,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 161,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 221,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 239,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 249,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 265,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 276,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 280,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 296,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 297,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 364,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 370,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 381,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 386,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 388,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 391,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 410,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 414,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 422,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 426,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 445,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 455,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 500,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 517,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 531,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 581,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 583,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 591,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 621,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 633,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 647,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 661,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 680,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 691,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 704,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 708,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 713,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 748,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 794,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 836,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 850,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 865,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 866,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 875,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 888,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 914,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 929,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 938,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 939,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 944,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 962,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 964,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 988,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 992,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 998,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1025,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1047,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1062,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1068,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1075,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1077,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1083,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1097,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1122,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1143,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1159,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1163,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1167,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1186,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1199,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1201,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1204,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1205,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1233,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1249,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1259,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1262,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1302,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1348,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1378,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1397,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1398,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1406,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1412,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1418,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1467,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1469,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1471,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1476,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1482,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1485,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1496,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1501,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1514,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1546,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1552,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1556,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1588,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1595,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1597,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1602,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1610,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1616,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1647,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1662,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1664,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1665,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1699,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1714,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1717,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1730,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1734,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1740,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1753,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1774,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1782,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1793,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1832,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1846,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1865,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1894,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1908,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1917,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1928,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1945,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1952,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1959,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1971,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 1975,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2016,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2022,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2035,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2036,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2038,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2053,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2065,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2077,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2096,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2108,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2114,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2118,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2129,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2130,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2136,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2138,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2147,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2161,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2179,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2193,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2213,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2216,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2218,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2232,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2283,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2309,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2348,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2370,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2393,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2394,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2395,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2404,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2415,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2432,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2439,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2461,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2492,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2504,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2507,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2512,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2544,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2547,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2581,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2591,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2598,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2640,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2641,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2643,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2644,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2646,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2664,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2687,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2695,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2709,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2710,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2711,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2712,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2713,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2715,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2716,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2717,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2718,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2719,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2720,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2721,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2722,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2723,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2724,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2725,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2726,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2727,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2728,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2729,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2730,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2731,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2732,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2733,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2734,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2735,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2736,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2737,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2738,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2739,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2740,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2741,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2742,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2743,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2745,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2746,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2747,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2748,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2749,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2750,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2751,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2752,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2753,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2754,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2755,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2756,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2757,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2758,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2759,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2760,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2761,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2762,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2763,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2764,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2765,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2766,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2767,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2768,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2769,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2770,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2771,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2772,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2773,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2774,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2775,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2776,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2777,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2778,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2779,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2780,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2781,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2782,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2783,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2784,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2785,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2786,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2787,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2788,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2789,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2790,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2791,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2792,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2793,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2794,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2795,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2796,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2797,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2798,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2799,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2800,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2801,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2802,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2803,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2804,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2805,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2806,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2807,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2808,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2809,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2810,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2811,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2812,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2813,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2814,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2815,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2816,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2817,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2818,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2819,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2820,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2821,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2822,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2823,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2824,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2825,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2826,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2827,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2828,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2829,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2830,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2831,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2832,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2833,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2834,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2835,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2836,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2837,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2838,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2839,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2840,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2841,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2842,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2843,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2844,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2845,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2846,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2847,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2848,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2849,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2850,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2851,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2852,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2853,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2854,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2855,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2856,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2857,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2858,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2859,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2860,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2861,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2862,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2863,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2864,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2865,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2866,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2867,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2868,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2869,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2870,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2871,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2872,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2873,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2874,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2875,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2876,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2877,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2878,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2879,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2880,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2881,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2882,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2883,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2884,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2885,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2886,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2887,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2888,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 2889,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2890,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2891,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2892,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2893,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2894,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2895,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2896,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2897,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2898,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2899,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2900,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2901,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2902,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2903,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2904,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2905,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2906,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2907,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2908,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2909,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2910,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2911,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2912,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2913,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2914,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2915,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2916,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2917,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2918,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2919,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2920,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2921,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2922,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2923,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2924,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2925,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2926,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2927,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2928,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2929,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2930,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2931,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2932,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2933,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2934,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2935,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2936,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2937,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2938,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2939,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2940,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2941,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2942,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2943,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2944,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2945,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2946,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2947,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2948,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2949,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2950,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2951,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2952,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2953,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2954,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2955,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2956,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2957,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2958,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2959,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2960,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2961,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2962,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2963,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2964,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2965,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2966,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2967,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2968,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2969,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2970,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2971,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2972,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2973,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2974,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2975,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2976,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2977,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2978,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2979,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2980,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2981,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2982,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2983,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2984,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2985,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2986,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2987,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2988,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2989,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2990,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2991,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2992,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2993,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2994,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2995,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2996,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2997,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2998,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 2999,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3000,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3001,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3002,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3003,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3004,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3005,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3006,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3007,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3008,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3009,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3010,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3011,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3012,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3013,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3014,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3015,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3016,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3017,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3018,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3019,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3020,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3021,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3022,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3023,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3024,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3025,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3026,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3027,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3028,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3029,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3030,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3031,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3032,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3033,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3034,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3035,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3036,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3037,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3038,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3039,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3040,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3041,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3042,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3043,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3044,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3045,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3046,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3047,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3048,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3049,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3050,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3051,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3052,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3053,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3054,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3055,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3056,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3057,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3058,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3059,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3060,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3061,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3062,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3063,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3064,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3065,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3066,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3067,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3068,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3069,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3070,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3071,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3072,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3073,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3074,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3075,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3076,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3077,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3078,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3079,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3080,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3081,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3082,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3083,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3084,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3085,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3086,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3087,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3088,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3089,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3090,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3091,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3092,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3093,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3094,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3095,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3096,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3097,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3098,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3099,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3100,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3101,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3102,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3103,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3104,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3105,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3106,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3107,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3108,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3109,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3110,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3111,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3112,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3113,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3114,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3115,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3116,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3117,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3118,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3119,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3120,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3121,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3122,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3123,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3124,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3125,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3126,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3127,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3128,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3129,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3130,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3131,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3132,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3133,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3134,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3135,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3136,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3137,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3138,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3139,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3140,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3141,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3142,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3143,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3144,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3145,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3146,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3147,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3148,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3149,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3150,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3151,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3152,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3153,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3154,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3155,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3156,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3157,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3158,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3159,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3160,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3161,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3162,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3163,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3164,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3165,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3166,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3167,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3168,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3169,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3170,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3171,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3172,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3173,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3174,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3175,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3176,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3177,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3178,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3179,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3180,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3181,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3182,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3183,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3184,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3185,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3186,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3187,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3188,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3189,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3190,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3191,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3192,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3193,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3194,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3195,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3196,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3197,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3198,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3199,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3200,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3201,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3202,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3203,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3204,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3205,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3206,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3207,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3208,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3209,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3210,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3211,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3212,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3213,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3214,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3215,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3216,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3217,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3218,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3219,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3220,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3221,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3222,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3223,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3224,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3225,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3226,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3227,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3228,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3229,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3230,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3231,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3232,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3233,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3234,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3235,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3236,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3237,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3238,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3239,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3240,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3241,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3242,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3243,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3244,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3245,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3246,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3247,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3248,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3249,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3250,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3251,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3252,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3253,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3254,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3255,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3256,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3257,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3258,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3259,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3260,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3261,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3262,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3263,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3264,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3265,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3266,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3267,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3268,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3269,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3270,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3271,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3272,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3273,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3274,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3275,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3276,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3277,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3278,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3279,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3280,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3281,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3282,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3283,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3284,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3285,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3286,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3287,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3288,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3289,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3290,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3291,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3292,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3293,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3294,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3295,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3296,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3297,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3298,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3299,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3300,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3301,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3302,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3303,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3304,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3305,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3306,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3307,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3308,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3309,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3310,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3311,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3312,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3313,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3314,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3315,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3316,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3317,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3318,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3319,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3320,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3321,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3322,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3323,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3324,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3325,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3326,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3327,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3328,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3329,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3330,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3331,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3332,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3333,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3334,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3335,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3336,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3337,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3338,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3339,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3340,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3341,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3342,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3343,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3344,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3345,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3346,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3347,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3348,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3349,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3350,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3351,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3352,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3353,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3354,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3355,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3356,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3357,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3358,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3359,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3360,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3361,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3362,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3363,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3364,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3365,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3366,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3367,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3368,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3369,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3370,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3371,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3372,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3373,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3374,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3375,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3376,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3377,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3378,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3379,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3380,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3381,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3382,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3383,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3384,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3385,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3386,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3387,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3388,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3389,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3390,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3391,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3392,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3393,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3394,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3395,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3396,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3397,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3398,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3399,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3400,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3401,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3402,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3403,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3404,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3405,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3406,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3407,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3408,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3409,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3410,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3411,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3412,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3413,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3414,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3415,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3416,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3417,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3418,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3419,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3420,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3421,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3422,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3423,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3424,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3425,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3426,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3427,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3428,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3429,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3430,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3431,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3432,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3433,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3434,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3435,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3436,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3437,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3438,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3439,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3440,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3441,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3442,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3443,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3444,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3445,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3446,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3447,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3448,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3449,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3450,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3451,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3452,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3453,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3454,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3455,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3456,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3457,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3458,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3459,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3460,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3461,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3462,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3463,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3464,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3465,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3466,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3467,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3468,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3469,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3470,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3471,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3472,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3473,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3474,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3475,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3476,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3477,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3478,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3479,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3480,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3481,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3482,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3483,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3484,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3485,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3486,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3487,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3488,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3489,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3490,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3491,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3492,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3493,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3494,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3495,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3496,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3497,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3498,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3499,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3500,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3501,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3502,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3503,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3504,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3505,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3506,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3507,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3508,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3509,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3510,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3511,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3512,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3513,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3514,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3515,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3516,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3517,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3518,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3519,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3520,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3521,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3522,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3523,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3524,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3525,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3526,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3527,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3528,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3529,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3530,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3531,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3532,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3533,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3534,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3535,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3536,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3537,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3538,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3539,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3540,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3541,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3542,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3543,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3544,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3545,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3546,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3547,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3548,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3549,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3550,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3551,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3552,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3553,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3554,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3555,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3556,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3557,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3558,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3559,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3560,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3561,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3562,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3563,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3564,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3565,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3566,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3567,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3568,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3569,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3570,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3571,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3572,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3573,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3574,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3575,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3576,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3577,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3578,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3579,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3580,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3581,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3582,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3583,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3584,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3585,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3586,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3587,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3588,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3589,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3590,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3591,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3592,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3593,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3594,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3595,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3596,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3597,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3598,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3599,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3600,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3601,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3602,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3603,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3604,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3605,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3606,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3607,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3608,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3609,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3610,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3611,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3612,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3613,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3614,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3615,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3616,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3617,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3618,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3619,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3620,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3621,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3622,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3623,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3624,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3625,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3626,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3627,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3628,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3629,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3630,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3631,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3632,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3633,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3634,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3635,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3636,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3637,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3638,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3639,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3640,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3641,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3642,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3643,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3644,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3645,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3646,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3647,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3648,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3649,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3650,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3651,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3652,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3653,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3654,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3655,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3656,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3657,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3658,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3659,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3660,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3661,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3662,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3663,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3664,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3665,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3666,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3667,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3668,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3669,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3670,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3671,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3672,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3673,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3674,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3675,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3676,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3677,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3678,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3679,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3680,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3681,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3682,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3683,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3684,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3685,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3686,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3687,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3688,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3696,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3704,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3706,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3729,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3739,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 3741,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3744,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3755,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3760,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3778,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3785,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3787,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3793,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3794,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3796,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3797,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3810,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3811,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3812,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3814,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3845,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3852,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3865,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3866,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3873,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3878,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3887,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3895,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3905,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3912,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3916,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3927,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3943,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3944,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3950,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3951,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3958,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3963,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3968,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3988,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3989,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 3997,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4000,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4007,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4019,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4038,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4043,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4050,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4078,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4080,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4101,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4120,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4158,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4208,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4209,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4248,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4250,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4251,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4282,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4322,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4374,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4377,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4378,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4379,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4411,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4415,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4433,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4447,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4457,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4520,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4631,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4645,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4669,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4725,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4726,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4727,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4728,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4729,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4730,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4731,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4732,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4733,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4734,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4735,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4736,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4737,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4738,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4739,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4740,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4741,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4742,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4743,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4744,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4745,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4746,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4747,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4748,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4749,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4750,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4751,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4752,
+        "reason": "no reference passes the grader"
+      },
+      {
+        "problem_id": 4753,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4754,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4755,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4756,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4757,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4758,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4759,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4760,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4761,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4762,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4763,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4764,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4765,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4766,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4767,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4768,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4769,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4770,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4771,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4772,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4773,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4774,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4775,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4776,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4777,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4778,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4779,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4780,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4781,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4782,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4783,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4784,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4785,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4786,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4787,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4788,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4789,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4790,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4791,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4792,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4793,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4794,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4795,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4796,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4797,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4798,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4799,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4800,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4801,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4802,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4803,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4804,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4805,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4806,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4807,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4808,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4809,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4810,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4811,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4812,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4813,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4814,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4815,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4816,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4817,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4818,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4819,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4820,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4821,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4822,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4823,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4824,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4825,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4826,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4827,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4828,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4829,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4830,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4831,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4832,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4833,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4834,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4835,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4836,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4837,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4838,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4839,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4840,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4841,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4842,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4843,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4844,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4845,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4846,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4847,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4848,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4849,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4850,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4851,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4852,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4853,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4854,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4855,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4856,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4857,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4858,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4859,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4860,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4861,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4862,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4863,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4864,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4865,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4866,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4867,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4868,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4869,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4870,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4871,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4872,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4873,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4874,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4875,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4876,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4877,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4878,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4879,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4880,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4881,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4882,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4883,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4884,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4885,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4886,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4887,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4888,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4889,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4890,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4891,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4892,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4893,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4894,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4895,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4896,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4897,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4898,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4899,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4900,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4901,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4902,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4903,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4904,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4905,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4906,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4907,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4908,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4909,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4910,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4911,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4912,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4913,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4914,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4915,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4916,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4917,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4918,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4919,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4920,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4921,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4922,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4923,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4924,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4925,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4926,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4927,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4928,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4929,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4930,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4931,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4932,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4933,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4934,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4935,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4936,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4937,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4938,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4939,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4940,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4941,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4942,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4943,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4944,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4945,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4946,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4947,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4948,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4949,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4950,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4951,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4952,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4953,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4954,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4955,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4956,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4957,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4958,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4959,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4960,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4961,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4962,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4963,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4964,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4965,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4966,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4967,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4968,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4969,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4970,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4971,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4972,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4973,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4974,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4975,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4976,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4977,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4978,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4979,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4980,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4981,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4982,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4983,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4984,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4985,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4986,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4987,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4988,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4989,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4990,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4991,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4992,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4993,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4994,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4995,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4996,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4997,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4998,
+        "reason": "no reference solution"
+      },
+      {
+        "problem_id": 4999,
+        "reason": "no reference solution"
+      }
+    ]
+  },
+  "model": {
+    "opencode_model": "ollama/Qwen2.5-Coder-1.5B-distilled-gptoss120B-QA",
+    "ollama_model": "Qwen2.5-Coder-1.5B-distilled-gptoss120B-QA",
+    "modelfile": "FROM /gpt-lab/aidul/agent-distillation/ollama_models/blobs/sha256-2ecd74520e3c11d0a0d988e183a95003741e2ae54133438414951eccf5e82cfa\nPARAMETER num_ctx 16384\nPARAMETER num_predict 8192\nPARAMETER temperature 0\nPARAMETER seed 42\n",
+    "reasoning_effort": null,
+    "context": 16384,
+    "max_output_tokens_sent": null
+  },
+  "harness": {
+    "opencode_version": "opencode v2.3.2",
+    "mode": "1 Ollama server, 1 slot, one problem at a time",
+    "workspace_config": {
+      "$schema": "https://opencode.ai/config.json",
+      "permission": {
+        "*": "deny",
+        "edit": "allow",
+        "external_directory": "deny"
+      },
+      "plugin": [
+        "/home/long/apps-train/scripts/opencode-plugin/capture-tool-schemas"
+      ],
+      "agent": {
+        "build": {
+          "steps": 30
+        }
+      }
+    },
+    "plugin": "scripts/opencode-plugin/capture-tool-schemas",
+    "system_prompt": "You are a coding agent. Solve the programming task in the current directory. Use only the supplied tools. Create or edit ./solution.py. The program must read stdin and write stdout; no extra output.",
+    "pinned_date": "Fri Nov 27 2026"
+  },
+  "servers": {
+    "ollama": "ollama version is 0.40.4",
+    "slots_per_server": 1,
+    "gpu_groups": [
+      {
+        "gpus": "0",
+        "numa_node": 0
+      }
+    ],
+    "env": {
+      "OLLAMA_VULKAN": "0",
+      "CUDA_VISIBLE_DEVICES": "per group",
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "f16",
+      "OLLAMA_SCHED_SPREAD": "1"
+    },
+    "backend": "CUDA (forced)"
+  },
+  "prompt_template": "You are an expert competitive programmer.\n\n-----Task-----\n\n{question}\n\n-----Rules-----\n\nWrite a correct and efficient Python 3 solution to ./solution.py in the current directory.\nsolution.py is run as a program: it MUST read the input from stdin and write the answer to stdout. No extra output.\nIf the task describes a function instead of an input format, read each argument as one JSON value per line from stdin, in the order the function takes them, and print the return value as JSON.\nUse only the Python standard library.\nWork only in the current directory. Do not read parent or other directories. Do not access the internet.\n",
+  "evaluation": {
+    "run": "coder1.5b-qa",
+    "thinking": null,
+    "store": "/gpt-lab/long/apps-eval/ollama-models",
+    "harness": "opencode, system prompt replaced by the trajectory student's training one through the capture plugin",
+    "solution": "solution.py written by a tool call; if the session wrote none, the code of the last non-empty chat reply (last fenced Python block, else the whole reply)"
+  },
+  "workspaces": "/gpt-lab/long/apps-eval/coder1.5b-qa/workspaces",
+  "runs": {
+    "attempts": 1,
+    "time_limit": null,
+    "retries": null
+  },
+  "grader": {
+    "script": "scripts/evaluate.py",
+    "timeout_s": 4.0,
+    "memory_mb": 2048
+  }
+}

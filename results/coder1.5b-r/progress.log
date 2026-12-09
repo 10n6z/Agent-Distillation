@@ -1,0 +1,501 @@
+2026-12-07T23:56:23.068233+00:00 1/500 test_0008 server=0 239.09s rc=1 session=ses_dad13c112ffealxxM0fwcR4AOr solution=True out_tokens=32768 CAP CHAT
+2026-12-08T00:00:04.786542+00:00 2/500 test_0031 server=0 221.29s rc=1 session=ses_dad101931ffekWn86ZabRsAjyw solution=True out_tokens=32768 CAP CHAT
+2026-12-08T00:00:44.431281+00:00 3/500 test_0034 server=0 39.22s rc=0 session=ses_dad0cb793ffeW87RaMmDBX6C4l solution=True out_tokens=5951 CHAT
+2026-12-08T00:01:01.210443+00:00 4/500 test_0040 server=0 16.35s rc=0 session=ses_dad0c1ca0ffeY0E62B567g06eY solution=True out_tokens=2353 CHAT
+2026-12-08T00:04:42.938796+00:00 5/500 test_0063 server=0 221.19s rc=1 session=ses_dad0bdb1dffewbiEP7MkE037Y8 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T00:05:20.545270+00:00 6/500 test_0091 server=0 37.18s rc=0 session=ses_dad087890ffe7vp9cQZxhYo0gF solution=True out_tokens=5434 CHAT
+2026-12-08T00:05:26.424658+00:00 7/500 test_0136 server=0 5.46s rc=0 session=ses_dad07e615ffeJZP8HTbjlTcdgx solution=True out_tokens=571 CHAT
+2026-12-08T00:05:31.831499+00:00 8/500 test_0171 server=0 4.99s rc=0 session=ses_dad07cf35ffecG4yBjGpw2HqyS solution=True out_tokens=504 CHAT
+2026-12-08T00:08:33.121355+00:00 9/500 test_0214 server=0 180.94s rc=1 session=ses_dad07ba01ffeD6bX7aIBiSZi0K solution=True out_tokens=26708 CAP CHAT
+2026-12-08T00:11:22.546294+00:00 10/500 test_0216 server=0 169.0s rc=1 session=ses_dad04f651ffeWagZLEpu8uenSa solution=True out_tokens=24998 CAP CHAT
+2026-12-08T00:15:02.843443+00:00 11/500 test_0231 server=0 219.98s rc=1 session=ses_dad025fdeffe3oancgv46Wx4eb solution=True out_tokens=32768 CAP CHAT
+2026-12-08T00:18:43.667391+00:00 12/500 test_0243 server=0 220.51s rc=1 session=ses_dacff03e1ffesGg6vAgZ6u4Pgn solution=True out_tokens=32768 CAP CHAT
+2026-12-08T00:20:17.793944+00:00 13/500 test_0245 server=0 93.79s rc=0 session=ses_dacfba52affeliY9oH6m7QAESg solution=True out_tokens=14200 CAP CHAT
+2026-12-08T00:23:59.104395+00:00 14/500 test_0251 server=0 220.98s rc=1 session=ses_dacfa35b4ffeMq5nxrkT8tLN5e solution=True out_tokens=32768 CAP CHAT
+2026-12-08T00:27:39.313020+00:00 15/500 test_0252 server=0 219.85s rc=1 session=ses_dacf6d520ffeAbsaV4fD5tYj85 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T00:31:23.527277+00:00 16/500 test_0253 server=0 223.66s rc=1 session=ses_dacf378deffeF1ZsArV6DEhyxN solution=True out_tokens=32735 CAP CHAT
+2026-12-08T00:35:04.225240+00:00 17/500 test_0260 server=0 220.32s rc=1 session=ses_dacf00bceffe90HgzqGuHgUIu3 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T00:35:14.644534+00:00 18/500 test_0261 server=0 10.1s rc=0 session=ses_dacecae9effekAsxEMzKtz0Nx8 solution=True out_tokens=1310 CHAT
+2026-12-08T00:37:41.979729+00:00 19/500 test_0275 server=0 146.91s rc=0 session=ses_dacec8608ffeLi9tlH9oImEfCJ solution=True out_tokens=22129 CAP CHAT
+2026-12-08T00:38:01.118984+00:00 20/500 test_0291 server=0 18.82s rc=0 session=ses_dacea467dffeucQG4UtqwCcn6M solution=True out_tokens=2773 CHAT
+2026-12-08T00:38:48.652109+00:00 21/500 test_0293 server=0 47.14s rc=0 session=ses_dace9fc12ffe91uVh4tKXSZQ93 solution=True out_tokens=7046 CHAT
+2026-12-08T00:39:27.092322+00:00 22/500 test_0295 server=0 38.12s rc=0 session=ses_dace94274ffeOHi5nQwwZz6aem solution=True out_tokens=5620 CHAT
+2026-12-08T00:43:09.317704+00:00 23/500 test_0298 server=0 221.9s rc=1 session=ses_dace8ac0affemuiptbkrca272y solution=True out_tokens=32768 CAP CHAT
+2026-12-08T00:43:38.843202+00:00 24/500 test_0307 server=0 29.21s rc=0 session=ses_dace54835ffeJM14izLPGuVoTJ solution=True out_tokens=4324 CHAT
+2026-12-08T00:44:01.859426+00:00 25/500 test_0314 server=0 22.71s rc=0 session=ses_dace4d4c2ffeXsSXtFZ0FMAT4c solution=True out_tokens=3358 CHAT
+2026-12-08T00:44:41.817523+00:00 26/500 test_0317 server=0 39.64s rc=0 session=ses_dace47ae3ffewBD95XcDdJ1ixN solution=True out_tokens=5955 CHAT
+2026-12-08T00:48:24.561508+00:00 27/500 test_0325 server=0 222.39s rc=1 session=ses_dace3dee2ffeXkuzuASk22GZ6u solution=True out_tokens=32768 CAP CHAT
+2026-12-08T00:51:12.408463+00:00 28/500 test_0345 server=0 167.48s rc=1 session=ses_dace078c9ffezCiVtND7i2BNlt solution=True out_tokens=24576 CAP CHAT
+2026-12-08T00:54:55.073288+00:00 29/500 test_0352 server=0 222.33s rc=1 session=ses_dacdde907ffeGhijkOz11Tcw30 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T00:55:10.333143+00:00 30/500 test_0405 server=0 14.93s rc=0 session=ses_dacda8337ffeE014ZBepXmLL8g solution=True out_tokens=2129 CHAT
+2026-12-08T00:58:05.024946+00:00 31/500 test_0409 server=0 174.36s rc=1 session=ses_dacda47c3ffe20fNsZIqFe2N2c solution=True out_tokens=25619 CAP CHAT
+2026-12-08T01:01:47.246732+00:00 32/500 test_0423 server=0 221.88s rc=1 session=ses_dacd79d3dffeSHB0u05ksk7q76 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T01:05:29.562252+00:00 33/500 test_0428 server=0 221.96s rc=1 session=ses_dacd43911ffed8pIAmRw0l9UUF solution=True out_tokens=32768 CAP CHAT
+2026-12-08T01:08:04.858255+00:00 34/500 test_0430 server=0 154.97s rc=0 session=ses_dacd0d4b9ffewkc2le3J9DYxzU solution=True out_tokens=23138 CAP CHAT
+2026-12-08T01:08:27.533210+00:00 35/500 test_0436 server=0 22.36s rc=0 session=ses_dacce7634ffe02Q3oLd1cHJhGG solution=True out_tokens=3296 CHAT
+2026-12-08T01:12:09.052417+00:00 36/500 test_0452 server=0 221.18s rc=1 session=ses_dacce1d97ffe9xlAy4BMzss2uS solution=True out_tokens=32768 CAP CHAT
+2026-12-08T01:16:02.525676+00:00 37/500 test_0467 server=0 233.16s rc=1 session=ses_daccabc4fffeQANGItMqCCIbil solution=True out_tokens=34496 CAP CHAT
+2026-12-08T01:19:14.197577+00:00 38/500 test_0476 server=0 191.33s rc=1 session=ses_dacc72c61ffeyb8vUteJ8qd537 solution=True out_tokens=28293 CAP CHAT
+2026-12-08T01:21:23.759984+00:00 39/500 test_0502 server=0 129.22s rc=0 session=ses_dacc43f9dffeTi6PNY2Nua1kwy solution=True out_tokens=19485 CAP CHAT
+2026-12-08T01:25:09.155494+00:00 40/500 test_0522 server=0 224.96s rc=1 session=ses_dacc24560ffe7Am5kFfSPVuKWW solution=True out_tokens=32768 CAP CHAT
+2026-12-08T01:25:22.044771+00:00 41/500 test_0526 server=0 12.48s rc=0 session=ses_dacbed4aeffei6KwRcFtwUgxbJ solution=True out_tokens=1695 CHAT
+2026-12-08T01:29:03.414788+00:00 42/500 test_0568 server=0 221.02s rc=1 session=ses_dacbea29bffeMno7FkJLBYqvUU solution=True out_tokens=32768 CAP CHAT
+2026-12-08T01:29:09.196389+00:00 43/500 test_0573 server=0 5.45s rc=0 session=ses_dacbb41f2ffemJifMNqvmx0AYA solution=True out_tokens=620 CHAT
+2026-12-08T01:29:17.345502+00:00 44/500 test_0574 server=0 7.82s rc=0 session=ses_dacbb2b27ffe500px9BuORUSPl solution=True out_tokens=937 CHAT
+2026-12-08T01:29:34.566680+00:00 45/500 test_0584 server=0 16.91s rc=0 session=ses_dacbb0b5bffea5cquCOmT8yFro solution=True out_tokens=2413 CHAT
+2026-12-08T01:33:15.870420+00:00 46/500 test_0609 server=0 220.98s rc=1 session=ses_dacbac863ffeei3lFTFEos0fMx solution=True out_tokens=32768 CAP CHAT
+2026-12-08T01:33:19.735224+00:00 47/500 test_0673 server=0 3.55s rc=0 session=ses_dacb767d1ffeNJmOjFoh5QWYAy solution=True out_tokens=296 CHAT
+2026-12-08T01:37:02.326910+00:00 48/500 test_0675 server=0 222.27s rc=1 session=ses_dacb758bbffe0DIVFK73PEDkdr solution=True out_tokens=32768 CAP CHAT
+2026-12-08T01:37:51.335251+00:00 49/500 test_0684 server=0 48.67s rc=0 session=ses_dacb3f327ffeu7Nk7HU0vBwJzP solution=True out_tokens=7252 CHAT
+2026-12-08T01:38:31.587181+00:00 50/500 test_0686 server=0 39.92s rc=0 session=ses_dacb333a1ffe3BRX21GMF39DqK solution=True out_tokens=5954 CHAT
+2026-12-08T01:38:39.559122+00:00 51/500 test_0718 server=0 7.64s rc=0 session=ses_dacb29677ffeYjyqqlVEA6cqTS solution=True out_tokens=963 CHAT
+2026-12-08T01:38:56.082333+00:00 52/500 test_0725 server=0 16.2s rc=0 session=ses_dacb2776affedHgUSPpn6EkBfp solution=True out_tokens=2336 CHAT
+2026-12-08T01:41:16.007521+00:00 53/500 test_0797 server=0 139.56s rc=0 session=ses_dacb236c4ffeFn7wL6Jrg0Uw6B solution=True out_tokens=20683 CAP CHAT
+2026-12-08T01:44:58.007511+00:00 54/500 test_0807 server=0 221.66s rc=1 session=ses_dacb01444ffeoudn4M14EfaZrD solution=True out_tokens=32768 CAP CHAT
+2026-12-08T01:47:55.583490+00:00 55/500 test_0823 server=0 177.25s rc=1 session=ses_dacacb122ffe0XPd0auvUvWCIt solution=True out_tokens=26198 CAP CHAT
+2026-12-08T01:49:32.609503+00:00 56/500 test_0825 server=0 96.7s rc=0 session=ses_daca9fb70ffes1V88EO7UOUUw6 solution=True out_tokens=14270 CAP CHAT
+2026-12-08T01:53:14.441471+00:00 57/500 test_0830 server=0 221.51s rc=1 session=ses_daca8806bffe5g3ex6xORWbKsp solution=True out_tokens=32768 CAP CHAT
+2026-12-08T01:53:26.289395+00:00 58/500 test_0873 server=0 11.52s rc=0 session=ses_daca51dedffe0XSK1xcWz9oLri solution=True out_tokens=1598 CHAT
+2026-12-08T01:53:30.719279+00:00 59/500 test_0887 server=0 4.12s rc=0 session=ses_daca4efa5ffe211zy0k4RIATX6 solution=True out_tokens=396 CHAT
+2026-12-08T01:57:12.732647+00:00 60/500 test_0920 server=0 221.66s rc=1 session=ses_daca4de50ffetAPlGnPkDEkMyP solution=True out_tokens=32768 CAP CHAT
+2026-12-08T02:00:56.554342+00:00 61/500 test_0926 server=0 223.48s rc=1 session=ses_daca17ae7ffepl4Hh61AcUG5xl solution=True out_tokens=32768 CAP CHAT
+2026-12-08T02:01:04.286592+00:00 62/500 test_0928 server=0 7.39s rc=0 session=ses_dac9e10bbffehlIqflMNSwnEeE solution=True out_tokens=920 CHAT
+2026-12-08T02:03:51.629458+00:00 63/500 test_0931 server=0 166.99s rc=1 session=ses_dac9df297ffesUVD7cI74nDME1 solution=True out_tokens=24576 CAP CHAT
+2026-12-08T02:03:56.480500+00:00 64/500 test_0948 server=0 4.52s rc=0 session=ses_dac9b64c4ffeJezbKaYGQ23ln5 solution=True out_tokens=427 CHAT
+2026-12-08T02:07:38.302637+00:00 65/500 test_0959 server=0 221.51s rc=1 session=ses_dac9b51e0ffeyuhM8ICloLfOIx solution=True out_tokens=32768 CAP CHAT
+2026-12-08T02:10:44.265360+00:00 66/500 test_0979 server=0 185.62s rc=1 session=ses_dac97ef71ffeg1ALhx6ezIPWuR solution=True out_tokens=27287 CAP CHAT
+2026-12-08T02:14:25.983912+00:00 67/500 test_0999 server=0 221.37s rc=1 session=ses_dac9518e5fferJp8Zfq7k4JYko solution=True out_tokens=32768 CAP CHAT
+2026-12-08T02:17:15.263209+00:00 68/500 test_1004 server=0 168.91s rc=1 session=ses_dac91b6ccffeWEVf7ozDe2ncLg solution=True out_tokens=24743 CAP CHAT
+2026-12-08T02:20:15.237633+00:00 69/500 test_1026 server=0 179.65s rc=1 session=ses_dac8f2199ffeKwQ1SzobLSt9xb solution=True out_tokens=26318 CAP CHAT
+2026-12-08T02:23:37.966894+00:00 70/500 test_1031 server=0 202.36s rc=1 session=ses_dac8c62acffeGIvvE80D15yHtg solution=True out_tokens=29959 CAP CHAT
+2026-12-08T02:27:19.895733+00:00 71/500 test_1037 server=0 221.61s rc=1 session=ses_dac894ac9ffeXhf3n56VrFRBb0 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T02:30:08.306032+00:00 72/500 test_1040 server=0 168.08s rc=1 session=ses_dac85e7e3ffeW9xOMR154mxtb6 solution=True out_tokens=24576 CAP CHAT
+2026-12-08T02:32:07.338676+00:00 73/500 test_1059 server=0 118.7s rc=0 session=ses_dac8355f6ffeaXMk69hh5SVbOg solution=True out_tokens=17764 CAP CHAT
+2026-12-08T02:35:50.356293+00:00 74/500 test_1065 server=0 222.68s rc=1 session=ses_dac818504ffezcbnn655mgc55M solution=True out_tokens=32768 CAP CHAT
+2026-12-08T02:37:58.566621+00:00 75/500 test_1074 server=0 127.87s rc=0 session=ses_dac7e1dbbffeq7YHtbG96y598R solution=True out_tokens=19219 CAP CHAT
+2026-12-08T02:38:53.891984+00:00 76/500 test_1084 server=0 54.96s rc=0 session=ses_dac7c28feffeIu3PfutZISjqD4 solution=True out_tokens=8106 CHAT
+2026-12-08T02:42:35.931236+00:00 77/500 test_1087 server=0 221.7s rc=1 session=ses_dac7b50deffeigC20c6hOrSRAq solution=True out_tokens=32768 CAP CHAT
+2026-12-08T02:46:19.279131+00:00 78/500 test_1092 server=0 223.0s rc=1 session=ses_dac77eda9ffezdKKVAeEoKTkT9 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T02:50:03.013115+00:00 79/500 test_1139 server=0 223.41s rc=1 session=ses_dac748515ffeaSXRckPJSvY4A6 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T02:50:27.983739+00:00 80/500 test_1155 server=0 24.65s rc=0 session=ses_dac711b20ffeE6FTBOPOiAVcjB solution=True out_tokens=3600 CHAT
+2026-12-08T02:50:37.286049+00:00 81/500 test_1158 server=0 8.98s rc=0 session=ses_dac70b99affep4ITs2LtvFkYwg solution=True out_tokens=1182 CHAT
+2026-12-08T02:51:19.130909+00:00 82/500 test_1160 server=0 41.5s rc=0 session=ses_dac70954affeYRaT2rGPRf9wDP solution=True out_tokens=6157 CHAT
+2026-12-08T02:52:10.157694+00:00 83/500 test_1220 server=0 50.63s rc=0 session=ses_dac6ff1d7ffeM8g0Z0sf4bbGqS solution=True out_tokens=7483 CHAT
+2026-12-08T02:53:41.913344+00:00 84/500 test_1248 server=0 91.37s rc=0 session=ses_dac6f2a82ffe18oJCJ1deAdQYb solution=True out_tokens=13873 CAP CHAT
+2026-12-08T02:57:23.576088+00:00 85/500 test_1250 server=0 221.33s rc=1 session=ses_dac6dc424ffeAiNQG3cYLbztbf solution=True out_tokens=32768 CAP CHAT
+2026-12-08T03:00:55.782975+00:00 86/500 test_1299 server=0 211.88s rc=1 session=ses_dac6a6251ffeawzOetodqgmMm2 solution=True out_tokens=31370 CAP CHAT
+2026-12-08T03:03:43.443546+00:00 87/500 test_1311 server=0 167.33s rc=1 session=ses_dac67252cffeg6xVYuGeAJZtkp solution=True out_tokens=24576 CAP CHAT
+2026-12-08T03:03:52.373138+00:00 88/500 test_1313 server=0 8.62s rc=0 session=ses_dac649660ffelAU655GhHxfsNP solution=True out_tokens=1128 CHAT
+2026-12-08T03:03:59.498566+00:00 89/500 test_1324 server=0 6.82s rc=0 session=ses_dac647354ffe5SRGD6AQkLwQpk solution=True out_tokens=820 CHAT
+2026-12-08T03:07:33.138364+00:00 90/500 test_1362 server=0 213.29s rc=1 session=ses_dac6457a3ffeB4FR2MG30cVhFV solution=True out_tokens=31657 CAP CHAT
+2026-12-08T03:10:20.262570+00:00 91/500 test_1370 server=0 166.8s rc=1 session=ses_dac611501ffezPdy04hZ25c0AJ solution=True out_tokens=24576 CAP CHAT
+2026-12-08T03:13:15.033336+00:00 92/500 test_1372 server=0 174.43s rc=1 session=ses_dac5e885affesQk9Nx0vTNZHF6 solution=True out_tokens=25774 CAP CHAT
+2026-12-08T03:17:20.338798+00:00 93/500 test_1382 server=0 244.85s rc=1 session=ses_dac5bdd98ffe0Fua6yOlTFepoV solution=True out_tokens=35782 CAP CHAT
+2026-12-08T03:21:04.320041+00:00 94/500 test_1445 server=0 223.65s rc=1 session=ses_dac581f32ffeTrS197xzi6cBNE solution=True out_tokens=32768 CAP CHAT
+2026-12-08T03:21:12.051062+00:00 95/500 test_1480 server=0 7.4s rc=0 session=ses_dac54b453ffeQZ9u64EXrLReXN solution=True out_tokens=907 CHAT
+2026-12-08T03:24:00.183070+00:00 96/500 test_1487 server=0 167.77s rc=1 session=ses_dac549621ffekHvALu7ytylgq9 solution=True out_tokens=24576 CAP CHAT
+2026-12-08T03:25:37.125834+00:00 97/500 test_1530 server=0 96.56s rc=0 session=ses_dac520566ffexlm5rsrIWChpiN solution=True out_tokens=14471 CAP CHAT
+2026-12-08T03:26:00.827537+00:00 98/500 test_1554 server=0 23.38s rc=0 session=ses_dac508ac9ffeZhw8qnIDYmbH5S solution=True out_tokens=3442 CHAT
+2026-12-08T03:28:49.190462+00:00 99/500 test_1623 server=0 168.01s rc=1 session=ses_dac502e26ffeC1FxEPSVpk5FTD solution=True out_tokens=24576 CAP CHAT
+2026-12-08T03:29:15.996387+00:00 100/500 test_1639 server=0 26.48s rc=0 session=ses_dac4d9c6dffeg7JTvyQOHtMiaW solution=True out_tokens=3932 CHAT
+2026-12-08T03:32:09.052728+00:00 101/500 test_1666 server=0 172.71s rc=1 session=ses_dac4d33c0ffekLzAy3LRL3pkO1 solution=True out_tokens=25198 CAP CHAT
+2026-12-08T03:35:46.223773+00:00 102/500 test_1715 server=0 216.84s rc=1 session=ses_dac4a8f76ffel7Qe2AmbgklqZ8 solution=True out_tokens=31943 CAP CHAT
+2026-12-08T03:36:25.460070+00:00 103/500 test_1741 server=0 38.91s rc=0 session=ses_dac473f6affeaEU8PH9btUi0zx solution=True out_tokens=5808 CHAT
+2026-12-08T03:39:50.598252+00:00 104/500 test_1755 server=0 204.82s rc=1 session=ses_dac46a641ffe2TXey01yfEUGEf solution=True out_tokens=30360 CAP CHAT
+2026-12-08T03:43:21.220620+00:00 105/500 test_1763 server=0 210.27s rc=0 session=ses_dac4384ebffevOWeheahekBwA2 solution=True out_tokens=31219 CAP CHAT
+2026-12-08T03:43:57.366097+00:00 106/500 test_1770 server=0 35.82s rc=0 session=ses_dac404e26ffeAEjcmqqp7R91K6 solution=True out_tokens=5369 CHAT
+2026-12-08T03:47:39.805595+00:00 107/500 test_1775 server=0 222.11s rc=1 session=ses_dac3fc109ffe66yhdpzlvPTlgj solution=True out_tokens=32768 CAP CHAT
+2026-12-08T03:51:21.297347+00:00 108/500 test_1787 server=0 221.15s rc=1 session=ses_dac3c5c1dffe48yFqxujD6rDNZ solution=True out_tokens=32768 CAP CHAT
+2026-12-08T03:51:29.845138+00:00 109/500 test_1790 server=0 8.22s rc=0 session=ses_dac38fadbffe1btza6ZPIdEk2J solution=True out_tokens=1067 CHAT
+2026-12-08T03:51:44.454402+00:00 110/500 test_1807 server=0 14.28s rc=0 session=ses_dac38d979ffew6YwgxTwlyiDYp solution=True out_tokens=2049 CHAT
+2026-12-08T03:51:55.407092+00:00 111/500 test_1842 server=0 10.6s rc=0 session=ses_dac38a059ffeq8wvA18zhfuDC6 solution=True out_tokens=1483 CHAT
+2026-12-08T03:56:14.462232+00:00 112/500 test_1854 server=0 258.71s rc=0 session=ses_dac387579ffeEsM7e12s79vVeP solution=True out_tokens=38006 CAP CHAT
+2026-12-08T03:59:47.121734+00:00 113/500 test_1858 server=0 212.31s rc=1 session=ses_dac3481ceffe9cif8FcUkrklXB solution=True out_tokens=31490 CAP CHAT
+2026-12-08T03:59:52.537257+00:00 114/500 test_1859 server=0 5.1s rc=0 session=ses_dac3142feffep6s6iyU77n4B0A solution=True out_tokens=551 CHAT
+2026-12-08T04:02:49.577281+00:00 115/500 test_1860 server=0 176.71s rc=1 session=ses_dac312db6ffeSeZJ8jKXRDJ9iS solution=True out_tokens=26105 CAP CHAT
+2026-12-08T04:06:32.427363+00:00 116/500 test_1892 server=0 222.51s rc=1 session=ses_dac2e7a2dffeKIchWUvSD0BJ4r solution=True out_tokens=32768 CAP CHAT
+2026-12-08T04:09:20.385117+00:00 117/500 test_1924 server=0 167.62s rc=1 session=ses_dac2b13baffeiJgEiRnXRTHM2u solution=True out_tokens=24576 CAP CHAT
+2026-12-08T04:10:55.379280+00:00 118/500 test_1947 server=0 94.64s rc=0 session=ses_dac2883b1ffeT3nT4ewMqjgEq0 solution=True out_tokens=14148 CAP CHAT
+2026-12-08T04:14:38.048433+00:00 119/500 test_1972 server=0 222.31s rc=1 session=ses_dac271092ffeLWYLG7poSdbyEl solution=True out_tokens=32768 CAP CHAT
+2026-12-08T04:15:00.469782+00:00 120/500 test_1985 server=0 22.09s rc=0 session=ses_dac23aab0ffeYOZHdSmh9t2s6Q solution=True out_tokens=3230 CHAT
+2026-12-08T04:15:51.359162+00:00 121/500 test_1999 server=0 50.51s rc=0 session=ses_dac23531affee0QNCJy2H3HFyu solution=True out_tokens=7506 CHAT
+2026-12-08T04:19:33.779105+00:00 122/500 test_2008 server=0 222.09s rc=1 session=ses_dac228c7cffezym5PqrFykLVQ8 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T04:23:16.696818+00:00 123/500 test_2013 server=0 222.57s rc=1 session=ses_dac1f27b3ffeuEWf4Efbhlqyhb solution=True out_tokens=32768 CAP CHAT
+2026-12-08T04:24:50.376379+00:00 124/500 test_2032 server=0 93.36s rc=0 session=ses_dac1bc0cdffe94YzEcECvf0TAS solution=True out_tokens=13696 CAP CHAT
+2026-12-08T04:24:56.577144+00:00 125/500 test_2054 server=0 5.87s rc=0 session=ses_dac1a52d9ffe82LTT8K4Jts4Br solution=True out_tokens=675 CHAT
+2026-12-08T04:25:56.314723+00:00 126/500 test_2080 server=0 59.4s rc=0 session=ses_dac1a3ab1ffeWvJkiwpxTuRAW7 solution=True out_tokens=8753 CAP CHAT
+2026-12-08T04:26:01.516645+00:00 127/500 test_2081 server=0 4.88s rc=0 session=ses_dac195160ffefGzj3jUkjEvmYr solution=True out_tokens=531 CHAT
+2026-12-08T04:26:39.871871+00:00 128/500 test_2097 server=0 38.04s rc=0 session=ses_dac193cfaffeP4HVQZ8uYxeGL7 solution=True out_tokens=5681 CHAT
+2026-12-08T04:30:21.841425+00:00 129/500 test_2119 server=0 221.65s rc=1 session=ses_dac18a71cffe1QMVTcoyItJ7Ip solution=True out_tokens=32768 CAP CHAT
+2026-12-08T04:30:49.628686+00:00 130/500 test_2140 server=0 27.46s rc=0 session=ses_dac1543ffffepnBtnCz8hj4xro solution=True out_tokens=4095 CHAT
+2026-12-08T04:31:01.961678+00:00 131/500 test_2141 server=0 11.99s rc=0 session=ses_dac14d789ffer2wspyfa1uVrDI solution=True out_tokens=1623 CHAT
+2026-12-08T04:31:52.209253+00:00 132/500 test_2145 server=0 49.86s rc=0 session=ses_dac14a76affeXqt404yXNoc873 solution=True out_tokens=7434 CHAT
+2026-12-08T04:34:40.580520+00:00 133/500 test_2217 server=0 168.04s rc=1 session=ses_dac13e31dffe1QPV0iy5mHm87O solution=True out_tokens=24576 CAP CHAT
+2026-12-08T04:38:23.258522+00:00 134/500 test_2231 server=0 222.33s rc=1 session=ses_dac115133ffeECqjIKUc2Ga2fz solution=True out_tokens=32768 CAP CHAT
+2026-12-08T04:39:03.503955+00:00 135/500 test_2240 server=0 39.88s rc=0 session=ses_dac0deb93ffepV07iJWmGb9rNz solution=True out_tokens=5969 CHAT
+2026-12-08T04:41:02.772100+00:00 136/500 test_2265 server=0 118.87s rc=0 session=ses_dac0d4e69ffeDEEsq1n483MThO solution=True out_tokens=17408 CAP CHAT
+2026-12-08T04:44:48.322140+00:00 137/500 test_2279 server=0 225.22s rc=1 session=ses_dac0b7c64ffezMrlTiSRrsE40c solution=True out_tokens=33277 CAP CHAT
+2026-12-08T04:47:22.678167+00:00 138/500 test_2302 server=0 153.95s rc=0 session=ses_dac080b6cffeL2i8NOQhid0TQM solution=True out_tokens=22757 CAP CHAT
+2026-12-08T04:51:06.750055+00:00 139/500 test_2323 server=0 223.74s rc=1 session=ses_dac05afaeffelyzTJrqAFYC6QH solution=True out_tokens=32768 CAP CHAT
+2026-12-08T04:53:31.174595+00:00 140/500 test_2328 server=0 144.03s rc=0 session=ses_dac024507ffe5YXOnRloBTldyD solution=True out_tokens=21452 CAP CHAT
+2026-12-08T04:54:09.381602+00:00 141/500 test_2337 server=0 37.86s rc=0 session=ses_dac0010faffeH8qNNpBZbyPmiv solution=True out_tokens=5686 CHAT
+2026-12-08T04:56:58.136279+00:00 142/500 test_2359 server=0 168.39s rc=1 session=ses_dabff7bc9ffeINO1lgRw5tba7o solution=True out_tokens=24582 CAP CHAT
+2026-12-08T04:57:26.252887+00:00 143/500 test_2372 server=0 27.76s rc=0 session=ses_dabfce861ffejWnTOyF4AGhxoY solution=True out_tokens=4106 CHAT
+2026-12-08T05:01:09.207595+00:00 144/500 test_2378 server=0 222.62s rc=1 session=ses_dabfc7a92ffeOBC3nLTpiUKuzg solution=True out_tokens=32768 CAP CHAT
+2026-12-08T05:01:13.148196+00:00 145/500 test_2384 server=0 3.61s rc=0 session=ses_dabf913e0ffeOkbVlmc4SygqUK solution=True out_tokens=305 CHAT
+2026-12-08T05:04:55.320898+00:00 146/500 test_2389 server=0 221.84s rc=1 session=ses_dabf90471ffeinroZSV5rev8w0 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T05:08:38.243788+00:00 147/500 test_2423 server=0 222.56s rc=1 session=ses_dabf5a0b1ffeiv7d49zZXsmfuC solution=True out_tokens=32768 CAP CHAT
+2026-12-08T05:12:22.666810+00:00 148/500 test_2436 server=0 224.08s rc=1 session=ses_dabf2398effergk40VI4QHEl0h solution=True out_tokens=32768 CAP CHAT
+2026-12-08T05:12:50.580186+00:00 149/500 test_2438 server=0 27.6s rc=0 session=ses_dabeecd23ffekqCJJOyTEvFBrJ solution=True out_tokens=4064 CHAT
+2026-12-08T05:15:39.137569+00:00 150/500 test_2442 server=0 168.21s rc=1 session=ses_dabee601bffeCFTYRjYft2Ma59 solution=True out_tokens=24576 CAP CHAT
+2026-12-08T05:16:17.170978+00:00 151/500 test_2447 server=0 37.7s rc=0 session=ses_dabebcdacffeGEVwjsmfZWEczk solution=True out_tokens=5601 CHAT
+2026-12-08T05:20:00.868602+00:00 152/500 test_2478 server=0 223.35s rc=1 session=ses_dabeb38f1ffeNKlyKpx1PU1tX7 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T05:23:44.374597+00:00 153/500 test_2487 server=0 223.19s rc=1 session=ses_dabe7cf35ffeCagRRDOPZL2r7t solution=True out_tokens=32768 CAP CHAT
+2026-12-08T05:26:53.634476+00:00 154/500 test_2508 server=0 188.92s rc=1 session=ses_dabe4662fffeNUmGbCZ1k4bCx9 solution=True out_tokens=27775 CAP CHAT
+2026-12-08T05:30:36.801968+00:00 155/500 test_2514 server=0 222.83s rc=1 session=ses_dabe182d3ffe1wbbsGJfBUeLYp solution=True out_tokens=32768 CAP CHAT
+2026-12-08T05:34:19.772603+00:00 156/500 test_2536 server=0 222.63s rc=1 session=ses_dabde1b2bffeKbN6qW1cyyvYyj solution=True out_tokens=32768 CAP CHAT
+2026-12-08T05:35:08.410173+00:00 157/500 test_2549 server=0 48.23s rc=0 session=ses_dabdab42dffeiNKsGihQCA03Lp solution=True out_tokens=7133 CHAT
+2026-12-08T05:38:50.689594+00:00 158/500 test_2550 server=0 221.95s rc=1 session=ses_dabd9f648ffe0iGuEt9kNO56yh solution=True out_tokens=32768 CAP CHAT
+2026-12-08T05:39:03.673634+00:00 159/500 test_2568 server=0 12.66s rc=0 session=ses_dabd691ecffeFf5YqaAJHVDGS0 solution=True out_tokens=1744 CHAT
+2026-12-08T05:41:02.509407+00:00 160/500 test_2570 server=0 118.39s rc=0 session=ses_dabd65f22ffenernymzBc0FClA solution=True out_tokens=17597 CAP CHAT
+2026-12-08T05:44:44.551303+00:00 161/500 test_2588 server=0 221.71s rc=1 session=ses_dabd48ef1ffeULb66vi1JkrYFP solution=True out_tokens=32768 CAP CHAT
+2026-12-08T05:46:45.065906+00:00 162/500 test_2589 server=0 120.1s rc=0 session=ses_dabd12ba7ffe9s7r5sT7yj4c2S solution=True out_tokens=17924 CAP CHAT
+2026-12-08T05:50:29.404983+00:00 163/500 test_2616 server=0 224.0s rc=1 session=ses_dabcf54c9ffesnvCVnQtr4a0Du solution=True out_tokens=32768 CAP CHAT
+2026-12-08T05:52:37.566753+00:00 164/500 test_2618 server=0 127.77s rc=0 session=ses_dabcbe899ffe2bekh58ADFgcEX solution=True out_tokens=18901 CAP CHAT
+2026-12-08T05:56:19.716419+00:00 165/500 test_2671 server=0 221.82s rc=1 session=ses_dabc9f400ffe3NnrWMjN9Gpu2a solution=True out_tokens=32768 CAP CHAT
+2026-12-08T05:59:37.554869+00:00 166/500 test_2693 server=0 197.49s rc=1 session=ses_dabc69019ffeCFEb7BJLVP1Dyo solution=True out_tokens=29270 CAP CHAT
+2026-12-08T06:00:09.943763+00:00 167/500 test_3689 server=0 32.05s rc=0 session=ses_dabc38b5cffecdquFBnUPG2Gnh solution=True out_tokens=4761 CHAT
+2026-12-08T06:03:53.867159+00:00 168/500 test_3691 server=0 223.62s rc=1 session=ses_dabc30ce0ffezPPqL65iign9sq solution=True out_tokens=32768 CAP CHAT
+2026-12-08T06:07:07.089348+00:00 169/500 test_3695 server=0 192.87s rc=1 session=ses_dabbfa21cffewsvMBdUmn6Losq solution=True out_tokens=28339 CAP CHAT
+2026-12-08T06:09:56.212145+00:00 170/500 test_3697 server=0 168.81s rc=1 session=ses_dabbcaf5effeSbY1OIGiLdOhLu solution=True out_tokens=24576 CAP CHAT
+2026-12-08T06:13:14.920671+00:00 171/500 test_3699 server=0 198.37s rc=1 session=ses_dabba1abbffeP0ll8OGoCasFAQ solution=True out_tokens=29265 CAP CHAT
+2026-12-08T06:13:33.583089+00:00 172/500 test_3700 server=0 18.35s rc=0 session=ses_dabb7128affeEPnPB83wdtcfrx solution=True out_tokens=2692 CHAT
+2026-12-08T06:13:58.006770+00:00 173/500 test_3701 server=0 24.08s rc=0 session=ses_dabb6c982ffeVi6GVHDfayKzcJ solution=True out_tokens=3544 CHAT
+2026-12-08T06:17:43.685696+00:00 174/500 test_3709 server=0 225.31s rc=1 session=ses_dabb66a29ffeToMMgUAvTya5MR solution=True out_tokens=33236 CAP CHAT
+2026-12-08T06:20:32.291258+00:00 175/500 test_3711 server=0 168.27s rc=1 session=ses_dabb2f894ffeh9yXvP9DtMb0Yq solution=True out_tokens=24576 CAP CHAT
+2026-12-08T06:24:15.731771+00:00 176/500 test_3714 server=0 223.1s rc=1 session=ses_dabb065f2ffeSWDooTAqcmtgO0 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T06:24:21.224846+00:00 177/500 test_3716 server=0 5.19s rc=0 session=ses_dabacfd34ffeZ0vLf65DExsZFw solution=True out_tokens=585 CHAT
+2026-12-08T06:25:03.031867+00:00 178/500 test_3718 server=0 41.49s rc=0 session=ses_dabace7bbffeTAX9jAlLusPqbJ solution=True out_tokens=6190 CHAT
+2026-12-08T06:25:10.903031+00:00 179/500 test_3719 server=0 7.56s rc=0 session=ses_dabac447affesaJxM5vkAHotKX solution=True out_tokens=949 CHAT
+2026-12-08T06:25:20.453181+00:00 180/500 test_3720 server=0 9.23s rc=0 session=ses_dabac25b2ffeSt08nB16cJiju6 solution=True out_tokens=1204 CHAT
+2026-12-08T06:27:04.533200+00:00 181/500 test_3721 server=0 103.77s rc=0 session=ses_dabac005effeJCm51WgZWO2GzR solution=True out_tokens=15417 CAP CHAT
+2026-12-08T06:30:47.691884+00:00 182/500 test_3723 server=0 222.85s rc=1 session=ses_dabaa69c1ffeEXzD13Vd05bAQw solution=True out_tokens=32768 CAP CHAT
+2026-12-08T06:34:31.338933+00:00 183/500 test_3724 server=0 223.33s rc=1 session=ses_daba70220ffeaWF6pGheowQtOE solution=True out_tokens=32768 CAP CHAT
+2026-12-08T06:38:15.305838+00:00 184/500 test_3725 server=0 223.63s rc=1 session=ses_daba39860ffefDNYvp4cjobPFE solution=True out_tokens=32768 CAP CHAT
+2026-12-08T06:41:58.225755+00:00 185/500 test_3728 server=0 222.55s rc=1 session=ses_daba02d95ffeEQbDxnz9DhCwkm solution=True out_tokens=32768 CAP CHAT
+2026-12-08T06:45:41.778991+00:00 186/500 test_3730 server=0 223.21s rc=1 session=ses_dab9cc6fcffe8AIg43AQ8GoJMU solution=True out_tokens=32768 CAP CHAT
+2026-12-08T06:50:18.025006+00:00 187/500 test_3731 server=0 275.91s rc=1 session=ses_dab995da8ffeAZyQVMLomACC7v solution=True out_tokens=40521 CAP CHAT
+2026-12-08T06:52:53.228939+00:00 188/500 test_3732 server=0 154.83s rc=0 session=ses_dab952695ffeSQBC47RlJn0jvf solution=True out_tokens=22916 CAP CHAT
+2026-12-08T06:56:36.385801+00:00 189/500 test_3733 server=0 222.82s rc=1 session=ses_dab92c826ffeYVLwboEkDpw9NO solution=True out_tokens=32768 CAP CHAT
+2026-12-08T07:00:20.272008+00:00 190/500 test_3734 server=0 223.54s rc=1 session=ses_dab8f607bffeHDnyiZr6ca1unq solution=True out_tokens=32768 CAP CHAT
+2026-12-08T07:00:34.300682+00:00 191/500 test_3738 server=0 13.72s rc=0 session=ses_dab8bf603ffe5zhEPvXIgHY4aP solution=True out_tokens=1925 CHAT
+2026-12-08T07:03:31.579459+00:00 192/500 test_3742 server=0 176.95s rc=1 session=ses_dab8bbf38ffe1pJptPTsPBNQNu solution=True out_tokens=25867 CAP CHAT
+2026-12-08T07:04:08.629373+00:00 193/500 test_3743 server=0 36.71s rc=0 session=ses_dab890ab4ffe4SZn5dR1F3L6kp solution=True out_tokens=5453 CHAT
+2026-12-08T07:07:35.520937+00:00 194/500 test_3745 server=0 206.55s rc=1 session=ses_dab887a03ffe0b6IaL2EE1wLVK solution=True out_tokens=30451 CAP CHAT
+2026-12-08T07:11:18.118116+00:00 195/500 test_3746 server=0 222.26s rc=1 session=ses_dab8550f3ffev0eTNMOByCqUTt solution=True out_tokens=32768 CAP CHAT
+2026-12-08T07:11:35.891255+00:00 196/500 test_3747 server=0 17.45s rc=0 session=ses_dab81ec41ffexz0uvyyOb0hPTe solution=True out_tokens=2482 CHAT
+2026-12-08T07:14:24.335105+00:00 197/500 test_3749 server=0 168.12s rc=1 session=ses_dab81a6c4ffeMI0mMAiIVqNGP3 solution=True out_tokens=24576 CAP CHAT
+2026-12-08T07:16:33.387139+00:00 198/500 test_3751 server=0 128.64s rc=0 session=ses_dab7f13ddffe5z92IX4mGT5X2s solution=True out_tokens=18984 CAP CHAT
+2026-12-08T07:19:08.070363+00:00 199/500 test_3752 server=0 154.27s rc=0 session=ses_dab7d1ccdffeYnSDZd6FcVqe3r solution=True out_tokens=22843 CAP CHAT
+2026-12-08T07:19:21.501251+00:00 200/500 test_3753 server=0 13.09s rc=0 session=ses_dab7ac073ffe68DCiKh1t5VcmG solution=True out_tokens=1885 CHAT
+2026-12-08T07:23:03.972275+00:00 201/500 test_3754 server=0 222.14s rc=1 session=ses_dab7a8c1fffeO8S3aXCyW1ohQF solution=True out_tokens=32768 CAP CHAT
+2026-12-08T07:26:46.975892+00:00 202/500 test_3757 server=0 222.68s rc=1 session=ses_dab772710ffej7Ri38Z8ixfemb solution=True out_tokens=32768 CAP CHAT
+2026-12-08T07:29:43.675884+00:00 203/500 test_3761 server=0 176.32s rc=1 session=ses_dab73bfd9ffek7kb0LugK1Dnqy solution=True out_tokens=25873 CAP CHAT
+2026-12-08T07:32:11.540943+00:00 204/500 test_3763 server=0 147.47s rc=0 session=ses_dab710db6ffeT39IYCx2q9qQOH solution=True out_tokens=21741 CAP CHAT
+2026-12-08T07:32:19.291718+00:00 205/500 test_3764 server=0 7.42s rc=0 session=ses_dab6ecc12ffeWwGvxsw96Su1uH solution=True out_tokens=960 CHAT
+2026-12-08T07:32:43.207846+00:00 206/500 test_3765 server=0 23.59s rc=0 session=ses_dab6eade8ffeP1Xojlmuc1feZx solution=True out_tokens=3486 CHAT
+2026-12-08T07:36:31.452468+00:00 207/500 test_3766 server=0 227.91s rc=1 session=ses_dab6e5037ffepp6Am3CLRsVIqu solution=True out_tokens=33331 CAP CHAT
+2026-12-08T07:38:26.442511+00:00 208/500 test_3768 server=0 114.59s rc=0 session=ses_dab6ad4c2ffeCQKv4iruPKu77h solution=True out_tokens=16985 CAP CHAT
+2026-12-08T07:42:11.298879+00:00 209/500 test_3769 server=0 224.51s rc=1 session=ses_dab6913a7ffe6ZiQLdUCRy4VqD solution=True out_tokens=32768 CAP CHAT
+2026-12-08T07:42:23.029660+00:00 210/500 test_3770 server=0 11.41s rc=0 session=ses_dab65a550ffeP2Kgm5NmEuACNq solution=True out_tokens=1520 CHAT
+2026-12-08T07:46:05.334658+00:00 211/500 test_3772 server=0 221.98s rc=1 session=ses_dab657772ffeYmKXe21r7UPL8p solution=True out_tokens=32768 CAP CHAT
+2026-12-08T07:46:32.256320+00:00 212/500 test_3773 server=0 26.6s rc=0 session=ses_dab621323ffeYrdYbT1rqvf70y solution=True out_tokens=3942 CHAT
+2026-12-08T07:47:04.634708+00:00 213/500 test_3774 server=0 32.04s rc=0 session=ses_dab61a9e3ffew02T2g3p9D5m5u solution=True out_tokens=4798 CHAT
+2026-12-08T07:47:15.371493+00:00 214/500 test_3775 server=0 10.43s rc=0 session=ses_dab612b73ffejLPiRW6xBH2OS2 solution=True out_tokens=1387 CHAT
+2026-12-08T07:47:49.257071+00:00 215/500 test_3776 server=0 33.56s rc=0 session=ses_dab610183ffe4NiKeR0MwCke0K solution=True out_tokens=5033 CHAT
+2026-12-08T07:51:34.303463+00:00 216/500 test_3777 server=0 224.73s rc=1 session=ses_dab607d21ffeYn1nhALqkT0tDZ solution=True out_tokens=32768 CAP CHAT
+2026-12-08T07:54:22.286763+00:00 217/500 test_3779 server=0 167.65s rc=1 session=ses_dab5d0e11ffeae2gk90cdUHZCc solution=True out_tokens=24576 CAP CHAT
+2026-12-08T07:55:05.759088+00:00 218/500 test_3782 server=0 43.07s rc=0 session=ses_dab5a7df1ffeDlD3MWoLO5Mh84 solution=True out_tokens=6470 CHAT
+2026-12-08T07:55:13.669147+00:00 219/500 test_3783 server=0 7.58s rc=0 session=ses_dab59d407ffe3gOHrvZ2ZejoOZ solution=True out_tokens=935 CHAT
+2026-12-08T07:58:57.734870+00:00 220/500 test_3784 server=0 223.7s rc=1 session=ses_dab59b511ffeVJjkkmUY5tY0uR solution=True out_tokens=32768 CAP CHAT
+2026-12-08T08:02:40.865507+00:00 221/500 test_3786 server=0 222.81s rc=1 session=ses_dab5649eaffeZWh8Bh6noWlmzN solution=True out_tokens=32768 CAP CHAT
+2026-12-08T08:03:02.304211+00:00 222/500 test_3789 server=0 21.11s rc=0 session=ses_dab52e251ffe8Thr1sFwMZZRMM solution=True out_tokens=3058 CHAT
+2026-12-08T08:03:16.927803+00:00 223/500 test_3790 server=0 14.27s rc=0 session=ses_dab528e9cffeZLcTsTg054dRMi solution=True out_tokens=2062 CHAT
+2026-12-08T08:07:00.475488+00:00 224/500 test_3791 server=0 223.21s rc=1 session=ses_dab525573ffemQSgcVzpcRPwck solution=True out_tokens=32768 CAP CHAT
+2026-12-08T08:07:31.229944+00:00 225/500 test_3792 server=0 30.43s rc=0 session=ses_dab4eec3fffejF2z1o8BSmMLMM solution=True out_tokens=4516 CHAT
+2026-12-08T08:11:15.079295+00:00 226/500 test_3798 server=0 223.51s rc=1 session=ses_dab4e7407ffeEHa0mGMNtRd8y9 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T08:13:18.906301+00:00 227/500 test_3799 server=0 123.49s rc=0 session=ses_dab4b09a9ffe17BpWp2MEItcKU solution=True out_tokens=18321 CAP CHAT
+2026-12-08T08:17:01.497039+00:00 228/500 test_3800 server=0 222.25s rc=1 session=ses_dab4925fcffe6ck9IM7qDXI8RN solution=True out_tokens=32768 CAP CHAT
+2026-12-08T08:20:40.162514+00:00 229/500 test_3802 server=0 218.34s rc=1 session=ses_dab45c067ffePprH5hqKoG8hiA solution=True out_tokens=32188 CAP CHAT
+2026-12-08T08:24:22.903819+00:00 230/500 test_3803 server=0 222.42s rc=1 session=ses_dab426a44ffeSZ4by3J1EDATN8 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T08:27:49.000104+00:00 231/500 test_3805 server=0 205.78s rc=1 session=ses_dab3f043bffeJB2Ldw8iauK70a solution=True out_tokens=30322 CAP CHAT
+2026-12-08T08:30:53.252220+00:00 232/500 test_3807 server=0 183.9s rc=1 session=ses_dab3bdf27ffe5FLjb01Ki9mhHd solution=True out_tokens=26686 CAP CHAT
+2026-12-08T08:34:58.801211+00:00 233/500 test_3808 server=0 245.22s rc=1 session=ses_dab390f4fffebXPRCdA1ahIt6Z solution=True out_tokens=32768 CAP CHAT
+2026-12-08T08:39:01.219605+00:00 234/500 test_3809 server=0 242.07s rc=1 session=ses_dab35503affeLCrrnPkfAqQjB1 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T08:43:14.871348+00:00 235/500 test_3813 server=0 253.33s rc=1 session=ses_dab319d4effeRM499kfTpARK6w solution=True out_tokens=37268 CAP CHAT
+2026-12-08T08:46:53.719514+00:00 236/500 test_3815 server=0 218.53s rc=1 session=ses_dab2dbe7dffeVL1Aiep7QjVYIm solution=True out_tokens=32167 CAP CHAT
+2026-12-08T08:49:24.142495+00:00 237/500 test_3816 server=0 150.04s rc=0 session=ses_dab2a678dffeEq8O93rYuFVFXi solution=True out_tokens=22146 CAP CHAT
+2026-12-08T08:53:06.659662+00:00 238/500 test_3818 server=0 222.17s rc=1 session=ses_dab281c17ffelS1NjlrgueKbfE solution=True out_tokens=32768 CAP CHAT
+2026-12-08T08:55:09.549832+00:00 239/500 test_3819 server=0 122.54s rc=0 session=ses_dab24b6c0ffedzH2N3Oc67k846 solution=True out_tokens=18209 CAP CHAT
+2026-12-08T08:55:19.519000+00:00 240/500 test_3820 server=0 9.65s rc=0 session=ses_dab22d6c6ffewNqUFG4jq22Ihs solution=True out_tokens=1364 CHAT
+2026-12-08T08:55:29.072221+00:00 241/500 test_3822 server=0 9.22s rc=0 session=ses_dab22afc2ffetdAiqARLnOnXIB solution=True out_tokens=1199 CHAT
+2026-12-08T08:55:34.145596+00:00 242/500 test_3824 server=0 4.76s rc=0 session=ses_dab228a8affemwRX1iEC7xmzD4 solution=True out_tokens=582 CHAT
+2026-12-08T08:56:01.088111+00:00 243/500 test_3826 server=0 26.62s rc=0 session=ses_dab2276aaffe6wjrERz2nF52xG solution=True out_tokens=3927 CHAT
+2026-12-08T08:58:49.831982+00:00 244/500 test_3828 server=0 168.4s rc=1 session=ses_dab220d5affehs94G2hYKGLbVu solution=True out_tokens=24576 CAP CHAT
+2026-12-08T09:02:32.123650+00:00 245/500 test_3829 server=0 221.96s rc=1 session=ses_dab1f7a31ffeve1VY0F6a4xCCt solution=True out_tokens=32768 CAP CHAT
+2026-12-08T09:04:55.184293+00:00 246/500 test_3837 server=0 142.66s rc=0 session=ses_dab1c15fbffeU0Dt3sNYnTf8Pg solution=True out_tokens=21243 CAP CHAT
+2026-12-08T09:08:16.612591+00:00 247/500 test_3838 server=0 201.1s rc=1 session=ses_dab19e72bffeYiU5L1f6HUo266 solution=True out_tokens=29569 CAP CHAT
+2026-12-08T09:11:59.908668+00:00 248/500 test_3839 server=0 222.98s rc=1 session=ses_dab16d432ffem3kkz1pXqBRHs7 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T09:15:42.546878+00:00 249/500 test_3842 server=0 222.3s rc=1 session=ses_dab136c0fffeN8BjaHQda3KoD5 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T09:19:25.554400+00:00 250/500 test_3844 server=0 222.69s rc=1 session=ses_dab100657ffe7Ufd0Qq257XyOv solution=True out_tokens=32768 CAP CHAT
+2026-12-08T09:23:07.743907+00:00 251/500 test_3847 server=0 221.87s rc=1 session=ses_dab0c9f48ffeNAint8px00BLcE solution=True out_tokens=32768 CAP CHAT
+2026-12-08T09:26:50.310319+00:00 252/500 test_3849 server=0 222.24s rc=1 session=ses_dab093b49ffehs6hLLA55U6VJh solution=True out_tokens=32768 CAP CHAT
+2026-12-08T09:28:26.762941+00:00 253/500 test_3851 server=0 96.12s rc=0 session=ses_dab05d5c9ffe2Hew3iaz27vclP solution=True out_tokens=14072 CAP CHAT
+2026-12-08T09:29:04.504619+00:00 254/500 test_3854 server=0 37.41s rc=0 session=ses_dab045d2bffelW2fOiOGec45pj solution=True out_tokens=5543 CHAT
+2026-12-08T09:29:17.157542+00:00 255/500 test_3855 server=0 12.33s rc=0 session=ses_dab03c9adffe8ec0xc9Vaib1nV solution=True out_tokens=1703 CHAT
+2026-12-08T09:32:58.430211+00:00 256/500 test_3858 server=0 220.93s rc=1 session=ses_dab039849ffeVKS5n2e95S96Zb solution=True out_tokens=32768 CAP CHAT
+2026-12-08T09:33:09.400656+00:00 257/500 test_3859 server=0 10.62s rc=0 session=ses_dab0037cdffeggexZwNshYTLG5 solution=True out_tokens=1422 CHAT
+2026-12-08T09:36:02.925958+00:00 258/500 test_3860 server=0 173.2s rc=1 session=ses_dab000d17ffebrqUbCc6a8ymmK solution=True out_tokens=25455 CAP CHAT
+2026-12-08T09:37:27.164789+00:00 259/500 test_3863 server=0 83.9s rc=0 session=ses_daafd6746ffepQQrNdFNoe3B6t solution=True out_tokens=12531 CAP CHAT
+2026-12-08T09:40:14.636095+00:00 260/500 test_3864 server=0 167.15s rc=1 session=ses_daafc1e3dffe7ZgxPsVY98czPI solution=True out_tokens=24576 CAP CHAT
+2026-12-08T09:40:31.063343+00:00 261/500 test_3867 server=0 16.1s rc=0 session=ses_daaf99001ffeRT4Ia5EhnbSXc2 solution=True out_tokens=2265 CHAT
+2026-12-08T09:44:13.368847+00:00 262/500 test_3869 server=0 221.97s rc=1 session=ses_daaf94fe2ffeXJSEoJ44ACp8x5 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T09:47:58.248377+00:00 263/500 test_3870 server=0 224.55s rc=1 session=ses_daaf5eb66ffeiXRyGiKu2VwQLw solution=True out_tokens=32961 CAP CHAT
+2026-12-08T09:48:23.152296+00:00 264/500 test_3871 server=0 24.57s rc=0 session=ses_daaf27cfaffeqjO449OP7GvhxG solution=True out_tokens=3626 CHAT
+2026-12-08T09:48:51.080466+00:00 265/500 test_3875 server=0 27.6s rc=0 session=ses_daaf21bd1ffe3GqegY2PhjTPRI solution=True out_tokens=4157 CHAT
+2026-12-08T09:52:04.112990+00:00 266/500 test_3877 server=0 192.68s rc=1 session=ses_daaf1aeacffeeGaCJPqO7W7G4I solution=True out_tokens=28315 CAP CHAT
+2026-12-08T09:53:42.074078+00:00 267/500 test_3879 server=0 97.65s rc=0 session=ses_daaeebc9bffemqB3zQYXQOGGvD solution=True out_tokens=14545 CAP CHAT
+2026-12-08T09:57:25.260432+00:00 268/500 test_3881 server=0 222.84s rc=1 session=ses_daaed3df9ffe5COHDt6PJcBjsg solution=True out_tokens=32768 CAP CHAT
+2026-12-08T09:57:40.301641+00:00 269/500 test_3882 server=0 14.71s rc=0 session=ses_daae9d60fffeG33AicFBwtDmf7 solution=True out_tokens=2156 CHAT
+2026-12-08T10:01:26.784446+00:00 270/500 test_3883 server=0 226.15s rc=1 session=ses_daae99b6cffeZyLTYg8AAQOXNv solution=True out_tokens=32768 CAP CHAT
+2026-12-08T10:01:59.650504+00:00 271/500 test_3884 server=0 32.55s rc=0 session=ses_daae626bbffeLF2q9qsixDhfWH solution=True out_tokens=4930 CHAT
+2026-12-08T10:04:46.266583+00:00 272/500 test_3885 server=0 166.27s rc=1 session=ses_daae5a64affeEF3AvC6gnj5jZe solution=True out_tokens=24576 CAP CHAT
+2026-12-08T10:08:14.426576+00:00 273/500 test_3886 server=0 207.83s rc=1 session=ses_daae31b5fffe0K9XjBKrLnb46N solution=True out_tokens=30562 CAP CHAT
+2026-12-08T10:08:52.498528+00:00 274/500 test_3889 server=0 37.72s rc=0 session=ses_daadfee2fffehRd3kEOJFsy79o solution=True out_tokens=5606 CHAT
+2026-12-08T10:11:40.513719+00:00 275/500 test_3890 server=0 167.69s rc=1 session=ses_daadf59acffedB4wKo4NfJUktk solution=True out_tokens=24576 CAP CHAT
+2026-12-08T10:14:41.209055+00:00 276/500 test_3891 server=0 180.35s rc=1 session=ses_daadcc954ffeREYITCp4UpLdup solution=True out_tokens=26562 CAP CHAT
+2026-12-08T10:18:25.872216+00:00 277/500 test_3892 server=0 224.32s rc=1 session=ses_daada078cffeJshvbwWyCTbLNI solution=True out_tokens=32768 CAP CHAT
+2026-12-08T10:20:00.405356+00:00 278/500 test_3896 server=0 94.2s rc=0 session=ses_daad699dbffejD2loME5JnwYFe solution=True out_tokens=13870 CAP CHAT
+2026-12-08T10:23:42.512138+00:00 279/500 test_3897 server=0 221.78s rc=1 session=ses_daad52895ffevQfW17OTthZzFP solution=True out_tokens=32768 CAP CHAT
+2026-12-08T10:25:39.018230+00:00 280/500 test_3899 server=0 116.13s rc=0 session=ses_daad1c4f8ffetAU6OIguCPi7II solution=True out_tokens=17265 CAP CHAT
+2026-12-08T10:26:22.412186+00:00 281/500 test_3900 server=0 43.02s rc=0 session=ses_daacffdd7ffeHHzyIuZHCkf33k solution=True out_tokens=6409 CHAT
+2026-12-08T10:26:30.362859+00:00 282/500 test_3902 server=0 7.63s rc=0 session=ses_daacf5464ffeMrViu08xpGBOhk solution=True out_tokens=957 CHAT
+2026-12-08T10:30:12.977764+00:00 283/500 test_3904 server=0 222.28s rc=1 session=ses_daacf354effeH8cBImnHHH0Xg3 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T10:33:55.851256+00:00 284/500 test_3906 server=0 222.53s rc=1 session=ses_daacbcfa2ffeje7S7KUxja0lGF solution=True out_tokens=32768 CAP CHAT
+2026-12-08T10:37:38.068077+00:00 285/500 test_3907 server=0 221.85s rc=1 session=ses_daac86923ffeInviM4lO6TFfcV solution=True out_tokens=32768 CAP CHAT
+2026-12-08T10:41:24.709497+00:00 286/500 test_3908 server=0 226.31s rc=1 session=ses_daac50513ffexWe37Nt46ub8ng solution=True out_tokens=32768 CAP CHAT
+2026-12-08T10:44:36.661350+00:00 287/500 test_3909 server=0 191.61s rc=1 session=ses_daac18fb5ffeplAGASw7AVHIhB solution=True out_tokens=28192 CAP CHAT
+2026-12-08T10:45:09.702891+00:00 288/500 test_3914 server=0 32.73s rc=0 session=ses_daabea1cbffeWfsW2Ouqd0H9I3 solution=True out_tokens=4883 CHAT
+2026-12-08T10:48:51.633632+00:00 289/500 test_3917 server=0 221.62s rc=1 session=ses_daabe20d6ffeAFofWt0Vu9CHdv solution=True out_tokens=32768 CAP CHAT
+2026-12-08T10:51:44.817893+00:00 290/500 test_3918 server=0 172.87s rc=1 session=ses_daababe11ffeOl3UxKd9UZg5fZ solution=True out_tokens=25455 CAP CHAT
+2026-12-08T10:55:57.429988+00:00 291/500 test_3919 server=0 252.26s rc=0 session=ses_daab8198cffeQGIJGWTbLch8D0 solution=True out_tokens=36948 CAP CHAT
+2026-12-08T10:59:05.485327+00:00 292/500 test_3920 server=0 187.74s rc=1 session=ses_daab43ecbffeTvBhi2FCHO89yj solution=True out_tokens=27578 CAP CHAT
+2026-12-08T10:59:16.897506+00:00 293/500 test_3921 server=0 11.05s rc=0 session=ses_daab16022ffeoDY6W1bQlJdPyz solution=True out_tokens=1496 CHAT
+2026-12-08T11:02:44.834377+00:00 294/500 test_3922 server=0 207.62s rc=1 session=ses_daab1338effeAL0vm3pyTLYKM7 solution=True out_tokens=30270 CAP CHAT
+2026-12-08T11:05:10.167952+00:00 295/500 test_3923 server=0 144.94s rc=0 session=ses_daaae074affe3VRxIAD9vqsKgS solution=True out_tokens=21616 CAP CHAT
+2026-12-08T11:05:20.268262+00:00 296/500 test_3924 server=0 9.79s rc=0 session=ses_daaabcf7dffezJGrAYeng5VnCH solution=True out_tokens=1306 CHAT
+2026-12-08T11:08:56.196612+00:00 297/500 test_3931 server=0 215.62s rc=1 session=ses_daaaba824ffenDL4NiwPsBoeLI solution=True out_tokens=31677 CAP CHAT
+2026-12-08T11:11:07.845891+00:00 298/500 test_3933 server=0 131.31s rc=0 session=ses_daaa85ca4ffeH4lg9VGLujr7vq solution=True out_tokens=19708 CAP CHAT
+2026-12-08T11:14:15.092465+00:00 299/500 test_3934 server=0 186.91s rc=1 session=ses_daaa65a6dffe8bR5UG3rnL7tE5 solution=True out_tokens=27394 CAP CHAT
+2026-12-08T11:17:58.472771+00:00 300/500 test_3935 server=0 223.05s rc=1 session=ses_daaa37ef6ffey2yXUWVOYLNilE solution=True out_tokens=32768 CAP CHAT
+2026-12-08T11:18:11.938851+00:00 301/500 test_3936 server=0 13.12s rc=0 session=ses_daaa0166bffeQROyhdR2GZ620r solution=True out_tokens=1826 CHAT
+2026-12-08T11:21:54.657904+00:00 302/500 test_3937 server=0 222.37s rc=1 session=ses_daa9fe1c8ffepBk6GFa1M4ZUST solution=True out_tokens=32768 CAP CHAT
+2026-12-08T11:25:37.759761+00:00 303/500 test_3938 server=0 222.77s rc=1 session=ses_daa9c7bbcffehrRzBtTX6BkVE0 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T11:29:21.639084+00:00 304/500 test_3939 server=0 223.54s rc=1 session=ses_daa99143effeW3b2xJ5355vxzY solution=True out_tokens=32768 CAP CHAT
+2026-12-08T11:33:05.114142+00:00 305/500 test_3941 server=0 223.13s rc=1 session=ses_daa95a9c5ffenDhvJhYoeH4FmH solution=True out_tokens=32768 CAP CHAT
+2026-12-08T11:36:48.058268+00:00 306/500 test_3945 server=0 222.61s rc=1 session=ses_daa9240d6ffezL4E4s4yc6jXux solution=True out_tokens=32768 CAP CHAT
+2026-12-08T11:40:31.902712+00:00 307/500 test_3946 server=0 223.52s rc=1 session=ses_daa8ed9fdffeUk3ILvfKg56FYp solution=True out_tokens=32768 CAP CHAT
+2026-12-08T11:42:05.794732+00:00 308/500 test_3947 server=0 93.55s rc=0 session=ses_daa8b6f91ffejtJ2CKoaWbSyuA solution=True out_tokens=13784 CAP CHAT
+2026-12-08T11:45:49.140036+00:00 309/500 test_3948 server=0 223.0s rc=1 session=ses_daa8a00ceffehc9CLe9X4YNGPT solution=True out_tokens=32768 CAP CHAT
+2026-12-08T11:48:55.040201+00:00 310/500 test_3949 server=0 185.57s rc=1 session=ses_daa869851ffe2qfv44459OLipj solution=True out_tokens=27185 CAP CHAT
+2026-12-08T11:49:04.155615+00:00 311/500 test_3952 server=0 8.77s rc=0 session=ses_daa83c21cffeWODuxtvTGFSZwT solution=True out_tokens=1135 CHAT
+2026-12-08T11:52:47.121197+00:00 312/500 test_3956 server=0 222.64s rc=1 session=ses_daa839e79ffeNyoDecQ5DLxyx3 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T11:53:12.905862+00:00 313/500 test_3959 server=0 25.46s rc=0 session=ses_daa8037a3ffeghzQrhnyMpLhlw solution=True out_tokens=3791 CHAT
+2026-12-08T11:53:49.073615+00:00 314/500 test_3961 server=0 35.83s rc=0 session=ses_daa7fd2c9ffeostfeFpaU54oPY solution=True out_tokens=5337 CHAT
+2026-12-08T11:56:46.567902+00:00 315/500 test_3964 server=0 177.17s rc=1 session=ses_daa7f4586ffeVQ6Wn90buG0dH9 solution=True out_tokens=26081 CAP CHAT
+2026-12-08T11:57:00.033206+00:00 316/500 test_3965 server=0 13.14s rc=0 session=ses_daa7c9045ffeZ0T7h1Araj2rsu solution=True out_tokens=1809 CHAT
+2026-12-08T11:57:28.020161+00:00 317/500 test_3970 server=0 27.66s rc=0 session=ses_daa7c5bc1ffewdO7Nbfi820hG8 solution=True out_tokens=4087 CHAT
+2026-12-08T12:01:10.057928+00:00 318/500 test_3973 server=0 221.71s rc=1 session=ses_daa7bee65ffeky54d7L8K1Usof solution=True out_tokens=32768 CAP CHAT
+2026-12-08T12:04:52.531485+00:00 319/500 test_3976 server=0 222.14s rc=1 session=ses_daa788af4ffes8F3mWfgmMMeaK solution=True out_tokens=32768 CAP CHAT
+2026-12-08T12:05:05.912211+00:00 320/500 test_3977 server=0 13.03s rc=0 session=ses_daa7525fcffeMfkNzQSNhM8mqV solution=True out_tokens=1831 CHAT
+2026-12-08T12:05:40.079113+00:00 321/500 test_3978 server=0 33.83s rc=0 session=ses_daa74f1b5ffeZ3ODABasOJGJhh solution=True out_tokens=5168 CHAT
+2026-12-08T12:09:23.358451+00:00 322/500 test_3981 server=0 222.93s rc=1 session=ses_daa746c34ffe7i6dhJhM0dNvk3 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T12:13:06.811290+00:00 323/500 test_3982 server=0 223.13s rc=1 session=ses_daa71040bffeuxytBMRzVcQ87E solution=True out_tokens=32768 CAP CHAT
+2026-12-08T12:17:11.617247+00:00 324/500 test_3983 server=0 244.48s rc=1 session=ses_daa6d9b26ffefzO9x5tMoeKq49 solution=True out_tokens=35960 CAP CHAT
+2026-12-08T12:19:59.406508+00:00 325/500 test_3984 server=0 167.45s rc=1 session=ses_daa69def3ffeiz0SDJ5B2atVHk solution=True out_tokens=24576 CAP CHAT
+2026-12-08T12:23:41.803542+00:00 326/500 test_3985 server=0 222.04s rc=1 session=ses_daa674f76ffeph9Z4gtiHPGWBV solution=True out_tokens=32768 CAP CHAT
+2026-12-08T12:24:02.416781+00:00 327/500 test_3986 server=0 20.28s rc=0 session=ses_daa63ead6ffe7Wk0IF6a2D7d0J solution=True out_tokens=2978 CHAT
+2026-12-08T12:24:32.680014+00:00 328/500 test_3987 server=0 29.94s rc=0 session=ses_daa639a32ffeEiPTWPMQWpTXX6 solution=True out_tokens=4469 CHAT
+2026-12-08T12:28:20.446716+00:00 329/500 test_3994 server=0 227.43s rc=1 session=ses_daa6323ffffeUX8RFhPXwzEQxv solution=True out_tokens=32768 CAP CHAT
+2026-12-08T12:28:50.140883+00:00 330/500 test_3995 server=0 29.36s rc=0 session=ses_daa5faa4dffe7WXJZATDfSEWk7 solution=True out_tokens=4393 CHAT
+2026-12-08T12:32:30.788083+00:00 331/500 test_3998 server=0 220.3s rc=1 session=ses_daa5f3650ffeYW3WI5adKkkjD5 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T12:35:18.081014+00:00 332/500 test_3999 server=0 166.94s rc=1 session=ses_daa5bd85affeAxTsH05fINkXMs solution=True out_tokens=24576 CAP CHAT
+2026-12-08T12:38:59.084694+00:00 333/500 test_4001 server=0 220.64s rc=1 session=ses_daa594af4ffel0UZaxu5PB2a4N solution=True out_tokens=32768 CAP CHAT
+2026-12-08T12:39:37.969436+00:00 334/500 test_4004 server=0 38.56s rc=0 session=ses_daa55eba7ffenTZuTzTaEM9bAV solution=True out_tokens=5805 CHAT
+2026-12-08T12:39:47.790799+00:00 335/500 test_4008 server=0 9.5s rc=0 session=ses_daa5553c1ffeD14fwNPn56FGym solution=True out_tokens=1270 CHAT
+2026-12-08T12:40:03.612671+00:00 336/500 test_4013 server=0 15.49s rc=0 session=ses_daa552d33ffek9BqqsMyCKSO6y solution=True out_tokens=2231 CHAT
+2026-12-08T12:44:23.823961+00:00 337/500 test_4022 server=0 259.86s rc=1 session=ses_daa54ef9bffeQzdrD5mkbnrfE8 solution=True out_tokens=38959 CAP CHAT
+2026-12-08T12:48:04.318373+00:00 338/500 test_4028 server=0 220.14s rc=1 session=ses_daa50f718ffeud2AAc8ODS40Ev solution=True out_tokens=32768 CAP CHAT
+2026-12-08T12:52:24.370364+00:00 339/500 test_4030 server=0 259.7s rc=1 session=ses_daa4d99c9ffejo8qsNDJsMb1ei solution=True out_tokens=38709 CAP CHAT
+2026-12-08T12:56:04.287276+00:00 340/500 test_4033 server=0 219.59s rc=1 session=ses_daa49a1edffeVWJuLl9m91fi0r solution=True out_tokens=32768 CAP CHAT
+2026-12-08T12:58:49.912034+00:00 341/500 test_4035 server=0 165.29s rc=1 session=ses_daa4646caffeOVOODQ1d3G3Vih solution=True out_tokens=24576 CAP CHAT
+2026-12-08T13:02:30.740589+00:00 342/500 test_4049 server=0 220.46s rc=1 session=ses_daa43bf8fffeTa14lmJ4h2sTX0 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T13:06:49.145283+00:00 343/500 test_4052 server=0 258.09s rc=1 session=ses_daa406164ffeiTk7icZ3zEFMgD solution=True out_tokens=38746 CAP CHAT
+2026-12-08T13:07:28.431475+00:00 344/500 test_4054 server=0 38.97s rc=0 session=ses_daa3c6ff7ffeTOGOsLw6LUTNlg solution=True out_tokens=5883 CHAT
+2026-12-08T13:11:32.527357+00:00 345/500 test_4063 server=0 243.75s rc=1 session=ses_daa3bd658ffe1VxN0NXJBN4t55 solution=True out_tokens=36428 CAP CHAT
+2026-12-08T13:12:03.255829+00:00 346/500 test_4065 server=0 30.41s rc=0 session=ses_daa381cd4ffegP4Bc1NgvqpveI solution=True out_tokens=4572 CHAT
+2026-12-08T13:12:09.924003+00:00 347/500 test_4071 server=0 6.33s rc=0 session=ses_daa37a4faffeO7vk0KUvqldXUm solution=True out_tokens=763 CHAT
+2026-12-08T13:12:14.730415+00:00 348/500 test_4073 server=0 4.49s rc=0 session=ses_daa378ae6ffej3Elg3SEc7he55 solution=True out_tokens=469 CHAT
+2026-12-08T13:14:59.832296+00:00 349/500 test_4076 server=0 164.78s rc=1 session=ses_daa377822ffeeqdzCPpLXlfR2s solution=True out_tokens=24576 CAP CHAT
+2026-12-08T13:15:08.742342+00:00 350/500 test_4077 server=0 8.6s rc=0 session=ses_daa34f318ffep5AhXrGPBuVMgU solution=True out_tokens=1148 CHAT
+2026-12-08T13:15:35.267161+00:00 351/500 test_4081 server=0 26.2s rc=0 session=ses_daa34d060ffeha16PsdyfBnMjr solution=True out_tokens=3550 CHAT
+2026-12-08T13:17:47.011319+00:00 352/500 test_4088 server=0 131.33s rc=0 session=ses_daa3468d2ffedzHa8Bwrd2r9p4 solution=True out_tokens=18031 CAP CHAT
+2026-12-08T13:21:25.160636+00:00 353/500 test_4089 server=0 217.82s rc=1 session=ses_daa326639ffev3Fsr0FY03VZeZ solution=True out_tokens=29626 CAP CHAT
+2026-12-08T13:24:37.182418+00:00 354/500 test_4095 server=0 191.69s rc=1 session=ses_daa2f1221ffe6Z5Z0BT9o1v3TT solution=True out_tokens=26824 CAP CHAT
+2026-12-08T13:28:38.321420+00:00 355/500 test_4097 server=0 240.8s rc=1 session=ses_daa2c23e0ffeJHy4wVMDndyN1F solution=True out_tokens=32768 CAP CHAT
+2026-12-08T13:28:45.522449+00:00 356/500 test_4102 server=0 6.88s rc=0 session=ses_daa2875f7ffe1zQuFFI4qtj7pP solution=True out_tokens=861 CHAT
+2026-12-08T13:32:47.388821+00:00 357/500 test_4103 server=0 241.54s rc=1 session=ses_daa2859efffeJKqp02cW0VdyZK solution=True out_tokens=32768 CAP CHAT
+2026-12-08T13:32:53.616984+00:00 358/500 test_4104 server=0 5.91s rc=0 session=ses_daa24a7f9ffe1MJ5QcwPYTxats solution=True out_tokens=618 CHAT
+2026-12-08T13:36:51.879603+00:00 359/500 test_4108 server=0 237.94s rc=1 session=ses_daa2490c6ffeMM9vT2mNih3W74 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T13:37:13.806580+00:00 360/500 test_4112 server=0 21.61s rc=0 session=ses_daa20ee05ffe0WA1sAxAdr04HS solution=True out_tokens=3153 CHAT
+2026-12-08T13:37:22.624123+00:00 361/500 test_4113 server=0 8.49s rc=0 session=ses_daa20986fffePCGcoS7hCkE6y4 solution=True out_tokens=1135 CHAT
+2026-12-08T13:37:38.729800+00:00 362/500 test_4117 server=0 15.78s rc=0 session=ses_daa2075e0ffeIDCpyNz1P7427c solution=True out_tokens=2296 CHAT
+2026-12-08T13:37:53.126718+00:00 363/500 test_4122 server=0 14.09s rc=0 session=ses_daa20370dffeRjh7w68xgDw9V8 solution=True out_tokens=2015 CHAT
+2026-12-08T13:38:02.705352+00:00 364/500 test_4124 server=0 9.25s rc=0 session=ses_daa1ffec1ffeBWokP6BFNI4TD6 solution=True out_tokens=1231 CHAT
+2026-12-08T13:38:11.406085+00:00 365/500 test_4127 server=0 8.37s rc=0 session=ses_daa1fd943ffeJh37P0rBGKN3A1 solution=True out_tokens=1095 CHAT
+2026-12-08T13:40:56.826973+00:00 366/500 test_4137 server=0 165.08s rc=1 session=ses_daa1fb762ffeyfjSzA6jgulzQB solution=True out_tokens=24576 CAP CHAT
+2026-12-08T13:43:43.140185+00:00 367/500 test_4138 server=0 165.95s rc=1 session=ses_daa1d3122ffeO9yhMrPP92tSL3 solution=True out_tokens=24576 CAP CHAT
+2026-12-08T13:43:46.852230+00:00 368/500 test_4141 server=0 3.36s rc=0 session=ses_daa1aa790ffeL7qBAHN6cHUptC solution=True out_tokens=265 CHAT
+2026-12-08T13:47:26.877700+00:00 369/500 test_4151 server=0 219.67s rc=1 session=ses_daa1a98ecffe2odcg05X0lQLZJ solution=True out_tokens=32768 CAP CHAT
+2026-12-08T13:47:58.585233+00:00 370/500 test_4152 server=0 31.36s rc=0 session=ses_daa173d93ffe4t3V93d9GI7y9R solution=True out_tokens=4721 CHAT
+2026-12-08T13:51:37.988368+00:00 371/500 test_4156 server=0 219.07s rc=1 session=ses_daa16c1bfffeHxobtI7893112h solution=True out_tokens=32768 CAP CHAT
+2026-12-08T13:55:16.230398+00:00 372/500 test_4167 server=0 217.91s rc=1 session=ses_daa1368b0ffeU56VpcpOzbzO4b solution=True out_tokens=32768 CAP CHAT
+2026-12-08T13:55:21.058835+00:00 373/500 test_4170 server=0 4.5s rc=0 session=ses_daa101420ffelqkYgZMjVKOCL1 solution=True out_tokens=449 CHAT
+2026-12-08T13:55:28.785768+00:00 374/500 test_4172 server=0 7.42s rc=0 session=ses_daa100153ffePacDzc4FHyJbRW solution=True out_tokens=945 CHAT
+2026-12-08T13:58:05.245864+00:00 375/500 test_4174 server=0 156.02s rc=0 session=ses_daa0fe2f6ffemCDS4R4xnq9pL5 solution=True out_tokens=23589 CAP CHAT
+2026-12-08T13:58:09.529630+00:00 376/500 test_4176 server=0 3.93s rc=0 session=ses_daa0d7fcfffeVYc2itcaunBBKr solution=True out_tokens=364 CHAT
+2026-12-08T13:58:16.021796+00:00 377/500 test_4177 server=0 6.15s rc=0 session=ses_daa0d6f2affeH6VrhqYNBYhc6s solution=True out_tokens=744 CHAT
+2026-12-08T13:58:26.616519+00:00 378/500 test_4178 server=0 10.29s rc=0 session=ses_daa0d55e7ffe1rlOPhv4oAx7EP solution=True out_tokens=1396 CHAT
+2026-12-08T13:58:31.635752+00:00 379/500 test_4180 server=0 4.72s rc=0 session=ses_daa0d2c76ffeQOxR0zMmeVIoFR solution=True out_tokens=518 CHAT
+2026-12-08T13:58:38.453535+00:00 380/500 test_4186 server=0 6.48s rc=0 session=ses_daa0d18c5ffeieAsBoNX54vGsb solution=True out_tokens=868 CHAT
+2026-12-08T14:02:17.923531+00:00 381/500 test_4193 server=0 219.12s rc=1 session=ses_daa0cfd39ffe0qCfFBfmo6cKvd solution=True out_tokens=32768 CAP CHAT
+2026-12-08T14:06:17.315811+00:00 382/500 test_4207 server=0 239.04s rc=1 session=ses_daa09a4f6ffeZ9Kw2nFouCH0Gt solution=True out_tokens=35843 CAP CHAT
+2026-12-08T14:06:27.697304+00:00 383/500 test_4216 server=0 10.07s rc=0 session=ses_daa05fdb6ffe6IcL5rch5855v9 solution=True out_tokens=1411 CHAT
+2026-12-08T14:08:07.144626+00:00 384/500 test_4227 server=0 99.11s rc=0 session=ses_daa05d541ffeWEUK41eql8fNdQ solution=True out_tokens=14720 CAP CHAT
+2026-12-08T14:08:13.038277+00:00 385/500 test_4229 server=0 5.55s rc=0 session=ses_daa0450d8ffeDpypuCq5aClnnd solution=True out_tokens=656 CHAT
+2026-12-08T14:08:22.580800+00:00 386/500 test_4230 server=0 9.2s rc=0 session=ses_daa0439cfffeE4lXVWvPFLSH64 solution=True out_tokens=1237 CHAT
+2026-12-08T14:12:03.153255+00:00 387/500 test_4233 server=0 220.23s rc=1 session=ses_daa041461ffe623ggpvoxu87Sx solution=True out_tokens=32768 CAP CHAT
+2026-12-08T14:14:12.184022+00:00 388/500 test_4236 server=0 128.64s rc=0 session=ses_daa00b6d4ffefwAn5JfbSBE7cB solution=True out_tokens=19425 CAP CHAT
+2026-12-08T14:16:57.946063+00:00 389/500 test_4237 server=0 165.41s rc=1 session=ses_da9febedfffeyTwR6oiWJ7BXfx solution=True out_tokens=24576 CAP CHAT
+2026-12-08T14:17:05.306495+00:00 390/500 test_4238 server=0 7.03s rc=0 session=ses_da9fc3754ffemP4xCE5ydDN3Uw solution=True out_tokens=853 CHAT
+2026-12-08T14:17:16.064769+00:00 391/500 test_4241 server=0 10.45s rc=0 session=ses_da9fc1a90ffekCR5Gl4xHwi8eU solution=True out_tokens=1437 CHAT
+2026-12-08T14:17:22.763738+00:00 392/500 test_4246 server=0 6.35s rc=0 session=ses_da9fbf071ffeQQd8tggFTnWwWK solution=True out_tokens=759 CHAT
+2026-12-08T14:18:07.388579+00:00 393/500 test_4247 server=0 44.26s rc=0 session=ses_da9fbd672ffezfqZ8ZpHKPBcne solution=True out_tokens=6715 CHAT
+2026-12-08T14:18:11.007095+00:00 394/500 test_4254 server=0 3.27s rc=0 session=ses_da9fb2819ffeukdwlMXUP7NIjJ solution=True out_tokens=266 CHAT
+2026-12-08T14:18:14.514207+00:00 395/500 test_4261 server=0 3.19s rc=0 session=ses_da9fb199cffez6V4wHg1jic92H solution=True out_tokens=311 CHAT
+2026-12-08T14:18:21.001458+00:00 396/500 test_4262 server=0 6.15s rc=0 session=ses_da9fb0c28ffe934qA5pXBmwAjr solution=True out_tokens=725 CHAT
+2026-12-08T14:21:59.835214+00:00 397/500 test_4266 server=0 218.5s rc=1 session=ses_da9faf2d1ffeG8qsnzlwc3PbuE solution=True out_tokens=32768 CAP CHAT
+2026-12-08T14:25:39.275236+00:00 398/500 test_4268 server=0 219.12s rc=1 session=ses_da9f79c16ffeo4y9X9mYqOKhAf solution=True out_tokens=32768 CAP CHAT
+2026-12-08T14:26:14.851835+00:00 399/500 test_4273 server=0 35.26s rc=0 session=ses_da9f442e6ffeH0MJx7Zv2Q9ji6 solution=True out_tokens=5308 CHAT
+2026-12-08T14:29:55.987926+00:00 400/500 test_4286 server=0 220.79s rc=1 session=ses_da9f3b7e4ffe93DsEznr2Fjwp0 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T14:33:36.304166+00:00 401/500 test_4287 server=0 219.98s rc=1 session=ses_da9f05806ffeYAZXrUq1NKXHLe solution=True out_tokens=32768 CAP CHAT
+2026-12-08T14:34:06.113953+00:00 402/500 test_4288 server=0 29.48s rc=0 session=ses_da9ecfb89ffe0uCGEU8QhByZD6 solution=True out_tokens=4452 CHAT
+2026-12-08T14:34:17.640472+00:00 403/500 test_4290 server=0 11.17s rc=0 session=ses_da9ec870affezEwGhqq99c5w0M solution=True out_tokens=1530 CHAT
+2026-12-08T14:34:36.309751+00:00 404/500 test_4291 server=0 18.33s rc=0 session=ses_da9ec59ebfferCtGbAwQZyYXUk solution=True out_tokens=2711 CHAT
+2026-12-08T14:34:43.870664+00:00 405/500 test_4293 server=0 7.23s rc=0 session=ses_da9ec10cbffeLs0UDZ82ztSrv6 solution=True out_tokens=838 CHAT
+2026-12-08T14:37:41.455667+00:00 406/500 test_4298 server=0 177.26s rc=1 session=ses_da9ebf39affeIENo5dbwqieFL2 solution=True out_tokens=26328 CAP CHAT
+2026-12-08T14:37:48.818888+00:00 407/500 test_4301 server=0 7.03s rc=0 session=ses_da9e93dd6ffeLOgKM1omM12uEQ solution=True out_tokens=957 CHAT
+2026-12-08T14:38:01.649773+00:00 408/500 test_4313 server=0 12.51s rc=0 session=ses_da9e920faffehqEZ2B2nYsK7WV solution=True out_tokens=1777 CHAT
+2026-12-08T14:38:08.445475+00:00 409/500 test_4317 server=0 6.48s rc=0 session=ses_da9e8eee6ffeLDwS7OTYBhJBP0 solution=True out_tokens=787 CHAT
+2026-12-08T14:38:49.008791+00:00 410/500 test_4323 server=0 40.23s rc=0 session=ses_da9e8d450ffepqC8VSvaB5qXEG solution=True out_tokens=6043 CHAT
+2026-12-08T14:38:54.555879+00:00 411/500 test_4332 server=0 5.21s rc=0 session=ses_da9e83602ffeh8Ew41uGUv2vog solution=True out_tokens=581 CHAT
+2026-12-08T14:41:22.485969+00:00 412/500 test_4340 server=0 147.51s rc=0 session=ses_da9e8205affe8362BBvJJW8CbG solution=True out_tokens=22174 CAP CHAT
+2026-12-08T14:45:02.958680+00:00 413/500 test_4341 server=0 220.12s rc=1 session=ses_da9e5de78ffe3OWKEjpXOTngQk solution=True out_tokens=32768 CAP CHAT
+2026-12-08T14:45:13.815890+00:00 414/500 test_4349 server=0 10.53s rc=0 session=ses_da9e28141ffen8rg6z9deP7sgk solution=True out_tokens=1429 CHAT
+2026-12-08T14:48:38.921521+00:00 415/500 test_4350 server=0 204.78s rc=1 session=ses_da9e256b9ffekfGc8GMyKGImv6 solution=True out_tokens=30545 CAP CHAT
+2026-12-08T14:48:43.879248+00:00 416/500 test_4362 server=0 4.63s rc=0 session=ses_da9df359fffeJ7qnIwYXzfSpE0 solution=True out_tokens=476 CHAT
+2026-12-08T14:48:46.782368+00:00 417/500 test_4366 server=0 2.56s rc=0 session=ses_da9df224cffei7hXO21iy7rFFy solution=True out_tokens=144 CHAT
+2026-12-08T14:48:53.211697+00:00 418/500 test_4370 server=0 6.09s rc=0 session=ses_da9df16eeffesVxbieJp15aJCS solution=True out_tokens=726 CHAT
+2026-12-08T14:48:58.243247+00:00 419/500 test_4385 server=0 4.7s rc=0 session=ses_da9defde6ffeVGRtRVgnm62zxc solution=True out_tokens=501 CHAT
+2026-12-08T14:52:38.881909+00:00 420/500 test_4389 server=0 220.31s rc=1 session=ses_da9deea12ffe47aTW6ePKq1gen solution=True out_tokens=32768 CAP CHAT
+2026-12-08T14:56:19.432843+00:00 421/500 test_4392 server=0 220.2s rc=1 session=ses_da9db8c40ffeoR3tCg4LprHG5K solution=True out_tokens=32768 CAP CHAT
+2026-12-08T14:57:02.432100+00:00 422/500 test_4393 server=0 42.63s rc=0 session=ses_da9d82e9fffepJuaSDOUzQXeT9 solution=True out_tokens=6442 CHAT
+2026-12-08T15:00:36.736171+00:00 423/500 test_4395 server=0 213.98s rc=1 session=ses_da9d786d5ffe5GR3Lu7DzG5zKx solution=True out_tokens=32167 CAP CHAT
+2026-12-08T15:01:09.438868+00:00 424/500 test_4401 server=0 32.38s rc=0 session=ses_da9d441b3ffe6zHBdJwtlE42p2 solution=True out_tokens=4894 CHAT
+2026-12-08T15:01:16.915466+00:00 425/500 test_4404 server=0 7.13s rc=0 session=ses_da9d3c1f2ffeRlB4FtSrwbiYpY solution=True out_tokens=883 CHAT
+2026-12-08T15:02:03.184520+00:00 426/500 test_4409 server=0 45.9s rc=0 session=ses_da9d3a4baffem9XCuipb9tBNPZ solution=True out_tokens=6982 CHAT
+2026-12-08T15:05:00.752746+00:00 427/500 test_4410 server=0 177.24s rc=1 session=ses_da9d2efdfffeB2g8fgk4Xg5A0G solution=True out_tokens=26481 CAP CHAT
+2026-12-08T15:05:36.733359+00:00 428/500 test_4412 server=0 35.65s rc=0 session=ses_da9d03a58ffeZajZNmCZo5gTns solution=True out_tokens=5464 CHAT
+2026-12-08T15:05:50.506900+00:00 429/500 test_4413 server=0 13.45s rc=0 session=ses_da9cfadd7ffeP4Et103VilDRSv solution=True out_tokens=1906 CHAT
+2026-12-08T15:05:56.727960+00:00 430/500 test_4418 server=0 5.87s rc=0 session=ses_da9cf7805ffe71ia89FZAZ00aY solution=True out_tokens=683 CHAT
+2026-12-08T15:07:42.972673+00:00 431/500 test_4429 server=0 105.91s rc=0 session=ses_da9cf5fc1ffevIrkthk0VWSDL5 solution=True out_tokens=15892 CAP CHAT
+2026-12-08T15:10:28.308653+00:00 432/500 test_4432 server=0 164.99s rc=1 session=ses_da9cdc073ffeejnsowmhMbvfXQ solution=True out_tokens=24576 CAP CHAT
+2026-12-08T15:14:07.452023+00:00 433/500 test_4435 server=0 218.8s rc=1 session=ses_da9cb3ae3ffeCVvDx5hQT4OeP7 solution=True out_tokens=32768 CAP CHAT
+2026-12-08T15:14:48.733584+00:00 434/500 test_4455 server=0 40.89s rc=0 session=ses_da9c7e2e0ffe73V2HYARepNt8q solution=True out_tokens=6286 CHAT
+2026-12-08T15:15:10.200554+00:00 435/500 test_4459 server=0 21.15s rc=0 session=ses_da9c7416affeff8A8YZUNUACPa solution=True out_tokens=3106 CHAT
+2026-12-08T15:15:23.474842+00:00 436/500 test_4465 server=0 12.93s rc=0 session=ses_da9c6edbbffelyPdyIch5vqdiq solution=True out_tokens=1854 CHAT
+2026-12-08T15:18:09.341034+00:00 437/500 test_4472 server=0 165.51s rc=1 session=ses_da9c6b9e6ffe3bpVlfOVihicVt solution=True out_tokens=24576 CAP CHAT
+2026-12-08T15:18:14.413304+00:00 438/500 test_4486 server=0 4.75s rc=0 session=ses_da9c431f1ffe592xaFUOZWuxfQ solution=True out_tokens=522 CHAT
+2026-12-08T15:18:38.983134+00:00 439/500 test_4491 server=0 24.24s rc=0 session=ses_da9c41e19ffeWgBuoj3CK5sV01 solution=True out_tokens=3675 CHAT
+2026-12-08T15:18:43.432409+00:00 440/500 test_4496 server=0 4.06s rc=0 session=ses_da9c3be22ffedbdQibvQzEQTwo solution=True out_tokens=397 CHAT
+2026-12-08T15:18:50.078665+00:00 441/500 test_4497 server=0 6.31s rc=0 session=ses_da9c3acaeffeFbCtevkRC25n00 solution=True out_tokens=767 CHAT
+2026-12-08T15:18:55.935258+00:00 442/500 test_4500 server=0 5.52s rc=0 session=ses_da9c392c9ffeLL5gaW0GftjJrv solution=True out_tokens=638 CHAT
+2026-12-08T15:20:47.768101+00:00 443/500 test_4506 server=0 111.47s rc=0 session=ses_da9c37be2ffeD1p6IVdbjsDUHD solution=True out_tokens=16944 CAP CHAT
+2026-12-08T15:24:28.006281+00:00 444/500 test_4513 server=0 219.9s rc=1 session=ses_da9c1c70affem6vSqtjj3ehTKa solution=True out_tokens=32768 CAP CHAT
+2026-12-08T15:24:37.282760+00:00 445/500 test_4525 server=0 8.95s rc=0 session=ses_da9be6ab5ffeL5gUWJMloycxPu solution=True out_tokens=1175 CHAT
+2026-12-08T15:24:42.758703+00:00 446/500 test_4528 server=0 5.15s rc=0 session=ses_da9be4674ffejXEvnDjewEP8Sa solution=True out_tokens=654 CHAT
+2026-12-08T15:24:46.641421+00:00 447/500 test_4539 server=0 3.58s rc=0 session=ses_da9be3125ffe1WjgW3yBd4p5iM solution=True out_tokens=324 CHAT
+2026-12-08T15:27:01.029569+00:00 448/500 test_4540 server=0 134.07s rc=0 session=ses_da9be21e8ffeZsiwfAqz7ZsESw solution=True out_tokens=19911 CAP CHAT
+2026-12-08T15:27:14.104516+00:00 449/500 test_4545 server=0 12.72s rc=0 session=ses_da9bc14f7ffedTTkaPadyHTOpu solution=True out_tokens=1808 CHAT
+2026-12-08T15:27:20.111278+00:00 450/500 test_4547 server=0 5.67s rc=0 session=ses_da9bbe1f4ffeqVzqUbgnMz4z5B solution=True out_tokens=653 CHAT
+2026-12-08T15:27:59.713063+00:00 451/500 test_4549 server=0 39.27s rc=0 session=ses_da9bbca67ffeAMqHyb01h9LeXl solution=True out_tokens=5932 CHAT
+2026-12-08T15:28:08.753110+00:00 452/500 test_4569 server=0 8.7s rc=0 session=ses_da9bb2fa2fferR7Ij3jZrZiCA8 solution=True out_tokens=1146 CHAT
+2026-12-08T15:30:54.708024+00:00 453/500 test_4571 server=0 165.6s rc=1 session=ses_da9bb0c68ffeGRAcuP1R93Pd7N solution=True out_tokens=24576 CAP CHAT
+2026-12-08T15:33:40.603878+00:00 454/500 test_4574 server=0 165.54s rc=1 session=ses_da9b88437ffeunieEjZbDEwnsM solution=True out_tokens=24576 CAP CHAT
+2026-12-08T15:33:45.973946+00:00 455/500 test_4577 server=0 5.03s rc=0 session=ses_da9b5fc2dffeRPSinrRm2H8wNA solution=True out_tokens=540 CHAT
+2026-12-08T15:34:01.594957+00:00 456/500 test_4579 server=0 15.28s rc=0 session=ses_da9b5e72dffe2KbwPd5w66t16v solution=True out_tokens=2214 CHAT
+2026-12-08T15:34:06.425489+00:00 457/500 test_4582 server=0 4.5s rc=0 session=ses_da9b5aa16ffe0UKmRthhBmqPAw solution=True out_tokens=444 CHAT
+2026-12-08T15:34:13.281941+00:00 458/500 test_4586 server=0 6.52s rc=0 session=ses_da9b59735ffe6Zanzn3aV44BTi solution=True out_tokens=790 CHAT
+2026-12-08T15:37:52.808043+00:00 459/500 test_4591 server=0 219.18s rc=1 session=ses_da9b57c76ffeqvCtKImQzBc7xD solution=True out_tokens=32768 CAP CHAT
+2026-12-08T15:37:58.225586+00:00 460/500 test_4593 server=0 5.08s rc=0 session=ses_da9b22318ffexRymmQn3310dgF solution=True out_tokens=561 CHAT
+2026-12-08T15:38:18.969732+00:00 461/500 test_4594 server=0 20.39s rc=0 session=ses_da9b20de4ffe4qtvjqiEcE3x66 solution=True out_tokens=3104 CHAT
+2026-12-08T15:38:22.154729+00:00 462/500 test_4598 server=0 2.84s rc=0 session=ses_da9b1bcd5ffeItfzxkTPdfYxIC solution=True out_tokens=206 CHAT
+2026-12-08T15:42:22.683399+00:00 463/500 test_4602 server=0 240.18s rc=1 session=ses_da9b1b063ffeuKtjDf358Uofec solution=True out_tokens=35952 CAP CHAT
+2026-12-08T15:42:26.975859+00:00 464/500 test_4606 server=0 3.97s rc=0 session=ses_da9ae04ecffeffob4wZKFkgHJX solution=True out_tokens=369 CHAT
+2026-12-08T15:42:39.170624+00:00 465/500 test_4608 server=0 11.89s rc=0 session=ses_da9adf41cffes3n5zimJYsUgp9 solution=True out_tokens=1683 CHAT
+2026-12-08T15:45:36.100928+00:00 466/500 test_4617 server=0 176.58s rc=1 session=ses_da9adc474ffelyN2Bi4xm2g9ry solution=True out_tokens=26354 CAP CHAT
+2026-12-08T15:46:16.885219+00:00 467/500 test_4619 server=0 40.44s rc=0 session=ses_da9ab1147ffegINqy6HIQ5miDR solution=True out_tokens=6135 CHAT
+2026-12-08T15:46:25.217348+00:00 468/500 test_4622 server=0 7.99s rc=0 session=ses_da9aa71d9ffeNpa8ZmHMFzv1K9 solution=True out_tokens=1053 CHAT
+2026-12-08T15:46:39.630935+00:00 469/500 test_4632 server=0 14.11s rc=0 session=ses_da9aa515dffeBRsMB6J0yoKrfB solution=True out_tokens=2121 CHAT
+2026-12-08T15:50:19.127901+00:00 470/500 test_4633 server=0 219.14s rc=1 session=ses_da9aa1924ffeYn4xXI5QZTDAFs solution=True out_tokens=32768 CAP CHAT
+2026-12-08T15:50:35.369541+00:00 471/500 test_4640 server=0 15.91s rc=0 session=ses_da9a6bfb5ffew7UVgbXz0vb4FC solution=True out_tokens=2282 CHAT
+2026-12-08T15:52:11.535515+00:00 472/500 test_4646 server=0 95.83s rc=0 session=ses_da9a68045ffe2GyBD4JgRORtui solution=True out_tokens=14562 CAP CHAT
+2026-12-08T15:52:29.579652+00:00 473/500 test_4648 server=0 17.72s rc=0 session=ses_da9a5089effe5gPYTo9QG1Mu8L solution=True out_tokens=2573 CHAT
+2026-12-08T15:52:52.285337+00:00 474/500 test_4651 server=0 22.37s rc=0 session=ses_da9a4c220ffebdq1T0sHo1u76N solution=True out_tokens=3347 CHAT
+2026-12-08T15:56:32.876970+00:00 475/500 test_4657 server=0 220.26s rc=1 session=ses_da9a46982ffeTUhLCxPaoBw2Om solution=True out_tokens=32768 CAP CHAT
+2026-12-08T15:56:36.672307+00:00 476/500 test_4663 server=0 3.45s rc=0 session=ses_da9a10bceffeDcCcq9bzP9UoGk solution=True out_tokens=302 CHAT
+2026-12-08T15:56:45.027588+00:00 477/500 test_4670 server=0 8.04s rc=0 session=ses_da9a0fce8ffeoTU48CeUAaLWHC solution=True out_tokens=1051 CHAT
+2026-12-08T15:56:56.559030+00:00 478/500 test_4672 server=0 11.2s rc=0 session=ses_da9a0dc4bffejfoLeeIx2XJPO3 solution=True out_tokens=1716 CHAT
+2026-12-08T15:57:00.181466+00:00 479/500 test_4674 server=0 3.27s rc=0 session=ses_da9a0af55ffe2gkc7pooG2GSmm solution=True out_tokens=391 CHAT
+2026-12-08T15:57:17.227201+00:00 480/500 test_4677 server=0 16.52s rc=0 session=ses_da9a0a0c1ffeksRVDPvPWvONg7 solution=True out_tokens=2212 CHAT
+2026-12-08T16:00:48.105017+00:00 481/500 test_4685 server=0 210.57s rc=1 session=ses_da9a05d9effeyVR6mYUrQNIovh solution=True out_tokens=31144 CAP CHAT
+2026-12-08T16:01:01.286419+00:00 482/500 test_4691 server=0 12.85s rc=0 session=ses_da99d26b7ffeyYbG0WCoUjHF5O solution=True out_tokens=1811 CHAT
+2026-12-08T16:01:10.003569+00:00 483/500 test_4692 server=0 8.41s rc=0 session=ses_da99cf323ffepUvEyXLxRINaAt solution=True out_tokens=1091 CHAT
+2026-12-08T16:01:14.411851+00:00 484/500 test_4693 server=0 4.05s rc=0 session=ses_da99cd128ffeCuYmkccp5lyCMU solution=True out_tokens=385 CHAT
+2026-12-08T16:01:22.213370+00:00 485/500 test_4694 server=0 7.47s rc=0 session=ses_da99cbfe8ffeouAGTlSjuS8dU6 solution=True out_tokens=968 CHAT
+2026-12-08T16:01:26.041323+00:00 486/500 test_4696 server=0 3.51s rc=0 session=ses_da99ca182ffexNSPhhfVXYyFnA solution=True out_tokens=290 CHAT
+2026-12-08T16:01:29.918468+00:00 487/500 test_4702 server=0 3.57s rc=0 session=ses_da99c928affeYRm7w209IjffME solution=True out_tokens=318 CHAT
+2026-12-08T16:05:09.216672+00:00 488/500 test_4703 server=0 218.97s rc=1 session=ses_da99c8354ffeMM0NFGnpORCDiA solution=True out_tokens=32768 CAP CHAT
+2026-12-08T16:05:37.239124+00:00 489/500 test_4704 server=0 27.71s rc=0 session=ses_da9992ab3ffewhvN6B4ZLIrHER solution=True out_tokens=4147 CHAT
+2026-12-08T16:05:44.072727+00:00 490/500 test_4708 server=0 6.52s rc=0 session=ses_da998bcefffeXw7kbRUQrzkR4C solution=True out_tokens=772 CHAT
+2026-12-08T16:06:16.611741+00:00 491/500 test_4712 server=0 32.2s rc=0 session=ses_da998a298ffefDid7kHJtR00Ec solution=True out_tokens=4857 CHAT
+2026-12-08T16:09:10.288644+00:00 492/500 test_4713 server=0 173.15s rc=1 session=ses_da998238cffeYrba3EX5gzaECi solution=True out_tokens=25335 CAP CHAT
+2026-12-08T16:09:21.492251+00:00 493/500 test_4716 server=0 10.72s rc=0 session=ses_da9957c3effeUEi6PaSTdoRNtP solution=True out_tokens=1316 CHAT
+2026-12-08T16:09:28.079331+00:00 494/500 test_4717 server=0 6.08s rc=0 session=ses_da9955083ffe0f5crbBGt6nY45 solution=True out_tokens=594 CHAT
+2026-12-08T16:09:36.994621+00:00 495/500 test_4718 server=0 8.41s rc=0 session=ses_da99536d8ffeRHV7xLNwDf61IG solution=True out_tokens=982 CHAT
+2026-12-08T16:09:44.295260+00:00 496/500 test_4720 server=0 6.78s rc=0 session=ses_da9951411ffeUy82uhwBz1trwk solution=True out_tokens=711 CHAT
+2026-12-08T16:13:32.948492+00:00 497/500 test_4723 server=0 228.25s rc=1 session=ses_da994f77cffevm0hnsyikgei5H solution=True out_tokens=32768 CAP CHAT
+2026-12-08T16:13:46.012444+00:00 498/500 test_4724 server=0 12.67s rc=0 session=ses_da9917ac4ffe94e2ghF0mLRwD1 solution=True out_tokens=1708 CHAT
+2026-12-08T16:14:04.290051+00:00 499/500 test_2365 server=0 17.87s rc=0 session=ses_da99147fbffeekdSj2usr5G9BE solution=True out_tokens=2551 CHAT
+2026-12-08T16:14:10.387419+00:00 500/500 test_4533 server=0 5.75s rc=0 session=ses_da991004affeBHQ1vZ5iyYo2oR solution=True out_tokens=565 CHAT
+2026-12-08T16:14:11.181655+00:00 queue empty; 0 problems without a session

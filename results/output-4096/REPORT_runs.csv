@@ -1,0 +1,6 @@
+Run,Model,Thinking,Finished,Resolved,interview,competition,introductory,Has solution,of which from chat,Cut at output limit,Output tokens,Session time
+qa,Qwen3-1.7B-distilled-gptoss120B-QA,False,500,7.2%,3.6%,0.0%,18.0%,100.0%,500,0,"166,062",0.6 h
+r,Qwen3-1.7B-distilled-gptoss120B-R,True,500,10.6%,6.6%,0.6%,24.6%,89.0%,445,255,"2,257,680",4.2 h
+t,Qwen3-1.7B-distilled-gptoss120B-T,False,500,7.4%,4.2%,0.0%,18.0%,100.0%,0,7,"1,167,693",2.3 h
+teacher,gpt-oss-120b-apps,medium,500,84.4%,85.6%,74.7%,92.8%,100.0%,78,0,"2,073,267",5.5 h
+baseline,Qwen3-1.7B-baseline,False,500,4.2%,0.6%,0.0%,12.0%,97.8%,300,0,"1,050,513",4.3 h
