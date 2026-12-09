@@ -41,6 +41,7 @@ full/                  the run
   dataset.json, dataset.csv, evaluation_results.json, raw_sessions/, solutions/, build.log
   experiment_config.json, run.jsonl, progress.log, server-<i>.log, chain.log, REPORT.md
 full-seq/              plan 2, same contents as full/ (problems stay in full/problems)
+tools50/, tools-smoke/ the tool runs, same contents (see "Tool run" below)
 ollama-models/         private Ollama store built by `run.py setup` (gpu004 only: shared blobs symlinked)
 ```
 
@@ -94,6 +95,52 @@ only.
 - `as_program()` turns an APPS reference function into such a program. Over every reference, each kept call-based
   problem has at least one that passes.
 - `build_dataset.py` grades the references through `as_program()` too, so call-based records keep their `solution`.
+
+## Tool run on 50 train problems (2026-12-09)
+
+Plan 1 again (two servers, 4 slots each, same prompt, model and sampling), with three changes:
+
+- **Tools:** the model gets six tools: `shell`, `read`, `write`, `edit`, `glob`, `grep`. `shell` is OpenCode 2.3.2's
+  name for the bash tool. Plan 1 sent `edit`, `write`, `skill` and `opencode_worktree_remove`. The permissions
+  (`settings.WORKSPACE_CONFIG`) allow the six, and the capture plugin removes every other tool from the request
+  (`APPS_TOOLS`), because OpenCode sends `skill` and `opencode_worktree_remove` whatever the permissions say. A fake
+  model server confirmed that the request body carries exactly the six, and the run halts if a session sent
+  anything else.
+- **Cap:** 50 model calls per session (OpenCode `steps`). No session reached it; the most was 13.
+- **Record fields** (every dataset built from now on): `generated_ans` is the session's final `solution.py` (null
+  if it wrote none), `reference_ans` is the first APPS reference that passes the grader (the former `solution`).
+  The datasets built before keep `solution`.
+
+Problems: 50 drawn from the 4,436 with seed 42 (26 stdin, 24 call-based; `experiment_config.json` lists them).
+Sessions run in `plan1/workspaces/` and are moved to `tools50/workspaces/` afterwards, as in plan 2.
+Start: `tmux new -d -s tools50 'APPS_RUN=tools50 bash ~/apps-train/scripts/chain.sh; exec bash'`
+(`APPS_RUN=tools-smoke`: 3 problems).
+
+**No sandbox.** Commands run under the account that runs the chain, with its file and network access. The prompt
+tells the model to stay in its folder, `external_directory: deny` stops the file tools, and `build_dataset.py`
+flags every tool call or shell command that names a path outside the workspace (`metadata.isolation`). The flag
+reads the command text only: a path that a script builds at run time is not seen. No session was flagged.
+
+**Result** (one run; plan 1 figures are for the same 50 problems):
+
+| | Tool run | Plan 1 |
+|---|---|---|
+| Whole chain (servers, run, grading) | 10 min 19 s | |
+| Sum of session times | 3,556 s | 3,096 s |
+| Output tokens | 144,715 | 149,507 |
+| Model calls per session, mean (max) | 2.6 (13) | |
+| Resolved | 28 | 31 |
+| Sessions without `solution.py` | 16 | 10 |
+
+- The model rarely used the new tools: 30 sessions called `write` only, 13 called no tool and answered in the chat,
+  5 called `shell` (14 calls), 1 called `glob` and `read`. The prompt does not ask it to test its code.
+- Its shell calls often had the wrong shape: in 4 of the 5 sessions the first call passed `cmd` as a list where the
+  tool takes `command` as a string, and 2 sessions called a tool named `exec`, which does not exist.
+- Two sessions failed (`train_0768`, `train_2116`): after an `exec` call and a malformed `shell` call, every further
+  model call ended with "OpenAI Chat stream ended without finish_reason", and OpenCode gave up after 11 tries. One
+  of them ran 436 s, the longest of the run. Plan 1 had no failed session in 4,436. The cause is not established.
+- The differences in resolved problems (9 gained, 12 lost) and in missing files (8 gained, 14 lost) are within what
+  two runs of plan 1 differ by; neither is significant in an exact McNemar test (p = 0.66 and p = 0.29).
 
 ## Evaluation on APPS test (2026-12-04)
 

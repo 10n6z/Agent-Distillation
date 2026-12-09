@@ -1,11 +1,11 @@
 """APPS train run on gpu004: opencode + gpt-oss-120b, two Ollama servers (GPUs 0,1 and 2,3), continuous queue.
-Layout as gpu003 ~/Agent-Distillation. APPS_RUN=full (plan 1, default) or seq (plan 2), see settings.py;
-<run dir> is full/ or full-seq/.
+Layout as gpu003 ~/Agent-Distillation. APPS_RUN=full (plan 1, default), seq (plan 2), tools50 or tools-smoke (six tools, a sample), see settings.py;
+<run dir> is full/, full-seq/, tools50/ or tools-smoke/.
 
     python3 scripts/run.py setup     # once: private Ollama store, full/problems from raw_dataset/APPS/train
     python3 scripts/run.py slots     # optional slot test: 2,4,6,8 slots per server -> <run dir>/slots.json
     python3 scripts/run.py run       # the train run (slots from settings, or --slots); resumable
-    python3 scripts/run.py collect   # seq: move the workspaces from plan1/workspaces into <run dir>/workspaces
+    python3 scripts/run.py collect   # seq, tool runs: move the workspaces from plan1/workspaces into <run dir>/workspaces
     python3 scripts/run.py grade     # build_dataset.py -> <run dir>/{dataset.json,dataset.csv,evaluation_results.json,...}
     python3 scripts/run.py config    # <run dir>/experiment_config.json (gpu003's format); also written by `run`
     python3 scripts/run.py report    # <run dir>/REPORT.md
@@ -20,7 +20,7 @@ import argparse, hashlib, json, queue, random, shutil, subprocess, sys, threadin
 from pathlib import Path
 
 from harness import now, opencode_version, run_session, sh, start_servers
-from settings import (EFFORT, OC_MODEL, EVALUATING, FORCE_CUDA, FULL, GROUPS, RAN_IN, RUN, SLOTS, SPLIT, STUCK_S, SYSTEM, THINK, WORKSPACES, OPENCODE, HERE, HOME, LOOP_FLAG_TOKENS, MIN_FREE_GB, MODEL, MODELFILE, MODELS,
+from settings import (EFFORT, OC_MODEL, EVALUATING, FORCE_CUDA, FULL, GROUPS, RAN_IN, RUN, SAMPLE, SLOTS, SPLIT, STEPS, STUCK_S, SYSTEM, THINK, TOOL_NAMES, WORKSPACES, OPENCODE, HERE, HOME, LOOP_FLAG_TOKENS, MIN_FREE_GB, MODEL, MODELFILE, MODELS,
                       PARAMS, PLUGIN, PROBLEMS, RAW, ROOT, SHARED_MODELS, TEMPLATE, SLOT_CANDIDATES, SLOT_TEST_S, SLOT_TIE, SLOT_WARMUP_S,
                       WORKSPACE_CONFIG)
 
@@ -34,10 +34,14 @@ def plan_dir():
 
 
 def train_problems():
-    """Run order: stdin problems first, then call-based (fn_name) ones; by problem id within each group."""
+    """Run order: stdin problems first, then call-based (fn_name) ones; by problem id within each group.
+    Runs with a sample (settings.SAMPLE) take a seeded draw from all of them."""
     def call_based(d):
         return bool(json.loads((d / "tests" / "metadata.json").read_text())["fn_name"])
-    return sorted(PROBLEMS.glob(f"{SPLIT}_*"), key=lambda d: (call_based(d), d.name))
+    probs = sorted(PROBLEMS.glob(f"{SPLIT}_*"))
+    if SAMPLE:
+        probs = random.Random(SAMPLE[1]).sample(probs, SAMPLE[0])
+    return sorted(probs, key=lambda d: (call_based(d), d.name))
 
 
 def env_info():
@@ -77,7 +81,8 @@ def setup():
 def run_queue(servers, problems, ws_root, workers, seconds=None, steps=None, progress=None):
     """Run every problem dir (with question/question.txt) in ws_root/<name>, skipping finished ones.
     workers: {server index: worker threads}; each worker runs one session at a time on its server.
-    Stops after `seconds`, or halts if a server dies, /home runs low, or opencode used a wrong workspace root.
+    Stops after `seconds`, or halts if a server dies, /home runs low, opencode used a wrong workspace root, or
+    (tool runs) the tools sent to the model are not exactly settings.TOOL_NAMES.
     Returns (summaries, halt reason or None)."""
     ws_root.mkdir(parents=True, exist_ok=True)
     if subprocess.run(["git", "-C", str(ws_root), "rev-parse"], capture_output=True).returncode == 0:
@@ -127,6 +132,10 @@ def run_queue(servers, problems, ws_root, workers, seconds=None, steps=None, pro
                 for f in ws.glob("session-*.json"):
                     f.unlink()
                 return halt(f"{ws.name}: workspace root is {s['workspace_root']!r}, expected {str(ws)!r}")
+            if TOOL_NAMES and s.get("tools") != sorted(TOOL_NAMES):
+                for f in ws.glob("session-*.json"):
+                    f.unlink()
+                return halt(f"{ws.name}: tools sent were {s.get('tools')}, expected {sorted(TOOL_NAMES)}")
             with lock:
                 summaries.append(s)
                 line = (f"{now()} {len(summaries)}/{total} {ws.name} server={srv.i} {s['wall_s']}s "
@@ -249,7 +258,8 @@ def run(n_slots):
 
 
 def collect():
-    """seq: the sessions ran in plan1/workspaces (plan 1's path); move them into <run dir>/workspaces."""
+    """seq and the tool runs: the sessions ran in plan1/workspaces (plan 1's path); move them into
+    <run dir>/workspaces."""
     dest = FULL / "workspaces"
     if WORKSPACES == dest:
         return print("nothing to collect")
@@ -279,7 +289,9 @@ def config(n_slots=None):
     sel = json.loads((PROBLEMS / "selection.json").read_text())
     cfg = {
         "problems": {"source": sel["dataset"] if EVALUATING else "raw_dataset/APPS/train", "dir": str(PROBLEMS),
-                     "count": len(sel["problems"]), "skipped": sel["skipped"]},
+                     "count": len(sel["problems"]), "skipped": sel["skipped"],
+                     **({"sample": {"count": SAMPLE[0], "seed": SAMPLE[1],
+                                    "problems": [p.name for p in train_problems()]}} if SAMPLE else {})},
         "model": {"opencode_model": OC_MODEL,
                   "ollama_model": f"{MODEL} (FROM gpt-oss:120b)" if MODEL == "gpt-oss-120b-apps" else MODEL,
                   "modelfile": MODELFILE.read_text(), "reasoning_effort": EFFORT, "context": PARAMS["num_ctx"],
@@ -304,7 +316,8 @@ def config(n_slots=None):
                                        "the last non-empty chat reply (last fenced Python block, else the whole "
                                        "reply)"}} if EVALUATING else {}),
         "workspaces": str(RAN_IN),  # where the sessions ran (the path the model saw), as gpu003 records it
-        "runs": {"attempts": 1, "time_limit": None, "retries": None},
+        "runs": {"attempts": 1, "time_limit": None, "retries": None, "max_model_calls": STEPS or None},
+        **({"tools": list(TOOL_NAMES)} if TOOL_NAMES else {}),
         "grader": {"script": "scripts/evaluate.py", "timeout_s": 4.0, "memory_mb": 2048},
     }
     (FULL / "experiment_config.json").write_text(json.dumps(cfg, indent=2))

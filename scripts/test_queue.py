@@ -43,4 +43,12 @@ with tempfile.TemporaryDirectory() as td:
     done, why = run.run_queue([s0, FakeServer(1)], probs, td / "ws", {0: 1})  # only server 0: dies on train_0007
     assert why and "server 0" in why, why
     assert not any((td / "ws" / "train_0007").glob("session-*.json"))
+
+# Tool runs: paths outside the workspace that a shell command names (build_dataset.isolation_events).
+from build_dataset import outside_paths as o
+assert o("python3 solution.py < in.txt > /dev/null") == []
+assert o("cat ../train_0002/solution.py; ls ~ /home/long/x") == ["../train_0002/solution.py", "~", "/home/long/x"]
+assert o("python3 - <<'PY'\nprint(7//2, 1 / 2, a/b)\nPY") == []
+assert o("/usr/bin/python3 ./solution.py && cd ..") == [".."]
+assert o("echo 1 | python3 solution.py>/tmp/out") == ["/tmp/out"]
 print("ok")

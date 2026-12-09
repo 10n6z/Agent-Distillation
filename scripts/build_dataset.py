@@ -123,9 +123,32 @@ def plugin_snapshots(session_id, ws=None):
     return sorted(snaps, key=lambda x: x["request_index"])
 
 
+def outside_paths(command):
+    """Paths in a shell command that start at /, ~ or .. (system programs and /dev left out).
+    ponytail: a scan of the command text only; a path that a script builds at run time is not seen. A sandbox
+    is the upgrade if tool runs grow beyond a pilot."""
+    out = []
+    for tok in re.split(r"""[\s'"=<>|;&()`]+""", command):
+        if (re.match(r"(/[\w.]|~(/|$)|\.\.(/|$))", tok) and not tok.startswith(("/dev/", "/usr/", "/bin/"))
+                and tok not in out):
+            out.append(tok)
+    return out
+
+
 def isolation_events(raw, ws):
-    """Tool calls that were denied as external, or aimed at a path outside the workspace folder."""
+    """Tool calls that were denied as external, or aimed at a path outside the workspace folder. Tool runs: also
+    shell commands that name such a path."""
     ws = ws.resolve()
+    roots = [ws]  # the folder now, and the one the session ran in (seq and tool runs are moved after the run)
+    if (ws / "harness.json").exists():
+        ran_in = json.loads((ws / "harness.json").read_text()).get("workspace_root")
+        if ran_in:
+            roots.append(Path(ran_in))
+
+    def inside(v, base):
+        target = Path(os.path.normpath(v if os.path.isabs(v) else base / v))
+        return any(target == r or r in target.parents for r in roots)
+
     events = []
     for m in raw["messages"]:
         if m.get("type") != "assistant":
@@ -135,13 +158,17 @@ def isolation_events(raw, ws):
                 continue
             st = p.get("state", {})
             err = json.dumps(st.get("error")) if st.get("error") else ""
+            args = st.get("input") or {}
             for key in ("path", "filePath", "workdir"):
-                v = (st.get("input") or {}).get(key)
-                if isinstance(v, str) and v:
-                    target = (ws / v).resolve() if not os.path.isabs(v) else Path(v).resolve()
-                    if target != ws and ws not in target.parents:
-                        events.append({"tool_call_id": p["id"], "name": p["name"], "reason": "path outside workspace",
-                                       "path": v, "status": st.get("status")})
+                v = args.get(key)
+                if isinstance(v, str) and v and not inside(v, ws):
+                    events.append({"tool_call_id": p["id"], "name": p["name"], "reason": "path outside workspace",
+                                   "path": v, "status": st.get("status")})
+            if p["name"] == "shell" and isinstance(args.get("command"), str):
+                for v in outside_paths(args["command"]):
+                    if not inside(os.path.expanduser(v), ws):
+                        events.append({"tool_call_id": p["id"], "name": p["name"], "status": st.get("status"),
+                                       "reason": "shell command names a path outside workspace", "path": v})
             if "external_directory" in err:
                 events.append({"tool_call_id": p["id"], "name": p["name"], "reason": "denied: external_directory",
                                "status": st.get("status")})
@@ -246,8 +273,11 @@ def build(ws, problems, outdir, use_plugin=False):
                            "by_status": counts, "timeout_s": ev["timeout_s"], "memory_mb": ev["memory_mb"]},
             **extra,
         },
-        "resolved": int(ev["status"] == "resolved"),
-        "solution": first_passing_reference(pdir),  # APPS reference; agent's solution.py is in solutions/
+        "resolved": int(ev["status"] == "resolved"),  # generated_ans against the official tests
+        # Field names since 2026-12-09 (user); datasets built before have the reference under "solution" and the
+        # model's file only in solutions/.
+        "generated_ans": solution,  # the session's final solution.py; None if it wrote none
+        "reference_ans": first_passing_reference(pdir),  # first APPS reference that passes our grader, or None
     }
     return record, {**ev, "problem_id": pmeta["problem_id"], "trajectory_id": info["id"]}
 

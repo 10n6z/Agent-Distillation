@@ -3,8 +3,8 @@ import functools, hashlib, json, os, re, shutil, signal, socket, sqlite3, subpro
 from datetime import datetime, timezone
 from pathlib import Path
 
-from settings import (OC_MODEL, EVALUATING, FORCE_CUDA, GROUPS, MODEL, MODELS, OC_CACHE, OC_TMPDIR, OPENCODE, PORT, SYSTEM, global_config,
-                      make_prompt)
+from settings import (OC_MODEL, EVALUATING, FORCE_CUDA, GROUPS, MODEL, MODELS, OC_CACHE, OC_TMPDIR, OPENCODE, PORT, SYSTEM, TOOL_NAMES,
+                      global_config, make_prompt)
 
 
 def now():
@@ -170,6 +170,8 @@ def run_session(ws, server, stop, steps=None):
            "XDG_STATE_HOME": f"{home}/state", "XDG_CACHE_HOME": str(OC_CACHE), "TMPDIR": OC_TMPDIR}
     if SYSTEM:  # evaluation: the capture plugin replaces OpenCode's system prompt with the training one
         env["APPS_SYSTEM_PROMPT"] = SYSTEM
+    if TOOL_NAMES:  # tool runs: the capture plugin drops every other tool from the request
+        env["APPS_TOOLS"] = ",".join(TOOL_NAMES)
     cmd = [str(OPENCODE), "run", "--standalone", "--format", "json", "--title", ws.name,
            "--model", OC_MODEL, prompt]
     start, t0, killed = now(), time.monotonic(), False
@@ -188,6 +190,10 @@ def run_session(ws, server, stop, steps=None):
                     killed = True
                     break
         wall = round(time.monotonic() - t0, 2)
+        try:  # tool runs: a command the model left in the background must not outlive its session
+            os.killpg(p.pid, signal.SIGKILL)
+        except ProcessLookupError:
+            pass
         sid = next((json.loads(l)["sessionID"] for l in out.splitlines() if '"sessionID"' in l), None)
         session, snaps, version = None, [], None
         if sid:
@@ -216,6 +222,7 @@ def run_session(ws, server, stop, steps=None):
         "server_gpus": server.gpus, "start": start, "end": now(), "wall_s": wall, "returncode": p.returncode,
         "session_id": sid, "wrote_file": (ws / "solution.py").exists(), "solution_from": solution_from,
         "model_calls": len(calls), "snapshots": len(snaps),
+        "tools": sorted({t["function"]["name"] for s in snaps for t in s["tools"]}),  # every tool sent in the session
         "output_tokens": session["info"]["tokens"]["output"] if session else None,
         "cap_hits": sum(m.get("finish") == "length" for m in calls),  # model calls cut at the output limit
         "trajectory_sha": trajectory_sha(session) if session else None,

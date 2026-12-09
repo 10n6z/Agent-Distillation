@@ -5,6 +5,9 @@ APPS_RUN picks the run (default full):
   seq   plan 2: one Ollama server, backend not forced (Ollama picks CUDA when CUDA sees every GPU),
         model over all 4 GPUs, 1 slot, one session at a time. Runs in plan1/workspaces, the path plan 1 ran in, so the system
         prompt is byte-identical to plan 1's; `run.py collect` then moves it to full-seq/.  -> full-seq/
+  tools50      (agreed 2026-12-09) plan 1's servers and prompt, but the model gets six tools (TOOL_NAMES) and a cap
+               of 50 model calls per session; 50 train problems drawn with seed 42.              -> tools50/
+  tools-smoke  the same on 3 problems (seed 7), to check the tool list and the record fields.    -> tools-smoke/
 Evaluation runs (agreed 2026-12-04), APPS test sample, one server, one slot, one after another -> EVAL/<run>/:
   qa, r, t, teacher, baseline (Qwen3-1.7B), coder{1.5b,3b,7b}-{qa,r,t,baseline} (Qwen2.5-Coder)   (see EVAL_RUNS)
 """
@@ -22,6 +25,9 @@ RUNS = {  # groups: (CUDA devices, NUMA node or None for no CPU pinning), one Ol
     "seq": {"dir": "full-seq", "ran_in": "plan1/workspaces", "groups": [("0,1,2,3", None)], "slots": 1,
             "force_cuda": False},
 }
+# sample: (problems drawn from the train problems, seed). tools: the model gets TOOL_NAMES instead of plan 1's list.
+for _name, _sample in (("tools50", (50, 42)), ("tools-smoke", (3, 7))):
+    RUNS[_name] = {**RUNS["full"], "dir": _name, "sample": _sample, "tools": True, "steps": 50}
 
 # --- evaluation of the students and the teacher --------------------------------------------------------
 EVAL = Path("/gpt-lab/long/apps-eval")           # problems/, one dir per run, the Qwen3 Ollama store
@@ -61,7 +67,7 @@ RUN = os.environ.get("APPS_RUN", "full")
 EVALUATING = RUN in EVAL_RUNS
 FULL = ROOT / RUNS[RUN]["dir"]                      # the run: workspaces, dataset, logs, config
 RAN_IN = ROOT / RUNS[RUN]["ran_in"] if "ran_in" in RUNS[RUN] else FULL / "workspaces"  # path the model sees
-WORKSPACES = RAN_IN if RUN == "seq" else FULL / "workspaces"  # plan 1 was already moved into full/
+WORKSPACES = FULL / "workspaces" if RUN == "full" else RAN_IN  # plan 1 was already moved into full/
 GROUPS, SLOTS, FORCE_CUDA = RUNS[RUN]["groups"], RUNS[RUN]["slots"], RUNS[RUN]["force_cuda"]
 SHARED_MODELS = Path("/gpt-lab/ollama/models")
 MODELS = RUNS[RUN].get("store", ROOT / "ollama-models")  # private Ollama store (train: built by `run.py setup`)
@@ -100,13 +106,22 @@ TEMPLATE = PROMPT_FILE.read_text()
 PARAMS = {k: (float(v) if "." in v else int(v)) for k, v in
           (l.split()[1:3] for l in MODELFILE.read_text().splitlines() if l.startswith("PARAMETER "))}
 PLUGIN = HERE / "opencode-plugin" / "capture-tool-schemas"  # gpu003's: drops CLAUDE.md, pins the date, captures
+SAMPLE = RUNS[RUN].get("sample")
+# Tool runs: the six tools the model gets (user, 2026-12-09). `shell` is OpenCode 2.3.2's name for the bash tool;
+# its permission is still called bash, and write + edit share the edit permission. The permissions alone leave
+# `skill` and `opencode_worktree_remove` in the request, so the capture plugin drops every other tool (APPS_TOOLS).
+# None: plan 1's list (edit, write, skill, opencode_worktree_remove).
+TOOL_NAMES = ("shell", "read", "write", "edit", "glob", "grep") if RUNS[RUN].get("tools") else None
 WORKSPACE_CONFIG = {"$schema": "https://opencode.ai/config.json",  # tools + system prompt into opencode's DB
-                    "permission": {"*": "deny", "edit": "allow", "external_directory": "deny"},
+                    "permission": {"*": "deny", "edit": "allow",
+                                   **({p: "allow" for p in ("bash", "read", "glob", "grep")} if TOOL_NAMES else {}),
+                                   "external_directory": "deny"},
                     "plugin": [str(PLUGIN)]}
-# Off unless set: cap on the model calls of one opencode session (OpenCode agent `steps`). At the cap OpenCode
-# tells the model that tools are disabled and takes one last text answer.
-if os.environ.get("APPS_STEPS"):
-    WORKSPACE_CONFIG["agent"] = {"build": {"steps": int(os.environ["APPS_STEPS"])}}
+# Cap on the model calls of one opencode session (OpenCode agent `steps`): APPS_STEPS, else the run's own (tool
+# runs: 50), else none. At the cap OpenCode tells the model that tools are disabled and takes one last text answer.
+STEPS = int(os.environ.get("APPS_STEPS") or RUNS[RUN].get("steps") or 0)
+if STEPS:
+    WORKSPACE_CONFIG["agent"] = {"build": {"steps": STEPS}}
 
 
 def global_config(base_url):

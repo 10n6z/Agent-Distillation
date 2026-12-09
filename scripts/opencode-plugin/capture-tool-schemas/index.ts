@@ -8,6 +8,9 @@ import { readFileSync } from "node:fs"
 const config = JSON.parse(readFileSync(new URL("./config.json", import.meta.url), "utf8"))
 // Evaluation runs (apps-train): when set, this text replaces OpenCode's whole system prompt (the training one).
 const systemPrompt = process.env.APPS_SYSTEM_PROMPT
+// Tool runs (apps-train): when set, only these tools (comma-separated names) are sent to the model. Permissions
+// cannot do it: OpenCode 2.3.2 sends `skill` and `opencode_worktree_remove` even with everything denied.
+const onlyTools = process.env.APPS_TOOLS?.split(",")
 
 function clean(text: string): string {
   return text
@@ -27,6 +30,12 @@ export default Plugin.define({
       }
       for (const part of event.system) {
         if (part.type === "text") part.text = clean(part.text)
+      }
+
+      if (onlyTools) {
+        for (const name of Object.keys(event.tools)) {
+          if (!onlyTools.includes(name)) delete event.tools[name]
+        }
       }
 
       const index = counters.get(event.sessionID) ?? 0
