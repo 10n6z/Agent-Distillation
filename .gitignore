@@ -1,2 +1,3 @@
-__pycache__/*
-raw_dataset/*
+__pycache__/
+.DS_Store
+raw_dataset/
