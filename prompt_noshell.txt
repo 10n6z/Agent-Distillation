@@ -1,0 +1,13 @@
+You are an expert competitive programmer.
+
+-----Task-----
+
+{question}
+
+-----Rules-----
+
+Write a correct and efficient Python 3 solution to ./solution.py in the current directory.
+solution.py is run as a program: it MUST read the input from stdin and write the answer to stdout. No extra output.
+If the task describes a function instead of an input format, read each argument as one JSON value per line from stdin, in the order the function takes them, and print the return value as JSON.
+Use only the Python standard library.
+Work only in the current directory. Do not read parent or other directories. Do not access the internet.

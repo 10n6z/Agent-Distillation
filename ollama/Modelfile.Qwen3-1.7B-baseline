@@ -1,0 +1,5 @@
+FROM /gpt-lab/long/apps-eval/models/Qwen3-1.7B-baseline-bf16-with-chat-template.gguf
+PARAMETER num_ctx 16384
+PARAMETER num_predict 8192
+PARAMETER temperature 0
+PARAMETER seed 42

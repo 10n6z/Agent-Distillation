@@ -1,0 +1,5 @@
+FROM gpt-oss:120b
+PARAMETER num_ctx 131072
+PARAMETER temperature 0
+PARAMETER top_p 1
+PARAMETER seed 42

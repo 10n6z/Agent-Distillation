@@ -1,0 +1,190 @@
+# Agent-Distillation: gpt-oss-120b on APPS in opencode
+
+gpt-oss-120b (Ollama) inside the opencode agent harness on APPS, in two parts:
+
+- **Train run**: agent trajectories of the teacher on the APPS train split, the source of the distillation data.
+  The code is here; the collected data is not in this repository.
+- **Evaluation**: the distilled Qwen3-1.7B and Qwen2.5-Coder students, their untuned baselines and the teacher on
+  the same 500 APPS test problems. Summary in [Results](#results-2026-12-09), files in `results/`.
+
+| Path | Content |
+|---|---|
+| `scripts/`, `ollama/`, `prompt_noshell.txt` | the pipeline, as it runs on gpu004 in `~/apps-train/` |
+| `reports/` | gpu003 vs gpu004 comparison of the train run |
+| `results/` | evaluation report and per-run results (compressed) |
+| `archive/qwen3-8b-pilot/` | the earlier Qwen3-8B pilot, unchanged |
+
+## APPS train run on gpu004
+
+Agent trajectories of gpt-oss-120b in opencode on the APPS **train** split, with gpu003 `~/Agent-Distillation`
+settings, served on two GPU pairs at once: two Ollama servers, GPUs 0,1 and 2,3. Each pair sits on one CPU socket
+(`nvidia-smi topo -m`: NODE inside a pair, SYS across), and each server is pinned to its socket's CPUs.
+
+Laid out like gpu003 `~/Agent-Distillation`:
+```
+prompt_noshell.txt                  the prompt template (one for every problem)
+ollama/Modelfile.gpt-oss-120b-apps  model parameters (gpu003's, with temperature 0)
+raw_dataset/APPS/train/             the original APPS train split, copied from gpu003
+scripts/
+  settings.py          paths, GPU pairs; reads prompt_noshell.txt and the Modelfile
+  harness.py           Ollama servers (one per GPU pair), one opencode session + its capture-plugin records
+  run.py               setup | slots | run | grade | config | report   (see its docstring)
+  chain.sh             the whole unattended sequence: setup, run (4 slots per server), grade, report
+  prepare_problems.py  gpu003's, split from the source folder (train_XXXX), call-based problems kept
+  build_dataset.py     gpu003's, reading train_XXXX and tool-snapshots.json / harness.json from the workspace
+  evaluate.py          gpu003's grader + call-based (fn_name) tests through stdin as JSON lines
+  opencode-plugin/     gpu003's capture-tool-schemas plugin
+  test_queue.py        self-check of the queue: python3 scripts/test_queue.py
+full/                  the run
+  problems/train_XXXX/{question,tests}, selection.json
+  workspaces/train_XXXX/
+  dataset.json, dataset.csv, evaluation_results.json, raw_sessions/, solutions/, build.log
+  experiment_config.json, run.jsonl, progress.log, server-<i>.log, chain.log, REPORT.md
+full-seq/              plan 2, same contents as full/ (problems stay in full/problems)
+ollama-models/         private Ollama store built by `run.py setup` (gpu004 only: shared blobs symlinked)
+```
+
+A workspace holds `question.txt`, `solution.py`, `session-<id>.json`, `tool-snapshots.json` and `harness.json`.
+The run executed in `~/apps-train/plan1/workspaces/` before the folder was reorganised (2026-11-29). Sessions,
+snapshots and `dataset.json` keep that path, because it is what the model saw in its system prompt; gpu003's records
+likewise name `~/apps-runs/full/`, where its sessions ran.
+
+**Two runs** (`APPS_RUN`, `scripts/settings.py` `RUNS`):
+- `full` (plan 1, done): two Ollama servers on GPU pairs 0,1 / 2,3, forced to CUDA, 4 slots each, 8 sessions at once.
+  Output in `full/`.
+- `seq` (plan 2): one Ollama server, backend not forced (Ollama picks CUDA when CUDA sees every GPU), model over all
+  4 GPUs, 1 slot, one session at a time. Sessions run in `plan1/workspaces/`, the path plan 1 ran in, so the system prompt is
+  byte-identical to plan 1's. `run.py collect` then moves them to `full-seq/workspaces`. Output in `full-seq/`.
+  Start: `tmux new -d -s seq 'APPS_RUN=seq bash ~/apps-train/scripts/chain.sh; exec bash'`.
+
+**Settings** (both runs):
+- Sampling: temperature 0 and seed 42 in `ollama/Modelfile.gpt-oss-120b-apps`; opencode sends none.
+- From gpu003: 131k context, `#medium` reasoning, `prompt_noshell.txt`, edit-only permissions, and the date
+  pinned to Fri Nov 27 2026 with CLAUDE.md stripped.
+- opencode 2.3.2 (`~/.opencode/bin/opencode-2.3.2`).
+- Ollama with flash attention and an f16 KV cache, both pinned. Plan 1 forces CUDA (`OLLAMA_VULKAN=0`): when
+  `CUDA_VISIBLE_DEVICES` hides GPUs, Ollama 0.40.4 sees them as Vulkan devices and runs on Vulkan over all 4 GPUs.
+- opencode's `TMPDIR` is pinned to `/gpt-lab/long/tmp` (plan 1's), because opencode names it in the system prompt.
+
+**Run:**
+- One attempt per problem, no retries, no time limit, no step cap (as gpu003's full run). Sessions with more than 50k output tokens are marked `LONG` in `progress.log`.
+- 4 slots per server (8 sessions at once), chosen by the user. `run.py slots` is an optional slot test (2, 4, 6 and
+  8 slots per server, 15 minutes each); the run did not use it.
+- Problems go through a continuous queue (stdin problems first, then call-based; by id within each), and each
+  server is started once.
+- A problem is done when its workspace has a `session-*.json`. On resume, anything else is wiped and rerun.
+- The run halts if a server dies, if `/home` has less than 10 GB free, or if opencode used a wrong workspace root.
+  `chain.sh` retries a halted run up to 3 times.
+
+**Problems:** 4,436 of the 5,000 train problems: 1,736 stdin + 2,700 call-based (`fn_name`). Skipped
+(`full/problems/selection.json`): 551 without tests, and 13 problems whose references fail the grader
+(`DROPPED` in `scripts/prepare_problems.py`: broken tests, a hidden preloaded global, integer dict keys lost in JSON, or
+references that need numpy, print extra output, or exceed Python's int-to-str limit). Many problems have one test only.
+
+**Prompt** (`prompt_noshell.txt`, one for every problem): gpu003's `prompt_noshell.txt` with three changes. The
+stdin line is reworded. A new line says that function-style tasks read each argument as one JSON value per line and
+print the return value as JSON. "Stop once solution.py is written." is removed. The workspace holds `question.txt`
+only.
+
+**Grading** (`evaluate.py`): every `solution.py` runs as a program.
+- Stdin problems: as gpu003.
+- Call-based problems: each test's arguments go to stdin as JSON lines; stdout is parsed as JSON and compared as APPS
+  testing_util does (tuples count as lists, a single expected value may be wrapped in a list, floats are compared
+  approximately).
+- `as_program()` turns an APPS reference function into such a program. Over every reference, each kept call-based
+  problem has at least one that passes.
+- `build_dataset.py` grades the references through `as_program()` too, so call-based records keep their `solution`.
+
+## Evaluation on APPS test (2026-12-04)
+
+Five runs that score the three distilled Qwen3-1.7B students, the untuned Qwen3-1.7B baseline and the teacher on
+the same APPS **test** problems. Every run is the model inside opencode, with the controls of the train run
+(temperature 0, seed 42, one attempt, no retries, no time limit, pinned opencode 2.3.2). Everything is written to
+`/gpt-lab/long/apps-eval/`; the code is this folder's `scripts/`.
+
+**Runs** (`settings.EVAL_RUNS`, in run order; one after another, one problem at a time):
+
+| Run | Model | Thinking |
+|---|---|---|
+| `qa` | Qwen3-1.7B-distilled-gptoss120B-QA | off |
+| `r` | Qwen3-1.7B-distilled-gptoss120B-R | on |
+| `t` | Qwen3-1.7B-distilled-gptoss120B-T | off |
+| `teacher` | gpt-oss-120b-apps | medium |
+| `baseline` | Qwen3-1.7B-baseline | off |
+| `coder{1.5b,3b,7b}-{qa,r,t}` | Qwen2.5-Coder-{1.5B,3B,7B}-distilled-gptoss120B-{QA,R,T} | no such mode |
+| `coder{1.5b,3b,7b}-baseline` | Qwen2.5-Coder-{1.5B,3B,7B}-baseline | no such mode |
+
+The twelve Qwen2.5-Coder runs were added on 2026-12-08 (models deployed by Aidul on 2026-12-07) with the same
+problems, harness, limits and 30-call cap as the first chain. Qwen2.5-Coder has no thinking mode, so nothing is sent
+for it; his reasoning student was trained to write "Reasoning: ... Final solution: ..." as plain text, and the chat
+fallback takes the last fenced Python block of that. `eval_models_coder.sh` records how these models were put into
+our store (FROM his weight blobs; these baselines carry a chat template, so nothing was changed). In the report
+each student is compared with the untuned baseline of its own model and size.
+
+The Qwen2.5-Coder runs went as four chains side by side (user, 2026-12-08), one GPU, one server and one problem at
+a time each: GPU 0 the 1.5B runs, GPU 1 the 3B runs, GPU 2 the 7B runs, GPU 3 the three trajectory runs
+(`APPS_GPU`, `APPS_PORT`). The Qwen3 runs had the machine to themselves, so session times of the two sets are not
+comparable.
+
+Known before the run (5-problem smoke test and direct probes of the model files, 2026-12-08): the Qwen2.5-Coder
+trajectory students never produce a tool call. Where `<tool_call>` should come, their next-token distribution is
+almost flat (most likely token 0.2-0.3%), so a random token is written (often `<|im_start|>`, which is not shown),
+followed by the call as plain JSON text. OpenCode sees a chat reply, and the chat fallback grades that text. This is
+in the trained weights (token ids read straight from the llama-server runner), not in Ollama or OpenCode. The
+`coder*-t` runs are last in the chain for that reason. The Qwen2.5-Coder baselines do not call tools either; they
+answer with code in the chat.
+
+- Same harness for all five: opencode as in the train run, except that the capture plugin replaces OpenCode's whole
+  system prompt with the 198-character one Aidul's trajectory student was trained with (`settings.EVAL_SYSTEM`,
+  passed as `APPS_SYSTEM_PROMPT`). The user message (`prompt_noshell.txt`) and the tool list are plan 1's.
+  `test_eval.py` checks all three against his 2,531 trajectory training records.
+- Thinking follows training (Aidul's `token_prep.py`): QA and T were trained with thinking off (an empty think block
+  given as prefix), R with the teacher's reasoning inside the think block. A chain with thinking on for every model
+  was started and stopped on 2026-12-04: the QA student ended every reply after 1-3 tokens.
+- Only the trajectory student was trained on tool calls; the QA and R students answer with code in the chat. So
+  when a session ends without `solution.py`, the harness writes it from the model's last non-empty chat reply (last
+  fenced Python block, else the whole reply; `harness.chat_solution`). `harness.json` records `solution_from`
+  (`tool`, `chat` or none), `progress.log` marks such problems `CHAT`, and the report counts them. The train runs
+  have no such fallback.
+- No step cap by default. The untuned baseline repeats the same tool call without end (checked 2026-12-04: 650
+  identical `write` calls in 11 minutes on one problem), so it runs last. `APPS_STEPS=30` caps every opencode
+  session of a chain at 30 model calls (OpenCode's agent `steps`); the teacher's maximum in plan 1 was 22.
+
+**Models and servers:**
+- Aidul's server (port 11435) and files are only read. `eval_models.sh` records how the four Qwen3 models were put
+  into our own store (`/gpt-lab/long/apps-eval/ollama-models`) under the same names: the distilled ones from his
+  weight blobs (same sha256), the baseline from a copy of his GGUF with the distilled models' chat template added
+  (his has none, so Ollama cannot chat with it; tensors identical).
+- Qwen runs: one Ollama server on one GPU, forced to CUDA, one slot; 16,384 context (his Modelfile parameter) and
+  8,192 output tokens per model call. His output limit is 4,096; the user raised it on 2026-12-08 because it cut
+  255 of the 500 sessions of the Qwen3 reasoning student (`eval_models_limit.sh`). Qwen3 `r`, `t` and `baseline`
+  were rerun at 8,192; their 4,096 results and the first report are kept in `apps-eval/output-4096/`. Qwen3 `qa` was
+  not rerun: one model call per session, at most 4,453 tokens of prompt plus answer, so the limit plays no part. Teacher run: plan 2's server (all four GPUs, one slot, 131k context, no output cap).
+- Known difference from training: Ollama 0.40.4 drops `additionalProperties` and `minLength` from the tool schemas
+  and puts `required` before `properties`, so the tool block is 29 tokens shorter than in the training prompts.
+  Everything else was token-identical when checked on 5 problems with the T student and thinking off. It is the
+  same for every Qwen3 run.
+
+**Problems** (`sample_test.py`): filter first, as for train: usable tests, and one of the first 5 reference
+solutions passes the grader. That leaves 694 introductory, 2,522 interview and 269 competition problems (690
+competition problems have no reference solution). The draw is 167 introductory, 167 interview and 166 competition
+problems with seed 42: 500 problems in `/gpt-lab/long/apps-eval/problems`.
+
+**Commands** (gpu004):
+```bash
+tmux new -d -s eval 'bash ~/apps-train/scripts/eval_chain.sh; exec bash'                # all five runs, then the report
+tmux new -d -s eval 'APPS_STEPS=30 bash ~/apps-train/scripts/eval_chain.sh; exec bash'  # same, 30 model calls per session at most
+bash scripts/eval_chain.sh qa t                                           # only these runs
+APPS_SMOKE=1 bash scripts/eval_chain.sh t                                 # 5 problems outside the draw -> apps-eval/smoke
+APPS_RUN=qa python3 scripts/run.py run|grade|config                       # one step of one run
+python3 scripts/eval_report.py                                            # apps-eval/REPORT.md
+python3 scripts/test_eval.py                                              # self-checks (training prompt, chat fallback, McNemar)
+```
+A session that runs for over an hour is flagged `STUCK?` in `<run>/progress.log`; nothing is killed. `CAP` marks
+a problem where a model call was cut at the output limit.
+
+**Output:** `/gpt-lab/long/apps-eval/<run>/` has the layout of `full/`: `workspaces/test_XXXX/`, `dataset.json`,
+`dataset.csv`, `evaluation_results.json`, `raw_sessions/`, `solutions/`, `experiment_config.json`, `progress.log`,
+`server-0.log`, `chain.log`. `REPORT.md` (tables also as `REPORT_runs.csv` and `REPORT_pairs.csv`) has the per-run table and the paired comparisons (each student vs baseline
+and vs teacher, baseline vs teacher, exact McNemar test). `smoke/first-design/` keeps the smoke results of an
+earlier design (plain-chat runs for the QA and R formats), dropped the same day.

@@ -1,0 +1,5 @@
+FROM /gpt-lab/aidul/agent-distillation/ollama_models/blobs/sha256-5500c068668fa85594f982da617d3362e3a100f7ff1f061083c5de67f196656f
+PARAMETER num_ctx 16384
+PARAMETER num_predict 8192
+PARAMETER temperature 0
+PARAMETER seed 42
