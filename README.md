@@ -16,6 +16,7 @@ gpt-oss-120b (Ollama) inside the opencode agent harness on APPS, in two parts:
 | `results/` | evaluation report and per-run results (compressed) |
 | `archive/qwen3-8b-pilot/` | the earlier Qwen3-8B pilot, unchanged |
 | `distill8b/` | Qwen3-8B students (QA / R / T) trained and evaluated in OpenCode with vLLM (2026-12-28): report in `distill8b/README.md` |
+| `program.md` | standing program for the research agent that proposes and rates new ideas |
 | `tests-full/` | teacher run on gpu003 in which gpt-oss-120b runs the public tests in a sandbox (2026-12-27) |
 
 ## APPS train run on gpu004
