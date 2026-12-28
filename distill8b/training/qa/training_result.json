@@ -1,0 +1,7 @@
+{
+  "examples": 4774,
+  "method": "qa",
+  "steps": 598,
+  "supervise_reasoning": false,
+  "train_loss": 0.38141528220479703
+}

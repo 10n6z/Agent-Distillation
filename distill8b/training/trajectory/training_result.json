@@ -1,0 +1,7 @@
+{
+  "examples": 4774,
+  "method": "trajectory",
+  "steps": 598,
+  "supervise_reasoning": true,
+  "train_loss": 0.7198268362510962
+}

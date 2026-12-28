@@ -1,0 +1,27 @@
+{
+ "started": "2026-12-25T20:01:09+02:00",
+ "host": "gpu003",
+ "problems": "prepared/problems.jsonl (4,431 = plan-1 4,436 minus 5 overlapping APPS test)",
+ "opencode": {
+  "version": "1.19.6",
+  "sha256": "aab0a58cd7fc5a1f17495b76c08e79989d331653d8b63156aca2f6e9e36d1173"
+ },
+ "model": "ollama/gpt-oss-120b-ctx32k",
+ "variant": "medium",
+ "modelfile": "FROM gpt-oss:120b\nPARAMETER num_ctx 32768\nPARAMETER temperature 0\nPARAMETER seed 42\n",
+ "ollama": "ollama version is 0.40.16",
+ "servers": "2 x (GPUs 0,1 | 2,3), 4 slots each, CUDA forced, FA on, KV f16, ports 11451/11452, proxies 11461/11462",
+ "samples": 1,
+ "time_limit": null,
+ "step_limit": null,
+ "sandbox": "scripts/sandbox_teacher.sh (unshare; network shared; no mem/pids/cpu limits)",
+ "sha256": {
+  "configs/opencode.json": "0f37c1e156f97bec3d66ac08c8abb43881ba0858d55c66a8e3cd71823341e3f9",
+  "configs/task_prompt.txt": "92b4208c8c4070bd133da905415d2eeb6d4dcec5f11c6e21e7a32536f17e91e3",
+  "configs/student_system_prompt.txt": "7b0cc4cab9f1311cec13641b65960e8d5e6b18c2fcf45c2cc61ff3c25939738a",
+  "scripts/run_teacher.py": "225f3c8319d967ca85fe17262e6b6890b8aa852ce75c0ff628ef5b7707b19289",
+  "scripts/judge.py": "d9756ad096dd1ddaf6f5b812b3875f851e82567e1f3e53680195e41a26daddf8",
+  "prepared/problems.jsonl": "d2505d96ff5fa6a696542184721920179aa9e045b834e28ad46ba127e56b7b1d",
+  "prepared/hidden_tests.jsonl": "b33d2816bca8a933512b8e658e9f86870a235336970193e09e5a6caed3d13a86"
+ }
+}

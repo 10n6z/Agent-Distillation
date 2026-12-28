@@ -1,0 +1,34 @@
+{
+  "finished": 500,
+  "of": 500,
+  "resolved": 98,
+  "resolved_pct_of_500": 19.6,
+  "by_difficulty": {
+    "competition": {
+      "resolved": 4,
+      "n": 166,
+      "pct": 2.4
+    },
+    "interview": {
+      "resolved": 27,
+      "n": 167,
+      "pct": 16.2
+    },
+    "introductory": {
+      "resolved": 67,
+      "n": 167,
+      "pct": 40.1
+    }
+  },
+  "source": {
+    "chat": 498,
+    "tool": 2
+  },
+  "run_status": {
+    "done": 500
+  },
+  "status": {
+    "failed": 402,
+    "resolved": 98
+  }
+}

@@ -1,0 +1,500 @@
+{"problem_id": 8, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 733.2, "source": "tool", "status": "resolved", "passed": 213, "n_tests": 213, "resolved": true}
+{"problem_id": 31, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 920.8, "source": "tool", "status": "resolved", "passed": 139, "n_tests": 139, "resolved": true}
+{"problem_id": 34, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3041.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 40, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 234.1, "source": "tool", "status": "resolved", "passed": 132, "n_tests": 132, "resolved": true}
+{"problem_id": 63, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4087.1, "source": "tool", "status": "resolved", "passed": 116, "n_tests": 116, "resolved": true}
+{"problem_id": 91, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 463.1, "source": "tool", "status": "resolved", "passed": 102, "n_tests": 102, "resolved": true}
+{"problem_id": 136, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4412.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 171, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 2975.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 214, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5616.3, "source": "tool", "status": "failed", "passed": 42, "n_tests": 72, "resolved": false}
+{"problem_id": 216, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 82.4, "source": "tool", "status": "resolved", "passed": 72, "n_tests": 72, "resolved": true}
+{"problem_id": 231, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3076.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 243, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 37296.0, "source": "tool", "status": "resolved", "passed": 68, "n_tests": 68, "resolved": true}
+{"problem_id": 245, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 226.1, "source": "tool", "status": "resolved", "passed": 68, "n_tests": 68, "resolved": true}
+{"problem_id": 251, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4768.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 252, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3040.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 253, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3041.5, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 260, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4353.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 261, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 565.3, "source": "tool", "status": "resolved", "passed": 65, "n_tests": 65, "resolved": true}
+{"problem_id": 275, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3918.5, "source": "tool", "status": "failed", "passed": 55, "n_tests": 64, "resolved": false}
+{"problem_id": 291, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 2940.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 293, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3012.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 295, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4463.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 298, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3057.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 307, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3902.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 314, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3869.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 317, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 106.3, "source": "tool", "status": "resolved", "passed": 59, "n_tests": 59, "resolved": true}
+{"problem_id": 325, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 24820.1, "source": "tool", "status": "failed", "passed": 53, "n_tests": 59, "resolved": false}
+{"problem_id": 345, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3083.2, "source": "tool", "status": "resolved", "passed": 57, "n_tests": 57, "resolved": true}
+{"problem_id": 352, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 226.7, "source": "tool", "status": "resolved", "passed": 56, "n_tests": 56, "resolved": true}
+{"problem_id": 405, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 439.7, "source": "tool", "status": "resolved", "passed": 52, "n_tests": 52, "resolved": true}
+{"problem_id": 409, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3011.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 423, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3126.7, "source": "tool", "status": "failed", "passed": 39, "n_tests": 50, "resolved": false}
+{"problem_id": 428, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3881.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 430, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5573.4, "source": "tool", "status": "resolved", "passed": 50, "n_tests": 50, "resolved": true}
+{"problem_id": 436, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 17380.5, "source": "tool", "status": "resolved", "passed": 50, "n_tests": 50, "resolved": true}
+{"problem_id": 452, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 277.9, "source": "tool", "status": "resolved", "passed": 49, "n_tests": 49, "resolved": true}
+{"problem_id": 467, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5076.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 476, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 322.2, "source": "tool", "status": "resolved", "passed": 47, "n_tests": 47, "resolved": true}
+{"problem_id": 502, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3022.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 522, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 656.7, "source": "tool", "status": "resolved", "passed": 45, "n_tests": 45, "resolved": true}
+{"problem_id": 526, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 318.3, "source": "tool", "status": "resolved", "passed": 45, "n_tests": 45, "resolved": true}
+{"problem_id": 568, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 90.9, "source": "tool", "status": "resolved", "passed": 42, "n_tests": 42, "resolved": true}
+{"problem_id": 573, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 446.4, "source": "tool", "status": "resolved", "passed": 42, "n_tests": 42, "resolved": true}
+{"problem_id": 574, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4406.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 584, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3808.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 609, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 302.9, "source": "tool", "status": "resolved", "passed": 40, "n_tests": 40, "resolved": true}
+{"problem_id": 673, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 51.9, "source": "tool", "status": "resolved", "passed": 37, "n_tests": 37, "resolved": true}
+{"problem_id": 675, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 573.1, "source": "tool", "status": "failed", "passed": 28, "n_tests": 37, "resolved": false}
+{"problem_id": 684, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 218.3, "source": "tool", "status": "resolved", "passed": 36, "n_tests": 36, "resolved": true}
+{"problem_id": 686, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 169.4, "source": "tool", "status": "resolved", "passed": 36, "n_tests": 36, "resolved": true}
+{"problem_id": 718, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4809.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 725, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 72.3, "source": "tool", "status": "resolved", "passed": 35, "n_tests": 35, "resolved": true}
+{"problem_id": 797, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 518.7, "source": "tool", "status": "failed", "passed": 23, "n_tests": 32, "resolved": false}
+{"problem_id": 807, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5384.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 823, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5546.6, "source": "tool", "status": "resolved", "passed": 32, "n_tests": 32, "resolved": true}
+{"problem_id": 825, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 323.1, "source": "tool", "status": "resolved", "passed": 32, "n_tests": 32, "resolved": true}
+{"problem_id": 830, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5507.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 873, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 142.7, "source": "tool", "status": "resolved", "passed": 30, "n_tests": 30, "resolved": true}
+{"problem_id": 887, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 73.1, "source": "tool", "status": "resolved", "passed": 30, "n_tests": 30, "resolved": true}
+{"problem_id": 920, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 434.3, "source": "tool", "status": "failed", "passed": 25, "n_tests": 29, "resolved": false}
+{"problem_id": 926, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5183.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 928, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5479.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 931, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5469.8, "source": "tool", "status": "resolved", "passed": 28, "n_tests": 28, "resolved": true}
+{"problem_id": 948, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 223.8, "source": "tool", "status": "resolved", "passed": 28, "n_tests": 28, "resolved": true}
+{"problem_id": 959, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4792.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 979, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 40658.0, "source": "tool", "status": "resolved", "passed": 27, "n_tests": 27, "resolved": true}
+{"problem_id": 999, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 22115.0, "source": "tool", "status": "resolved", "passed": 26, "n_tests": 26, "resolved": true}
+{"problem_id": 1004, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5016.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1026, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5503.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1031, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 6085.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1037, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 7799.7, "source": "tool", "status": "failed", "passed": 13, "n_tests": 26, "resolved": false}
+{"problem_id": 1040, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3293.9, "source": "tool", "status": "resolved", "passed": 26, "n_tests": 26, "resolved": true}
+{"problem_id": 1059, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 6159.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1065, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5713.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1074, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 6118.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1084, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 22376.6, "source": "tool", "status": "failed", "passed": 1, "n_tests": 25, "resolved": false}
+{"problem_id": 1087, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4422.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1092, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 2735.8, "source": "tool", "status": "resolved", "passed": 24, "n_tests": 24, "resolved": true}
+{"problem_id": 1139, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4671.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1155, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 952.3, "source": "tool", "status": "resolved", "passed": 23, "n_tests": 23, "resolved": true}
+{"problem_id": 1158, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5062.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1160, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 2833.9, "source": "tool", "status": "failed", "passed": 16, "n_tests": 23, "resolved": false}
+{"problem_id": 1220, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4481.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1248, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3861.4, "source": "tool", "status": "resolved", "passed": 21, "n_tests": 21, "resolved": true}
+{"problem_id": 1250, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 35873.6, "source": "tool", "status": "resolved", "passed": 21, "n_tests": 21, "resolved": true}
+{"problem_id": 1299, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 6015.5, "source": "tool", "status": "resolved", "passed": 20, "n_tests": 20, "resolved": true}
+{"problem_id": 1311, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5303.9, "source": "tool", "status": "resolved", "passed": 20, "n_tests": 20, "resolved": true}
+{"problem_id": 1313, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 42052.2, "source": "tool", "status": "resolved", "passed": 20, "n_tests": 20, "resolved": true}
+{"problem_id": 1324, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 693.3, "source": "tool", "status": "resolved", "passed": 20, "n_tests": 20, "resolved": true}
+{"problem_id": 1362, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 1815.9, "source": "tool", "status": "failed", "passed": 11, "n_tests": 19, "resolved": false}
+{"problem_id": 1370, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3407.4, "source": "tool", "status": "resolved", "passed": 19, "n_tests": 19, "resolved": true}
+{"problem_id": 1372, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4178.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1382, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 20644.2, "source": "tool", "status": "failed", "passed": 15, "n_tests": 18, "resolved": false}
+{"problem_id": 1445, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3819.3, "source": "tool", "status": "resolved", "passed": 17, "n_tests": 17, "resolved": true}
+{"problem_id": 1480, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3815.5, "source": "tool", "status": "resolved", "passed": 16, "n_tests": 16, "resolved": true}
+{"problem_id": 1487, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 876.3, "source": "tool", "status": "failed", "passed": 8, "n_tests": 16, "resolved": false}
+{"problem_id": 1530, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 470.3, "source": "tool", "status": "resolved", "passed": 15, "n_tests": 15, "resolved": true}
+{"problem_id": 1554, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3401.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1623, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 1355.8, "source": "tool", "status": "resolved", "passed": 14, "n_tests": 14, "resolved": true}
+{"problem_id": 1639, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 334.6, "source": "tool", "status": "resolved", "passed": 14, "n_tests": 14, "resolved": true}
+{"problem_id": 1666, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3273.2, "source": "tool", "status": "resolved", "passed": 13, "n_tests": 13, "resolved": true}
+{"problem_id": 1715, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 974.5, "source": "tool", "status": "failed", "passed": 12, "n_tests": 13, "resolved": false}
+{"problem_id": 1741, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4152.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1755, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5070.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1763, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 11483.3, "source": "tool", "status": "failed", "passed": 9, "n_tests": 12, "resolved": false}
+{"problem_id": 1770, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 6627.9, "source": "tool", "status": "resolved", "passed": 12, "n_tests": 12, "resolved": true}
+{"problem_id": 1775, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 14875.4, "source": "tool", "status": "resolved", "passed": 12, "n_tests": 12, "resolved": true}
+{"problem_id": 1787, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3530.4, "source": "tool", "status": "resolved", "passed": 12, "n_tests": 12, "resolved": true}
+{"problem_id": 1790, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 22699.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1807, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 1580.5, "source": "tool", "status": "resolved", "passed": 11, "n_tests": 11, "resolved": true}
+{"problem_id": 1842, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 1602.5, "source": "tool", "status": "resolved", "passed": 11, "n_tests": 11, "resolved": true}
+{"problem_id": 1854, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3290.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1858, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3312.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1859, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3357.5, "source": "tool", "status": "resolved", "passed": 10, "n_tests": 10, "resolved": true}
+{"problem_id": 1860, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 168.1, "source": "tool", "status": "resolved", "passed": 10, "n_tests": 10, "resolved": true}
+{"problem_id": 1892, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 6054.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 1924, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 2100.3, "source": "tool", "status": "resolved", "passed": 10, "n_tests": 10, "resolved": true}
+{"problem_id": 1947, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3399.0, "source": "tool", "status": "resolved", "passed": 9, "n_tests": 9, "resolved": true}
+{"problem_id": 1972, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3365.9, "source": "tool", "status": "resolved", "passed": 9, "n_tests": 9, "resolved": true}
+{"problem_id": 1985, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5496.3, "source": "tool", "status": "resolved", "passed": 9, "n_tests": 9, "resolved": true}
+{"problem_id": 1999, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 9260.5, "source": "tool", "status": "failed", "passed": 1, "n_tests": 8, "resolved": false}
+{"problem_id": 2008, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3107.2, "source": "tool", "status": "resolved", "passed": 8, "n_tests": 8, "resolved": true}
+{"problem_id": 2013, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4837.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2032, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 27019.7, "source": "tool", "status": "failed", "passed": 1, "n_tests": 8, "resolved": false}
+{"problem_id": 2054, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4703.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2080, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 20086.0, "source": "tool", "status": "failed", "passed": 1, "n_tests": 8, "resolved": false}
+{"problem_id": 2081, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 939.6, "source": "tool", "status": "resolved", "passed": 8, "n_tests": 8, "resolved": true}
+{"problem_id": 2097, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3475.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2119, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 1323.5, "source": "tool", "status": "resolved", "passed": 7, "n_tests": 7, "resolved": true}
+{"problem_id": 2140, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 1011.3, "source": "tool", "status": "resolved", "passed": 7, "n_tests": 7, "resolved": true}
+{"problem_id": 2141, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3438.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2145, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3436.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2217, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3988.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2231, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4832.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2240, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3638.7, "source": "tool", "status": "resolved", "passed": 6, "n_tests": 6, "resolved": true}
+{"problem_id": 2265, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 30274.7, "source": "tool", "status": "resolved", "passed": 5, "n_tests": 5, "resolved": true}
+{"problem_id": 2279, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 1683.0, "source": "tool", "status": "resolved", "passed": 5, "n_tests": 5, "resolved": true}
+{"problem_id": 2302, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 9870.3, "source": "tool", "status": "failed", "passed": 0, "n_tests": 5, "resolved": false}
+{"problem_id": 2323, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 1735.4, "source": "tool", "status": "resolved", "passed": 4, "n_tests": 4, "resolved": true}
+{"problem_id": 2328, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 20034.9, "source": "tool", "status": "failed", "passed": 3, "n_tests": 4, "resolved": false}
+{"problem_id": 2337, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 1183.1, "source": "tool", "status": "resolved", "passed": 4, "n_tests": 4, "resolved": true}
+{"problem_id": 2359, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3618.8, "source": "tool", "status": "resolved", "passed": 4, "n_tests": 4, "resolved": true}
+{"problem_id": 2365, "difficulty": "interview", "mode": "call", "run_status": "done", "seconds": 3383.7, "source": "tool", "status": "resolved", "passed": 4, "n_tests": 4, "resolved": true}
+{"problem_id": 2372, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 8691.6, "source": "tool", "status": "resolved", "passed": 4, "n_tests": 4, "resolved": true}
+{"problem_id": 2378, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 6331.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2384, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3804.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2389, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5859.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2423, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 307.6, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 2436, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 1696.9, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 2438, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3411.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2442, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3449.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2447, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3425.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2478, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4403.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2487, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 320.2, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 2508, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 6757.6, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 2514, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 596.9, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 2536, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 729.5, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 2549, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3909.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2550, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5760.4, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 2568, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 25713.1, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 2570, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 947.8, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 2588, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4202.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2589, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 3738.6, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 2616, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 4815.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2618, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5203.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2671, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5566.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 2693, "difficulty": "interview", "mode": "stdio", "run_status": "done", "seconds": 5872.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3689, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4666.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3691, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 21534.5, "source": "tool", "status": "failed", "passed": 42, "n_tests": 132, "resolved": false}
+{"problem_id": 3695, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 29941.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3697, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3805.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3699, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3717.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3700, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 537.2, "source": "tool", "status": "resolved", "passed": 106, "n_tests": 106, "resolved": true}
+{"problem_id": 3701, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4173.9, "source": "tool", "status": "resolved", "passed": 104, "n_tests": 104, "resolved": true}
+{"problem_id": 3709, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3996.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3711, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4922.5, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3714, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3860.0, "source": "tool", "status": "resolved", "passed": 88, "n_tests": 88, "resolved": true}
+{"problem_id": 3716, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 13068.1, "source": "tool", "status": "resolved", "passed": 87, "n_tests": 87, "resolved": true}
+{"problem_id": 3718, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 875.6, "source": "tool", "status": "resolved", "passed": 84, "n_tests": 84, "resolved": true}
+{"problem_id": 3719, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5211.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3720, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3188.2, "source": "tool", "status": "failed", "passed": 55, "n_tests": 81, "resolved": false}
+{"problem_id": 3721, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3818.8, "source": "tool", "status": "failed", "passed": 43, "n_tests": 81, "resolved": false}
+{"problem_id": 3723, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5257.1, "source": "tool", "status": "resolved", "passed": 79, "n_tests": 79, "resolved": true}
+{"problem_id": 3724, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 23427.8, "source": "tool", "status": "failed", "passed": 43, "n_tests": 79, "resolved": false}
+{"problem_id": 3725, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4270.4, "source": "tool", "status": "failed", "passed": 39, "n_tests": 75, "resolved": false}
+{"problem_id": 3728, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2642.4, "source": "tool", "status": "resolved", "passed": 73, "n_tests": 73, "resolved": true}
+{"problem_id": 3730, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2265.0, "source": "tool", "status": "failed", "passed": 56, "n_tests": 72, "resolved": false}
+{"problem_id": 3731, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4398.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3732, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1845.2, "source": "tool", "status": "failed", "passed": 63, "n_tests": 70, "resolved": false}
+{"problem_id": 3733, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4135.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3734, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 30407.6, "source": "tool", "status": "resolved", "passed": 68, "n_tests": 68, "resolved": true}
+{"problem_id": 3738, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1900.3, "source": "tool", "status": "resolved", "passed": 66, "n_tests": 66, "resolved": true}
+{"problem_id": 3742, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1552.5, "source": "tool", "status": "failed", "passed": 8, "n_tests": 63, "resolved": false}
+{"problem_id": 3743, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1259.1, "source": "tool", "status": "resolved", "passed": 62, "n_tests": 62, "resolved": true}
+{"problem_id": 3745, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3735.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3746, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3986.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3747, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1139.7, "source": "tool", "status": "resolved", "passed": 60, "n_tests": 60, "resolved": true}
+{"problem_id": 3749, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 31916.2, "source": "tool", "status": "failed", "passed": 0, "n_tests": 60, "resolved": false}
+{"problem_id": 3751, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3470.5, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3752, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3344.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3753, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5879.9, "source": "tool", "status": "failed", "passed": 47, "n_tests": 58, "resolved": false}
+{"problem_id": 3754, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4836.6, "source": "chat", "status": "failed", "passed": 0, "n_tests": 58, "resolved": false}
+{"problem_id": 3757, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4428.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3761, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4068.2, "source": "tool", "status": "failed", "passed": 18, "n_tests": 56, "resolved": false}
+{"problem_id": 3763, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 21912.1, "source": "tool", "status": "failed", "passed": 8, "n_tests": 55, "resolved": false}
+{"problem_id": 3764, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4420.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3765, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3886.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3766, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4026.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3768, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3272.5, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3769, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1880.6, "source": "tool", "status": "resolved", "passed": 54, "n_tests": 54, "resolved": true}
+{"problem_id": 3770, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4100.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3772, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1037.3, "source": "tool", "status": "resolved", "passed": 53, "n_tests": 53, "resolved": true}
+{"problem_id": 3773, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4017.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3774, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2150.5, "source": "tool", "status": "failed", "passed": 26, "n_tests": 52, "resolved": false}
+{"problem_id": 3775, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4677.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3776, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 28100.8, "source": "tool", "status": "failed", "passed": 22, "n_tests": 52, "resolved": false}
+{"problem_id": 3777, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 8362.0, "source": "tool", "status": "failed", "passed": 18, "n_tests": 52, "resolved": false}
+{"problem_id": 3779, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1544.5, "source": "tool", "status": "resolved", "passed": 51, "n_tests": 51, "resolved": true}
+{"problem_id": 3782, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 25563.7, "source": "tool", "status": "failed", "passed": 28, "n_tests": 51, "resolved": false}
+{"problem_id": 3783, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 7268.8, "source": "tool", "status": "failed", "passed": 1, "n_tests": 50, "resolved": false}
+{"problem_id": 3784, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4177.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3786, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4512.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3789, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 23240.8, "source": "tool", "status": "failed", "passed": 3, "n_tests": 49, "resolved": false}
+{"problem_id": 3790, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3761.5, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3791, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3860.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3792, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5400.9, "source": "tool", "status": "resolved", "passed": 47, "n_tests": 47, "resolved": true}
+{"problem_id": 3798, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4230.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3799, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5202.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3800, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3610.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3802, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3426.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3803, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3518.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3805, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3536.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3807, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2478.8, "source": "tool", "status": "failed", "passed": 4, "n_tests": 45, "resolved": false}
+{"problem_id": 3808, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 983.4, "source": "tool", "status": "resolved", "passed": 45, "n_tests": 45, "resolved": true}
+{"problem_id": 3809, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3939.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3813, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 6762.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3815, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3541.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3816, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4456.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3818, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3472.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3819, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 6357.5, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3820, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3639.5, "source": "tool", "status": "resolved", "passed": 42, "n_tests": 42, "resolved": true}
+{"problem_id": 3822, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3553.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3824, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2640.6, "source": "tool", "status": "resolved", "passed": 42, "n_tests": 42, "resolved": true}
+{"problem_id": 3826, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5880.5, "source": "tool", "status": "failed", "passed": 24, "n_tests": 42, "resolved": false}
+{"problem_id": 3828, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 25197.7, "source": "tool", "status": "failed", "passed": 26, "n_tests": 42, "resolved": false}
+{"problem_id": 3829, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2679.4, "source": "tool", "status": "resolved", "passed": 41, "n_tests": 41, "resolved": true}
+{"problem_id": 3837, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4327.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3838, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4812.0, "source": "tool", "status": "failed", "passed": 35, "n_tests": 40, "resolved": false}
+{"problem_id": 3839, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4612.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3842, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2327.7, "source": "tool", "status": "resolved", "passed": 39, "n_tests": 39, "resolved": true}
+{"problem_id": 3844, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4029.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3847, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4811.4, "source": "tool", "status": "resolved", "passed": 38, "n_tests": 38, "resolved": true}
+{"problem_id": 3849, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3970.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3851, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1740.2, "source": "tool", "status": "failed", "passed": 18, "n_tests": 37, "resolved": false}
+{"problem_id": 3854, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4651.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3855, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 523.8, "source": "tool", "status": "resolved", "passed": 36, "n_tests": 36, "resolved": true}
+{"problem_id": 3858, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3413.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3859, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5003.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3860, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 640.8, "source": "tool", "status": "resolved", "passed": 35, "n_tests": 35, "resolved": true}
+{"problem_id": 3863, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5447.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3864, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 21814.8, "source": "tool", "status": "failed", "passed": 4, "n_tests": 35, "resolved": false}
+{"problem_id": 3867, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 6562.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3869, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 19402.8, "source": "tool", "status": "failed", "passed": 6, "n_tests": 34, "resolved": false}
+{"problem_id": 3870, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2569.3, "source": "tool", "status": "failed", "passed": 27, "n_tests": 34, "resolved": false}
+{"problem_id": 3871, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 16071.7, "source": "tool", "status": "failed", "passed": 4, "n_tests": 34, "resolved": false}
+{"problem_id": 3875, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3832.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3877, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2328.8, "source": "tool", "status": "resolved", "passed": 33, "n_tests": 33, "resolved": true}
+{"problem_id": 3879, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 848.9, "source": "tool", "status": "resolved", "passed": 33, "n_tests": 33, "resolved": true}
+{"problem_id": 3881, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2642.8, "source": "tool", "status": "resolved", "passed": 32, "n_tests": 32, "resolved": true}
+{"problem_id": 3882, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2262.6, "source": "tool", "status": "resolved", "passed": 32, "n_tests": 32, "resolved": true}
+{"problem_id": 3883, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 6114.4, "source": "tool", "status": "resolved", "passed": 31, "n_tests": 31, "resolved": true}
+{"problem_id": 3884, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2745.9, "source": "tool", "status": "resolved", "passed": 31, "n_tests": 31, "resolved": true}
+{"problem_id": 3885, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 785.4, "source": "tool", "status": "resolved", "passed": 31, "n_tests": 31, "resolved": true}
+{"problem_id": 3886, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1943.8, "source": "tool", "status": "failed", "passed": 4, "n_tests": 31, "resolved": false}
+{"problem_id": 3889, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2153.7, "source": "tool", "status": "resolved", "passed": 30, "n_tests": 30, "resolved": true}
+{"problem_id": 3890, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3339.4, "source": "tool", "status": "resolved", "passed": 30, "n_tests": 30, "resolved": true}
+{"problem_id": 3891, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2724.7, "source": "tool", "status": "resolved", "passed": 30, "n_tests": 30, "resolved": true}
+{"problem_id": 3892, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2774.4, "source": "tool", "status": "resolved", "passed": 30, "n_tests": 30, "resolved": true}
+{"problem_id": 3896, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2345.6, "source": "tool", "status": "resolved", "passed": 29, "n_tests": 29, "resolved": true}
+{"problem_id": 3897, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1356.3, "source": "tool", "status": "resolved", "passed": 29, "n_tests": 29, "resolved": true}
+{"problem_id": 3899, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4290.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3900, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2591.7, "source": "tool", "status": "failed", "passed": 11, "n_tests": 29, "resolved": false}
+{"problem_id": 3902, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4018.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3904, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4187.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3906, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3975.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3907, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4621.8, "source": "tool", "status": "failed", "passed": 8, "n_tests": 28, "resolved": false}
+{"problem_id": 3908, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1807.0, "source": "tool", "status": "resolved", "passed": 28, "n_tests": 28, "resolved": true}
+{"problem_id": 3909, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4738.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3914, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3835.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3917, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3622.5, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3918, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3827.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3919, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4619.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3920, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4636.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3921, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4510.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3922, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4933.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3923, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5134.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3924, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5119.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3931, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3120.8, "source": "tool", "status": "resolved", "passed": 25, "n_tests": 25, "resolved": true}
+{"problem_id": 3933, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 545.5, "source": "tool", "status": "resolved", "passed": 25, "n_tests": 25, "resolved": true}
+{"problem_id": 3934, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3311.7, "source": "tool", "status": "failed", "passed": 14, "n_tests": 25, "resolved": false}
+{"problem_id": 3935, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3731.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3936, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 6015.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3937, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5433.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3938, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4550.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3939, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5166.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3941, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 17128.9, "source": "tool", "status": "resolved", "passed": 24, "n_tests": 24, "resolved": true}
+{"problem_id": 3945, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5223.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3946, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3795.2, "source": "tool", "status": "failed", "passed": 6, "n_tests": 23, "resolved": false}
+{"problem_id": 3947, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5014.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3948, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4848.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3949, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4927.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3952, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 6016.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3956, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3782.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3959, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4580.5, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3961, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2340.9, "source": "tool", "status": "failed", "passed": 14, "n_tests": 22, "resolved": false}
+{"problem_id": 3964, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 14371.7, "source": "tool", "status": "failed", "passed": 19, "n_tests": 22, "resolved": false}
+{"problem_id": 3965, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4009.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3970, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1068.8, "source": "tool", "status": "resolved", "passed": 22, "n_tests": 22, "resolved": true}
+{"problem_id": 3973, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 2203.2, "source": "tool", "status": "failed", "passed": 12, "n_tests": 22, "resolved": false}
+{"problem_id": 3976, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1669.6, "source": "tool", "status": "resolved", "passed": 21, "n_tests": 21, "resolved": true}
+{"problem_id": 3977, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1490.5, "source": "tool", "status": "resolved", "passed": 21, "n_tests": 21, "resolved": true}
+{"problem_id": 3978, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1535.3, "source": "tool", "status": "resolved", "passed": 21, "n_tests": 21, "resolved": true}
+{"problem_id": 3981, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3912.5, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3982, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4575.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3983, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4831.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3984, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 7972.4, "source": "tool", "status": "failed", "passed": 10, "n_tests": 20, "resolved": false}
+{"problem_id": 3985, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 4848.1, "source": "tool", "status": "failed", "passed": 12, "n_tests": 20, "resolved": false}
+{"problem_id": 3986, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 15755.0, "source": "tool", "status": "resolved", "passed": 20, "n_tests": 20, "resolved": true}
+{"problem_id": 3987, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3759.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3994, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 1720.0, "source": "tool", "status": "failed", "passed": 14, "n_tests": 20, "resolved": false}
+{"problem_id": 3995, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 5897.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 3998, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 13783.9, "source": "tool", "status": "failed", "passed": 0, "n_tests": 20, "resolved": false}
+{"problem_id": 3999, "difficulty": "competition", "mode": "stdio", "run_status": "done", "seconds": 3582.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4001, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3878.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4004, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 2385.3, "source": "tool", "status": "resolved", "passed": 155, "n_tests": 155, "resolved": true}
+{"problem_id": 4008, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3807.4, "source": "tool", "status": "failed", "passed": 16, "n_tests": 100, "resolved": false}
+{"problem_id": 4013, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 561.0, "source": "tool", "status": "resolved", "passed": 78, "n_tests": 78, "resolved": true}
+{"problem_id": 4022, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 2211.2, "source": "tool", "status": "resolved", "passed": 62, "n_tests": 62, "resolved": true}
+{"problem_id": 4028, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 5026.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4030, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 5180.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4033, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 6161.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4035, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 2851.6, "source": "tool", "status": "resolved", "passed": 48, "n_tests": 48, "resolved": true}
+{"problem_id": 4049, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 5858.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4052, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1192.7, "source": "tool", "status": "resolved", "passed": 39, "n_tests": 39, "resolved": true}
+{"problem_id": 4054, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4266.7, "source": "tool", "status": "failed", "passed": 6, "n_tests": 39, "resolved": false}
+{"problem_id": 4063, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 2440.3, "source": "tool", "status": "resolved", "passed": 34, "n_tests": 34, "resolved": true}
+{"problem_id": 4065, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 9521.3, "source": "tool", "status": "resolved", "passed": 32, "n_tests": 32, "resolved": true}
+{"problem_id": 4071, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3821.4, "source": "tool", "status": "failed", "passed": 1, "n_tests": 30, "resolved": false}
+{"problem_id": 4073, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3683.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4076, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4349.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4077, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4501.5, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4081, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1164.7, "source": "tool", "status": "failed", "passed": 18, "n_tests": 29, "resolved": false}
+{"problem_id": 4088, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4264.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4089, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4910.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4095, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1837.9, "source": "tool", "status": "resolved", "passed": 26, "n_tests": 26, "resolved": true}
+{"problem_id": 4097, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3292.1, "source": "tool", "status": "resolved", "passed": 26, "n_tests": 26, "resolved": true}
+{"problem_id": 4102, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 848.2, "source": "tool", "status": "failed", "passed": 20, "n_tests": 25, "resolved": false}
+{"problem_id": 4103, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 2098.0, "source": "tool", "status": "failed", "passed": 13, "n_tests": 25, "resolved": false}
+{"problem_id": 4104, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4881.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4108, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1294.1, "source": "tool", "status": "resolved", "passed": 24, "n_tests": 24, "resolved": true}
+{"problem_id": 4112, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 5329.7, "source": "tool", "status": "resolved", "passed": 23, "n_tests": 23, "resolved": true}
+{"problem_id": 4113, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 806.2, "source": "tool", "status": "resolved", "passed": 23, "n_tests": 23, "resolved": true}
+{"problem_id": 4117, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3520.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4122, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4212.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4124, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 2157.0, "source": "tool", "status": "resolved", "passed": 22, "n_tests": 22, "resolved": true}
+{"problem_id": 4127, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3050.2, "source": "tool", "status": "resolved", "passed": 22, "n_tests": 22, "resolved": true}
+{"problem_id": 4137, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 5035.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4138, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 2221.6, "source": "tool", "status": "resolved", "passed": 20, "n_tests": 20, "resolved": true}
+{"problem_id": 4141, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3306.7, "source": "tool", "status": "resolved", "passed": 20, "n_tests": 20, "resolved": true}
+{"problem_id": 4151, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 5615.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4152, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4153.0, "source": "tool", "status": "resolved", "passed": 19, "n_tests": 19, "resolved": true}
+{"problem_id": 4156, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 2607.0, "source": "tool", "status": "resolved", "passed": 18, "n_tests": 18, "resolved": true}
+{"problem_id": 4167, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 889.6, "source": "tool", "status": "resolved", "passed": 18, "n_tests": 18, "resolved": true}
+{"problem_id": 4170, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1176.3, "source": "tool", "status": "resolved", "passed": 18, "n_tests": 18, "resolved": true}
+{"problem_id": 4172, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4951.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4174, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 2066.2, "source": "tool", "status": "resolved", "passed": 17, "n_tests": 17, "resolved": true}
+{"problem_id": 4176, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 574.6, "source": "tool", "status": "resolved", "passed": 17, "n_tests": 17, "resolved": true}
+{"problem_id": 4177, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1762.9, "source": "tool", "status": "resolved", "passed": 17, "n_tests": 17, "resolved": true}
+{"problem_id": 4178, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3928.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4180, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 593.1, "source": "tool", "status": "resolved", "passed": 17, "n_tests": 17, "resolved": true}
+{"problem_id": 4186, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 557.8, "source": "tool", "status": "resolved", "passed": 16, "n_tests": 16, "resolved": true}
+{"problem_id": 4193, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 566.5, "source": "tool", "status": "resolved", "passed": 16, "n_tests": 16, "resolved": true}
+{"problem_id": 4207, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 9259.9, "source": "tool", "status": "resolved", "passed": 15, "n_tests": 15, "resolved": true}
+{"problem_id": 4216, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1403.2, "source": "tool", "status": "resolved", "passed": 15, "n_tests": 15, "resolved": true}
+{"problem_id": 4227, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1366.3, "source": "tool", "status": "resolved", "passed": 15, "n_tests": 15, "resolved": true}
+{"problem_id": 4229, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 406.5, "source": "tool", "status": "resolved", "passed": 15, "n_tests": 15, "resolved": true}
+{"problem_id": 4230, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3529.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4233, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 7526.0, "source": "tool", "status": "failed", "passed": 12, "n_tests": 14, "resolved": false}
+{"problem_id": 4236, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 737.3, "source": "tool", "status": "resolved", "passed": 14, "n_tests": 14, "resolved": true}
+{"problem_id": 4237, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 2107.4, "source": "tool", "status": "resolved", "passed": 14, "n_tests": 14, "resolved": true}
+{"problem_id": 4238, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1292.0, "source": "tool", "status": "resolved", "passed": 14, "n_tests": 14, "resolved": true}
+{"problem_id": 4241, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 558.4, "source": "tool", "status": "resolved", "passed": 14, "n_tests": 14, "resolved": true}
+{"problem_id": 4246, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 858.9, "source": "tool", "status": "resolved", "passed": 14, "n_tests": 14, "resolved": true}
+{"problem_id": 4247, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1506.3, "source": "tool", "status": "resolved", "passed": 14, "n_tests": 14, "resolved": true}
+{"problem_id": 4254, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 252.6, "source": "tool", "status": "resolved", "passed": 13, "n_tests": 13, "resolved": true}
+{"problem_id": 4261, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 777.4, "source": "tool", "status": "resolved", "passed": 13, "n_tests": 13, "resolved": true}
+{"problem_id": 4262, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 424.6, "source": "tool", "status": "resolved", "passed": 13, "n_tests": 13, "resolved": true}
+{"problem_id": 4266, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 446.8, "source": "tool", "status": "resolved", "passed": 13, "n_tests": 13, "resolved": true}
+{"problem_id": 4268, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 453.7, "source": "tool", "status": "resolved", "passed": 13, "n_tests": 13, "resolved": true}
+{"problem_id": 4273, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1471.7, "source": "tool", "status": "resolved", "passed": 13, "n_tests": 13, "resolved": true}
+{"problem_id": 4286, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3897.9, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4287, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 2616.9, "source": "tool", "status": "failed", "passed": 9, "n_tests": 12, "resolved": false}
+{"problem_id": 4288, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 267.2, "source": "tool", "status": "resolved", "passed": 12, "n_tests": 12, "resolved": true}
+{"problem_id": 4290, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 258.3, "source": "tool", "status": "resolved", "passed": 12, "n_tests": 12, "resolved": true}
+{"problem_id": 4291, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 498.6, "source": "tool", "status": "resolved", "passed": 12, "n_tests": 12, "resolved": true}
+{"problem_id": 4293, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 285.4, "source": "tool", "status": "resolved", "passed": 12, "n_tests": 12, "resolved": true}
+{"problem_id": 4298, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 372.8, "source": "tool", "status": "resolved", "passed": 12, "n_tests": 12, "resolved": true}
+{"problem_id": 4301, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 741.5, "source": "tool", "status": "resolved", "passed": 12, "n_tests": 12, "resolved": true}
+{"problem_id": 4313, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1469.5, "source": "tool", "status": "resolved", "passed": 12, "n_tests": 12, "resolved": true}
+{"problem_id": 4317, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 721.9, "source": "tool", "status": "resolved", "passed": 12, "n_tests": 12, "resolved": true}
+{"problem_id": 4323, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 811.3, "source": "tool", "status": "resolved", "passed": 11, "n_tests": 11, "resolved": true}
+{"problem_id": 4332, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 222.0, "source": "tool", "status": "resolved", "passed": 11, "n_tests": 11, "resolved": true}
+{"problem_id": 4340, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1266.5, "source": "tool", "status": "resolved", "passed": 10, "n_tests": 10, "resolved": true}
+{"problem_id": 4341, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 412.4, "source": "tool", "status": "resolved", "passed": 10, "n_tests": 10, "resolved": true}
+{"problem_id": 4349, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 7566.8, "source": "tool", "status": "failed", "passed": 2, "n_tests": 10, "resolved": false}
+{"problem_id": 4350, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3464.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4362, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 101.6, "source": "tool", "status": "resolved", "passed": 10, "n_tests": 10, "resolved": true}
+{"problem_id": 4366, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 145.8, "source": "tool", "status": "resolved", "passed": 10, "n_tests": 10, "resolved": true}
+{"problem_id": 4370, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3465.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4385, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3564.8, "source": "tool", "status": "resolved", "passed": 9, "n_tests": 9, "resolved": true}
+{"problem_id": 4389, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 673.8, "source": "tool", "status": "resolved", "passed": 8, "n_tests": 8, "resolved": true}
+{"problem_id": 4392, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3596.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4393, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3471.8, "source": "tool", "status": "resolved", "passed": 8, "n_tests": 8, "resolved": true}
+{"problem_id": 4395, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 7247.2, "source": "tool", "status": "resolved", "passed": 8, "n_tests": 8, "resolved": true}
+{"problem_id": 4401, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 253.6, "source": "tool", "status": "resolved", "passed": 8, "n_tests": 8, "resolved": true}
+{"problem_id": 4404, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 448.7, "source": "tool", "status": "resolved", "passed": 8, "n_tests": 8, "resolved": true}
+{"problem_id": 4409, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 7381.2, "source": "tool", "status": "failed", "passed": 4, "n_tests": 7, "resolved": false}
+{"problem_id": 4410, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 861.2, "source": "tool", "status": "resolved", "passed": 7, "n_tests": 7, "resolved": true}
+{"problem_id": 4412, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1191.2, "source": "tool", "status": "resolved", "passed": 7, "n_tests": 7, "resolved": true}
+{"problem_id": 4413, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 890.4, "source": "tool", "status": "resolved", "passed": 7, "n_tests": 7, "resolved": true}
+{"problem_id": 4418, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 730.5, "source": "tool", "status": "failed", "passed": 6, "n_tests": 7, "resolved": false}
+{"problem_id": 4429, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3617.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4432, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3590.6, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4435, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 2512.7, "source": "tool", "status": "resolved", "passed": 6, "n_tests": 6, "resolved": true}
+{"problem_id": 4455, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 901.7, "source": "tool", "status": "resolved", "passed": 5, "n_tests": 5, "resolved": true}
+{"problem_id": 4459, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 553.1, "source": "tool", "status": "resolved", "passed": 5, "n_tests": 5, "resolved": true}
+{"problem_id": 4465, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 221.3, "source": "tool", "status": "resolved", "passed": 5, "n_tests": 5, "resolved": true}
+{"problem_id": 4472, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3529.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4486, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 2898.1, "source": "tool", "status": "resolved", "passed": 4, "n_tests": 4, "resolved": true}
+{"problem_id": 4491, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3997.8, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4496, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 205.6, "source": "tool", "status": "resolved", "passed": 4, "n_tests": 4, "resolved": true}
+{"problem_id": 4497, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 455.5, "source": "tool", "status": "resolved", "passed": 4, "n_tests": 4, "resolved": true}
+{"problem_id": 4500, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 190.7, "source": "tool", "status": "resolved", "passed": 4, "n_tests": 4, "resolved": true}
+{"problem_id": 4506, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 352.4, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4513, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4101.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4525, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 2537.8, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4528, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 244.4, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4533, "difficulty": "introductory", "mode": "call", "run_status": "done", "seconds": 455.9, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4539, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 230.1, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4540, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4721.7, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4545, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 239.6, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4547, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 295.4, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4549, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4412.0, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4569, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1062.0, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4571, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 271.4, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4574, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4616.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4577, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 714.1, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4579, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 187.0, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4582, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4968.1, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4586, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 425.1, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4591, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 5677.5, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4593, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3840.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4594, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 446.4, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4598, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3823.7, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4602, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 350.4, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4606, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 191.6, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4608, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 532.4, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4617, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3922.5, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4619, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1314.4, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4622, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 218.4, "source": "tool", "status": "resolved", "passed": 3, "n_tests": 3, "resolved": true}
+{"problem_id": 4632, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4992.4, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4633, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4031.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4640, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3815.3, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4646, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 770.3, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4648, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 988.4, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4651, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1388.3, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4657, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 933.2, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4663, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 4455.2, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4670, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 949.0, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4672, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 739.0, "source": "tool", "status": "failed", "passed": 1, "n_tests": 2, "resolved": false}
+{"problem_id": 4674, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 637.7, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4677, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 522.6, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4685, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 462.8, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4691, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 444.4, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4692, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 412.0, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4693, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 279.3, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4694, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 249.6, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4696, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 225.5, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4702, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 1981.8, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4703, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 3507.4, "source": null, "status": "no_solution", "resolved": false}
+{"problem_id": 4704, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 443.5, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4708, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 273.4, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4712, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 382.6, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4713, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 219.1, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4716, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 157.9, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4717, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 96.7, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4718, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 308.0, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4720, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 250.4, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4723, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 918.3, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}
+{"problem_id": 4724, "difficulty": "introductory", "mode": "stdio", "run_status": "done", "seconds": 219.8, "source": "tool", "status": "resolved", "passed": 2, "n_tests": 2, "resolved": true}

@@ -1,0 +1,18 @@
+{
+  "episodes": 4431,
+  "verdicts": {
+    "pass": 4003,
+    "no_solution": 91,
+    "wrong": 281,
+    "timeout": 14,
+    "error": 42
+  },
+  "run_status": {
+    "done": 4408,
+    "exit_1": 23
+  },
+  "tampered": 0,
+  "problems": 4431,
+  "problems_with_any_pass": 4003,
+  "episode_pass_rate": 0.903
+}

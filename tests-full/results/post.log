@@ -1,0 +1,174 @@
++ T=/home/long/apps-train-tests
++ cd /home/long/apps-train-tests
++ mkdir -p verify sft
++ cd verify
++ PATH=/usr/sbin:/usr/local/bin:/usr/bin:/bin:/usr/games
++ SANDBOX_RW=/home/long/apps-train-tests/verify
++ SANDBOX_RO=/home/long/apps-train-tests/runs:/home/long/apps-train-tests/prepared:/home/long/apps-train-tests/workspaces:/home/long/apps-train-tests/scripts
++ ../scripts/sandbox.sh python3 -I /home/long/apps-train-tests/scripts/verify_runs.py --runs /home/long/apps-train-tests/runs --out /home/long/apps-train-tests/verify --hidden /home/long/apps-train-tests/prepared/hidden_tests.jsonl --workspaces /home/long/apps-train-tests/workspaces --workers 16
+4431 episodes, 4431 to verify
+{
+  "episodes": 4431,
+  "verdicts": {
+    "pass": 4003,
+    "no_solution": 91,
+    "wrong": 281,
+    "timeout": 14,
+    "error": 42
+  },
+  "run_status": {
+    "done": 4408,
+    "exit_1": 23
+  },
+  "tampered": 0,
+  "problems": 4431,
+  "problems_with_any_pass": 4003,
+  "episode_pass_rate": 0.903
+}
++ python3 -I scripts/build_sft.py --runs runs --verify verify --out sft --problems prepared/problems.jsonl --proxy-logs runtime/proxy-logs
+{
+  "counts": {
+    "episodes": 4431,
+    "episodes_with_tool_errors": 493,
+    "skip_no_final_answer": 5,
+    "skip_run_status": 9,
+    "skip_verdict_error": 42,
+    "skip_verdict_no_solution": 91,
+    "skip_verdict_timeout": 14,
+    "skip_verdict_wrong": 281
+  },
+  "records": 3989,
+  "problems": 3989,
+  "records_with_2plus_tool_calls": 3986,
+  "records_that_ran_tests": 3970,
+  "records_with_tool_errors_removed": 492,
+  "by_difficulty": {
+    "interview": 1554,
+    "competition": 234,
+    "introductory": 2201
+  },
+  "weak_verification_records": 1863,
+  "settings": {
+    "runs": "runs",
+    "verify": "verify",
+    "out": "sft",
+    "problems": "prepared/problems.jsonl",
+    "proxy_logs": "runtime/proxy-logs",
+    "system_prompt": "/home/long/apps-train-tests/configs/student_system_prompt.txt",
+    "max_per_problem": "2",
+    "tool_out_chars": "4000",
+    "tool_errors": "drop-steps",
+    "allow_weak": "True",
+    "reasoning": "keep"
+  }
+}
++ python3 -I scripts/build_qa_reasoning.py --traj sft/trajectory_train.jsonl --runs runs --problems prepared/problems.jsonl --out-qa sft/qa_train.jsonl --out-reasoning sft/reasoning_train.jsonl
+<unknown>:3: SyntaxWarning: invalid escape sequence '\p'
+qa_train.jsonl {
+ "records": 3989,
+ "problems": 3989,
+ "by_difficulty": {
+  "interview": 1554,
+  "competition": 234,
+  "introductory": 2201
+ },
+ "by_mode": {
+  "stdio": 1477,
+  "call": 2512
+ },
+ "weak_verification_records": 1863,
+ "counts": {
+  "qa": 3989,
+  "reasoning": 3932,
+  "reasoning_from_write_step": 3828,
+  "reasoning_from_pre_steps": 104,
+  "reasoning_skip_no_reasoning": 57
+ },
+ "source_trajectory": "sft/trajectory_train.jsonl",
+ "source_sha256": "99bc1f4a7523110f6f912de77259977d29f7b2619dcf2620602742c2f832a5a2"
+}
+reasoning_train.jsonl {
+ "records": 3932,
+ "problems": 3932,
+ "by_difficulty": {
+  "interview": 1542,
+  "competition": 234,
+  "introductory": 2156
+ },
+ "by_mode": {
+  "stdio": 1470,
+  "call": 2462
+ },
+ "weak_verification_records": 1843,
+ "counts": {
+  "qa": 3989,
+  "reasoning": 3932,
+  "reasoning_from_write_step": 3828,
+  "reasoning_from_pre_steps": 104,
+  "reasoning_skip_no_reasoning": 57
+ },
+ "source_trajectory": "sft/trajectory_train.jsonl",
+ "source_sha256": "99bc1f4a7523110f6f912de77259977d29f7b2619dcf2620602742c2f832a5a2"
+}
++ cat verify/summary.json sft/summary.json
+{
+  "episodes": 4431,
+  "verdicts": {
+    "pass": 4003,
+    "no_solution": 91,
+    "wrong": 281,
+    "timeout": 14,
+    "error": 42
+  },
+  "run_status": {
+    "done": 4408,
+    "exit_1": 23
+  },
+  "tampered": 0,
+  "problems": 4431,
+  "problems_with_any_pass": 4003,
+  "episode_pass_rate": 0.903
+}{
+  "counts": {
+    "episodes": 4431,
+    "episodes_with_tool_errors": 493,
+    "skip_no_final_answer": 5,
+    "skip_run_status": 9,
+    "skip_verdict_error": 42,
+    "skip_verdict_no_solution": 91,
+    "skip_verdict_timeout": 14,
+    "skip_verdict_wrong": 281
+  },
+  "records": 3989,
+  "problems": 3989,
+  "records_with_2plus_tool_calls": 3986,
+  "records_that_ran_tests": 3970,
+  "records_with_tool_errors_removed": 492,
+  "by_difficulty": {
+    "interview": 1554,
+    "competition": 234,
+    "introductory": 2201
+  },
+  "weak_verification_records": 1863,
+  "settings": {
+    "runs": "runs",
+    "verify": "verify",
+    "out": "sft",
+    "problems": "prepared/problems.jsonl",
+    "proxy_logs": "runtime/proxy-logs",
+    "system_prompt": "/home/long/apps-train-tests/configs/student_system_prompt.txt",
+    "max_per_problem": "2",
+    "tool_out_chars": "4000",
+    "tool_errors": "drop-steps",
+    "allow_weak": "True",
+    "reasoning": "keep"
+  }
+}+ wc -l sft/qa_train.jsonl sft/reasoning_train.jsonl sft/trajectory_train.jsonl
+       0 sft/qa_train.jsonl
+wc: sft/qa_train.jsonl: Is a directory
+       0 sft/reasoning_train.jsonl
+wc: sft/reasoning_train.jsonl: Is a directory
+    3989 sft/trajectory_train.jsonl
+    3989 total
++ echo POST DONE
+POST DONE

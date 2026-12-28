@@ -3,7 +3,7 @@ import functools, hashlib, json, os, re, shutil, signal, socket, sqlite3, subpro
 from datetime import datetime, timezone
 from pathlib import Path
 
-from settings import (OC_MODEL, EVALUATING, FORCE_CUDA, GROUPS, MODEL, MODELS, OC_CACHE, OC_TMPDIR, OPENCODE, PORT, SYSTEM, TOOL_NAMES,
+from settings import (OC_MODEL, EVALUATING, FORCE_CUDA, GROUPS, MODEL, MODELS, OC_CACHE, OC_TMPDIR, OPENCODE, PLUGIN, PORT, SANDBOX, SYSTEM, TOOL_NAMES,
                       global_config, make_prompt)
 
 
@@ -174,6 +174,10 @@ def run_session(ws, server, stop, steps=None):
         env["APPS_TOOLS"] = ",".join(TOOL_NAMES)
     cmd = [str(OPENCODE), "run", "--standalone", "--format", "json", "--title", ws.name,
            "--model", OC_MODEL, prompt]
+    if SANDBOX:  # the session sees its workspace, opencode's own files and the system directories, nothing else
+        env["SANDBOX_RW"] = ":".join([str(ws), home, str(OC_CACHE)])
+        env["SANDBOX_RO"] = ":".join([str(OPENCODE), str(PLUGIN), str(ws.parent / "opencode.json")])
+        cmd = [str(SANDBOX), *cmd]
     start, t0, killed = now(), time.monotonic(), False
     try:
         # gpu003 full run: one attempt, no retries, no time limit.
@@ -224,6 +228,9 @@ def run_session(ws, server, stop, steps=None):
         "model_calls": len(calls), "snapshots": len(snaps),
         "tools": sorted({t["function"]["name"] for s in snaps for t in s["tools"]}),  # every tool sent in the session
         "output_tokens": session["info"]["tokens"]["output"] if session else None,
+        # OpenCode adds every CLAUDE.md / AGENTS.md it finds above the workspace to the system prompt (it did so
+        # with ~/apps-train/CLAUDE.md in the unsandboxed tool pilots of 2026-12-09/10); run_queue halts on it
+        "instruction_files": re.findall(r"Instructions from: (.*)", system),
         "cap_hits": sum(m.get("finish") == "length" for m in calls),  # model calls cut at the output limit
         "trajectory_sha": trajectory_sha(session) if session else None,
         "workspace_root": root.group(1).strip() if root else None}

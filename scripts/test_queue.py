@@ -51,4 +51,8 @@ assert o("cat ../train_0002/solution.py; ls ~ /home/long/x") == ["../train_0002/
 assert o("python3 - <<'PY'\nprint(7//2, 1 / 2, a/b)\nPY") == []
 assert o("/usr/bin/python3 ./solution.py && cd ..") == [".."]
 assert o("echo 1 | python3 solution.py>/tmp/out") == ["/tmp/out"]
+from build_dataset import NETWORK
+assert all(NETWORK.search(c) for c in ("curl -s x.org", "pip install numpy", "python3 -c 'import urllib.request'",
+                                       "cat https://a.b/c"))
+assert not NETWORK.search("python3 solution.py << EOF\n3\n1 2 3\nEOF")
 print("ok")

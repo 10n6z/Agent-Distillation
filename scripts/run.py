@@ -1,6 +1,6 @@
 """APPS train run on gpu004: opencode + gpt-oss-120b, two Ollama servers (GPUs 0,1 and 2,3), continuous queue.
-Layout as gpu003 ~/Agent-Distillation. APPS_RUN=full (plan 1, default), seq (plan 2), tools50 or tools-smoke (six tools, a sample), see settings.py;
-<run dir> is full/, full-seq/, tools50/ or tools-smoke/.
+Layout as gpu003 ~/Agent-Distillation. APPS_RUN=full (plan 1, default), seq (plan 2), or a tool run (six tools: tools50, tools-smoke, tools50-test,
+tools50-box, box-smoke, tools-full), see settings.py; <run dir> is settings.FULL.
 
     python3 scripts/run.py setup     # once: private Ollama store, full/problems from raw_dataset/APPS/train
     python3 scripts/run.py slots     # optional slot test: 2,4,6,8 slots per server -> <run dir>/slots.json
@@ -20,7 +20,7 @@ import argparse, hashlib, json, queue, random, shutil, subprocess, sys, threadin
 from pathlib import Path
 
 from harness import now, opencode_version, run_session, sh, start_servers
-from settings import (EFFORT, OC_MODEL, EVALUATING, FORCE_CUDA, FULL, GROUPS, RAN_IN, RUN, SAMPLE, SLOTS, SPLIT, STEPS, STUCK_S, SYSTEM, THINK, TOOL_NAMES, WORKSPACES, OPENCODE, HERE, HOME, LOOP_FLAG_TOKENS, MIN_FREE_GB, MODEL, MODELFILE, MODELS,
+from settings import (EFFORT, OC_MODEL, EVALUATING, FORCE_CUDA, FULL, GROUPS, RAN_IN, RUN, ONLY, SAMPLE, SANDBOX, SLOTS, SPLIT, STEPS, STUCK_S, SYSTEM, THINK, TOOL_NAMES, WORKSPACES, OPENCODE, HERE, HOME, LOOP_FLAG_TOKENS, MIN_FREE_GB, MODEL, MODELFILE, MODELS,
                       PARAMS, PLUGIN, PROBLEMS, RAW, ROOT, SHARED_MODELS, TEMPLATE, SLOT_CANDIDATES, SLOT_TEST_S, SLOT_TIE, SLOT_WARMUP_S,
                       WORKSPACE_CONFIG)
 
@@ -41,6 +41,8 @@ def train_problems():
     probs = sorted(PROBLEMS.glob(f"{SPLIT}_*"))
     if SAMPLE:
         probs = random.Random(SAMPLE[1]).sample(probs, SAMPLE[0])
+    if ONLY:
+        probs = [p for p in probs if p.name in ONLY]
     return sorted(probs, key=lambda d: (call_based(d), d.name))
 
 
@@ -81,7 +83,8 @@ def setup():
 def run_queue(servers, problems, ws_root, workers, seconds=None, steps=None, progress=None):
     """Run every problem dir (with question/question.txt) in ws_root/<name>, skipping finished ones.
     workers: {server index: worker threads}; each worker runs one session at a time on its server.
-    Stops after `seconds`, or halts if a server dies, /home runs low, opencode used a wrong workspace root, or
+    Stops after `seconds`, or halts if a server dies, /home runs low, opencode used a wrong workspace root, a CLAUDE.md or
+    AGENTS.md got into the system prompt, or
     (tool runs) the tools sent to the model are not exactly settings.TOOL_NAMES.
     Returns (summaries, halt reason or None)."""
     ws_root.mkdir(parents=True, exist_ok=True)
@@ -132,6 +135,10 @@ def run_queue(servers, problems, ws_root, workers, seconds=None, steps=None, pro
                 for f in ws.glob("session-*.json"):
                     f.unlink()
                 return halt(f"{ws.name}: workspace root is {s['workspace_root']!r}, expected {str(ws)!r}")
+            if s.get("instruction_files"):
+                for f in ws.glob("session-*.json"):
+                    f.unlink()
+                return halt(f"{ws.name}: the system prompt holds {s['instruction_files']}; remove these files")
             if TOOL_NAMES and s.get("tools") != sorted(TOOL_NAMES):
                 for f in ws.glob("session-*.json"):
                     f.unlink()
@@ -318,6 +325,9 @@ def config(n_slots=None):
         "workspaces": str(RAN_IN),  # where the sessions ran (the path the model saw), as gpu003 records it
         "runs": {"attempts": 1, "time_limit": None, "retries": None, "max_model_calls": STEPS or None},
         **({"tools": list(TOOL_NAMES)} if TOOL_NAMES else {}),
+        **({"sandbox": "scripts/sandbox.sh: own mount, PID and user namespaces per session; visible are the "
+                       "workspace, opencode's files and the system directories (read-only); network shared"}
+           if SANDBOX else {}),
         "grader": {"script": "scripts/evaluate.py", "timeout_s": 4.0, "memory_mb": 2048},
     }
     (FULL / "experiment_config.json").write_text(json.dumps(cfg, indent=2))

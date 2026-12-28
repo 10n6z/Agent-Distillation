@@ -8,6 +8,9 @@ APPS_RUN picks the run (default full):
   tools50      (agreed 2026-12-09) plan 1's servers and prompt, but the model gets six tools (TOOL_NAMES) and a cap
                of 50 model calls per session; 50 train problems drawn with seed 42.              -> tools50/
   tools-smoke  the same on 3 problems (seed 7), to check the tool list and the record fields.    -> tools-smoke/
+  tools50-test tools50 with prompt_tools.txt (one more line: run solution.py on the samples).     -> apps-eval/tools50-test/
+  tools50-box  tools50-test with every session inside sandbox.sh; box-smoke: its first 3 problems. -> apps-eval/tools50-box/
+  tools-full   (agreed 2026-12-10) the sandbox and the six tools with plan 1's prompt, all train problems. -> apps-eval/tools-full/
 Evaluation runs (agreed 2026-12-04), APPS test sample, one server, one slot, one after another -> EVAL/<run>/:
   qa, r, t, teacher, baseline (Qwen3-1.7B), coder{1.5b,3b,7b}-{qa,r,t,baseline} (Qwen2.5-Coder)   (see EVAL_RUNS)
 """
@@ -28,6 +31,27 @@ RUNS = {  # groups: (CUDA devices, NUMA node or None for no CPU pinning), one Ol
 # sample: (problems drawn from the train problems, seed). tools: the model gets TOOL_NAMES instead of plan 1's list.
 for _name, _sample in (("tools50", (50, 42)), ("tools-smoke", (3, 7))):
     RUNS[_name] = {**RUNS["full"], "dir": _name, "sample": _sample, "tools": True, "steps": 50}
+RUNS["tools50"]["dir"] = "/gpt-lab/long/apps-eval/tools50"  # moved there by the user after the run
+# prompt: the run's prompt file (default prompt_noshell.txt). prompt_tools.txt adds gpu003's line that tells the
+# model to run solution.py on the samples (pilot agreed 2026-12-10: tools50 used the shell in 5 of 50 sessions).
+RUNS["tools50-test"] = {**RUNS["tools50"], "dir": "/gpt-lab/long/apps-eval/tools50-test", "prompt": "prompt_tools.txt"}
+# sandbox (user, 2026-12-10): every session runs through sandbox.sh and sees only its own workspace, so nothing is
+# forbidden inside it any more (external_directory: allow). box-smoke: the first 3 problems of the same draw.
+RUNS["tools50-box"] = {**RUNS["tools50-test"], "dir": "/gpt-lab/long/apps-eval/tools50-box", "sandbox": True}
+# The sandbox with plan 1's prompt, on 20 problems (user, 2026-12-10: pilots of 20). tools50-box was stopped after
+# 36 sessions; these are the first 20 of the draw that it had finished (14 stdin, 6 call-based).
+RUNS["tools20-box-plain"] = {**RUNS["tools50-box"], "dir": "/gpt-lab/long/apps-eval/tools20-box-plain",
+                             "prompt": "prompt_noshell.txt",
+                             "only": [f"train_{i:04d}" for i in (53, 205, 218, 245, 261, 713, 768, 840, 913, 1144, 1308,
+                                                                 1629, 2102, 2139, 2216, 2317, 2565, 2588, 2590, 3102)]}
+RUNS["box-smoke"] = {**RUNS["tools50-box"], "dir": "/gpt-lab/long/apps-eval/box-smoke", "sample": (3, 42)}
+# tools-full (user, 2026-12-10): the sandbox and the six tools with plan 1's prompt. A first start with
+# prompt_tools.txt was stopped after 49 sessions (kept in apps-eval/tools-testline-partial): 29% of them failed with
+# "OpenAI Chat stream ended without finish_reason". Cause: when the model tests with a heredoc it writes the shell
+# arguments as {"command":"python3 - << 'PY' ... PY"]} - the closing bracket of the list form it was trained on - so
+# Ollama cannot parse the tool call and ends the reply without a finish reason; every retry repeats it.
+RUNS["tools-full"] = {**RUNS["tools50-box"], "dir": "/gpt-lab/long/apps-eval/tools-full", "sample": None,
+                      "prompt": "prompt_noshell.txt"}
 
 # --- evaluation of the students and the teacher --------------------------------------------------------
 EVAL = Path("/gpt-lab/long/apps-eval")           # problems/, one dir per run, the Qwen3 Ollama store
@@ -97,7 +121,7 @@ LOOP_FLAG_TOKENS = 50_000         # flag sessions with more output tokens in the
 # --- the run's prompt and model parameters live in files, as on gpu003 -------------------------------
 # prompt_noshell.txt (agreed 2026-11-28) differs from gpu003's: the stdin line is reworded, the function-task line is
 # new (call-based problems are graded through stdin as JSON lines), and "Stop once solution.py is written." is gone.
-PROMPT_FILE = ROOT / "prompt_noshell.txt"
+PROMPT_FILE = ROOT / RUNS[RUN].get("prompt", "prompt_noshell.txt")
 # gpt-oss: gpu003's with temperature 0. Qwen: Aidul's parameters, but num_predict 8192 where his is 4096 (user,
 # 2026-12-08). The longest answer in his training data is 6,412 tokens. OpenCode reserves the output limit inside
 # the context window, so a higher limit also moves the point where it compacts a long session.
@@ -107,6 +131,8 @@ PARAMS = {k: (float(v) if "." in v else int(v)) for k, v in
           (l.split()[1:3] for l in MODELFILE.read_text().splitlines() if l.startswith("PARAMETER "))}
 PLUGIN = HERE / "opencode-plugin" / "capture-tool-schemas"  # gpu003's: drops CLAUDE.md, pins the date, captures
 SAMPLE = RUNS[RUN].get("sample")
+ONLY = RUNS[RUN].get("only")  # a list of problem names: the run takes only these from its sample
+SANDBOX = HERE / "sandbox.sh" if RUNS[RUN].get("sandbox") else None  # see sandbox.sh for what a session sees
 # Tool runs: the six tools the model gets (user, 2026-12-09). `shell` is OpenCode 2.3.2's name for the bash tool;
 # its permission is still called bash, and write + edit share the edit permission. The permissions alone leave
 # `skill` and `opencode_worktree_remove` in the request, so the capture plugin drops every other tool (APPS_TOOLS).
@@ -115,7 +141,8 @@ TOOL_NAMES = ("shell", "read", "write", "edit", "glob", "grep") if RUNS[RUN].get
 WORKSPACE_CONFIG = {"$schema": "https://opencode.ai/config.json",  # tools + system prompt into opencode's DB
                     "permission": {"*": "deny", "edit": "allow",
                                    **({p: "allow" for p in ("bash", "read", "glob", "grep")} if TOOL_NAMES else {}),
-                                   "external_directory": "deny"},
+                                   # under "*": "deny" the entry cannot just be left out: it would stay denied
+                                   "external_directory": "allow" if SANDBOX else "deny"},
                     "plugin": [str(PLUGIN)]}
 # Cap on the model calls of one opencode session (OpenCode agent `steps`): APPS_STEPS, else the run's own (tool
 # runs: 50), else none. At the cap OpenCode tells the model that tools are disabled and takes one last text answer.

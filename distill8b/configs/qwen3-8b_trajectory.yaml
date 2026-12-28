@@ -1,0 +1,27 @@
+# distill8b (2026-12-25): Qwen3-8B student, same recipe for all three formats (user decision Q15).
+# Data: Aidul's round-2 SFT files (gpt-oss-120b in OpenCode 1.19.6, bash + public tests), copied unchanged.
+method: trajectory
+model_id: Qwen/Qwen3-8B
+model_revision: b968826d9c46dd6066d109eabc6255188de91218
+data_path: data/opencode_trajectory_train.jsonl
+output_dir: outputs/trajectory
+max_length: 32768
+oversize_policy: error
+# Method B: also train on the teacher reasoning (<think>) of every trajectory step.
+supervise_reasoning: true
+training:
+  seed: 42
+  epochs: 2
+  batch_size: 1
+  gradient_accumulation: 16
+  learning_rate: 0.0001
+  warmup_ratio: 0.03
+  scheduler: cosine
+  weight_decay: 0.01
+  logging_steps: 10
+  save_steps: 100
+lora:
+  r: 64
+  alpha: 128
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]

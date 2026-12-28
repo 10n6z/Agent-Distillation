@@ -123,10 +123,15 @@ def plugin_snapshots(session_id, ws=None):
     return sorted(snaps, key=lambda x: x["request_index"])
 
 
+# ponytail: a scan of the command text only (the sandbox leaves the network open); block it in sandbox.sh if a
+# run shows sessions that fetch solutions.
+NETWORK = re.compile(r"\b(curl|wget|pip3?|git|ssh|scp|nc|urllib|requests|socket|http\.client)\b|https?://")
+
+
 def outside_paths(command):
     """Paths in a shell command that start at /, ~ or .. (system programs and /dev left out).
-    ponytail: a scan of the command text only; a path that a script builds at run time is not seen. A sandbox
-    is the upgrade if tool runs grow beyond a pilot."""
+    ponytail: a scan of the command text only; a path that a script builds at run time is not seen. Runs with
+    settings.SANDBOX do not depend on it: there the other paths do not exist."""
     out = []
     for tok in re.split(r"""[\s'"=<>|;&()`]+""", command):
         if (re.match(r"(/[\w.]|~(/|$)|\.\.(/|$))", tok) and not tok.startswith(("/dev/", "/usr/", "/bin/"))
@@ -165,6 +170,10 @@ def isolation_events(raw, ws):
                     events.append({"tool_call_id": p["id"], "name": p["name"], "reason": "path outside workspace",
                                    "path": v, "status": st.get("status")})
             if p["name"] == "shell" and isinstance(args.get("command"), str):
+                if NETWORK.search(args["command"]):
+                    events.append({"tool_call_id": p["id"], "name": p["name"], "status": st.get("status"),
+                                   "reason": "shell command names a network tool or URL",
+                                   "match": NETWORK.search(args["command"]).group(0)})
                 for v in outside_paths(args["command"]):
                     if not inside(os.path.expanduser(v), ws):
                         events.append({"tool_call_id": p["id"], "name": p["name"], "status": st.get("status"),

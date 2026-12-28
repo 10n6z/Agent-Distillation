@@ -6,6 +6,8 @@ gpt-oss-120b (Ollama) inside the opencode agent harness on APPS, in two parts:
   The code is here; the collected data is not in this repository.
 - **Evaluation**: the distilled Qwen3-1.7B and Qwen2.5-Coder students, their untuned baselines and the teacher on
   the same 500 APPS test problems. Summary in [Results](#results-2026-12-09), files in `results/`.
+- **Qwen3-8B** (2026-12-28): untuned 49.0%, best distilled student (trajectory) 42.8% on the same 500 problems.
+  See `distill8b/README.md`.
 
 | Path | Content |
 |---|---|
@@ -13,6 +15,8 @@ gpt-oss-120b (Ollama) inside the opencode agent harness on APPS, in two parts:
 | `reports/` | gpu003 vs gpu004 comparison of the train run |
 | `results/` | evaluation report and per-run results (compressed) |
 | `archive/qwen3-8b-pilot/` | the earlier Qwen3-8B pilot, unchanged |
+| `distill8b/` | Qwen3-8B students (QA / R / T) trained and evaluated in OpenCode with vLLM (2026-12-28): report in `distill8b/README.md` |
+| `tests-full/` | teacher run on gpu003 in which gpt-oss-120b runs the public tests in a sandbox (2026-12-27) |
 
 ## APPS train run on gpu004
 

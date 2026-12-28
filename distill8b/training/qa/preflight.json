@@ -1,0 +1,38 @@
+{
+  "examples_over_limit": [],
+  "has_validation_set": false,
+  "mask_probe": {
+    "probe_passed": true,
+    "reasoning_supervised": false,
+    "supervised_tokens": 15
+  },
+  "max_length": 32768,
+  "method": "qa",
+  "model": "Qwen/Qwen3-8B",
+  "model_revision_requested": "b968826d9c46dd6066d109eabc6255188de91218",
+  "over_limit": 0,
+  "oversize_policy": "error",
+  "retained": 4774,
+  "seen": 4774,
+  "source": "/gpt-lab/long/distill8b/data/opencode_qa_train.jsonl",
+  "supervise_reasoning": false,
+  "supervised_tokens_all": {
+    "max": 1728,
+    "mean": 241.25,
+    "min": 15,
+    "p50": 204,
+    "p90": 411,
+    "p95": 513,
+    "p99": 766
+  },
+  "tokenizer_commit": null,
+  "tokens_all": {
+    "max": 13911,
+    "mean": 669.92,
+    "min": 170,
+    "p50": 589,
+    "p90": 1057,
+    "p95": 1240,
+    "p99": 1904
+  }
+}
