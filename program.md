@@ -15,7 +15,7 @@ When a round is started:
 2. **Refresh the repository**: fetch it so you read the current `origin/main`.
 3. **Read the in-scope files** (read only). They are the record you build every idea on:
    - `CLAUDE.md`: the project goal, the three distillation formats, and the run rules. Do not modify.
-   - `README.md`: the full account of runs, settings and results.
+   - `status.md`: the full account of runs, settings and results.
    - `distill8b/README.md`: the Qwen3-8B students and why they lost to the untuned model.
    - `tests-full/README.md`: the gpu003 teacher run that executes the public tests.
    - Every results folder newer than those, plus the closed issues and merged PRs on

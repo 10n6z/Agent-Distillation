@@ -13,7 +13,7 @@ base model on the same problems:
 - **Trajectory (T)**: the whole OpenCode session as a tool-calling conversation; target = assistant turns (tool
   calls + final text), tool outputs masked.
 
-`README.md` is the full account of runs, settings and results. Read it before changing the pipeline.
+`status.md` is the full account of runs, settings and results. Read it before changing the pipeline.
 
 ## Layout
 
@@ -35,7 +35,7 @@ Datasets (`dataset.json.gz`, SFT files) are not in this repository.
   above a session's workspace to its system prompt, which changes the prompt and spoils the dataset. Do not sync
   this file to the run host; sync `scripts/`, `ollama/` and `prompt_noshell.txt` only.
 - **System prompt reproducibility.** The teacher's system prompt must stay byte-identical across runs: sessions run
-  in the original workspace path, `TMPDIR` and the date are pinned (see `README.md`, "Settings").
+  in the original workspace path, `TMPDIR` and the date are pinned (see `status.md`, "Settings").
 - **Evaluation matches training.** Evaluation prompt, user message and tool list must equal the student's training
   data. Qwen3 thinking follows the training format: off for QA and T, on for R.
 - **Results are records.** Do not edit files under `results/`, `reports/`, `archive/` or the per-run `results/`
