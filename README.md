@@ -31,6 +31,7 @@ Sources: `results/REPORT.md` and `distill8b/README.md`.
 | `results/` | evaluation report and per-run results (compressed) |
 | `archive/qwen3-8b-pilot/` | the earlier Qwen3-8B pilot, unchanged |
 | `distill8b/` | Qwen3-8B students (QA / R / T) trained and evaluated in OpenCode with vLLM (2026-12-28) |
+| `retrain-t/` | Qwen3-8B trajectory student retrained on the `tests-full` teacher data (issue #2) |
 | `program.md` | standing program for the research agent that proposes and rates new ideas |
 | `tests-full/` | teacher run on gpu003 in which gpt-oss-120b runs the public tests in a sandbox (2026-12-27) |
 
