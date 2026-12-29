@@ -11,7 +11,7 @@ VPORT=18300 SPORT=18380
 GPUS=${GPUS:-3}
 cd $B
 until grep -q "TRAIN DONE" logs/train-t.log 2>/dev/null; do
-  grep -q "FAILED" logs/train-t.log && { echo "$(date -Is) training FAILED, not evaluating"; exit 1; }
+  grep -qE "SMOKE FAILED|TRAIN FAILED" logs/train-t.log && { echo "$(date -Is) training FAILED, not evaluating"; exit 1; }
   sleep 60
 done
 up() { for i in $(seq 1 90); do curl -s 127.0.0.1:$1/v1/models >/dev/null && return 0; sleep 10; done; return 1; }
