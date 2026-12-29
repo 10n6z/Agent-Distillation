@@ -40,7 +40,9 @@ cut out) and tool list are the same, so the `distill8b` evaluation harness match
   (`scripts/setup_harness.sh`): OpenCode 1.19.6 in one Docker container per session, tools read / write / edit /
   bash, no wall clock or step limit, context 65,536 (YaRN), compaction off, vLLM 0.36.0 at temperature 0 and seed 42
   behind the shim that renders the training chat template, thinking on. The adapter is served under the same model
-  name as the earlier T student, so every request is rendered the same way. One L40S, 12 sessions at a time.
+  name as the earlier T student, so every request is rendered the same way. 12 sessions per L40S: GPU 3 alone for
+  the first 59 sessions, then all 4 GPUs of gpu004 once the other experiments had stopped (`scripts/widen_t.sh`, as
+  the earlier T evaluation was widened; sessions in flight were rerun from the start, finished ones kept).
 - Grading: strict, public + hidden tests, `evaluate.py` via `grade500.py`, on the same 500 APPS test problems.
   Paired exact McNemar against untuned Qwen3-8B and against the earlier T student (`analysis/report_stats.py`).
 
