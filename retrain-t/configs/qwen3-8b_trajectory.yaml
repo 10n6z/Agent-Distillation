@@ -1,0 +1,27 @@
+# retrain-t (2026-12-28): distill8b T recipe unchanged; only the data differs.
+# Data: tests-full trajectory SFT set (gpt-oss-120b in OpenCode 1.19.6 on gpu003, ran the public tests), 3,989 records.
+method: trajectory
+model_id: Qwen/Qwen3-8B
+model_revision: b968826d9c46dd6066d109eabc6255188de91218
+data_path: /gpt-lab/long/retrain-t/data/trajectory_train.jsonl
+output_dir: /gpt-lab/long/retrain-t/outputs/trajectory
+max_length: 32768
+oversize_policy: skip  # the only change: 1 of 3,989 records is 37,129 tokens (> max_length); it is dropped
+# Method B: also train on the teacher reasoning (<think>) of every trajectory step.
+supervise_reasoning: true
+training:
+  seed: 42
+  epochs: 2
+  batch_size: 1
+  gradient_accumulation: 16
+  learning_rate: 0.0001
+  warmup_ratio: 0.03
+  scheduler: cosine
+  weight_decay: 0.01
+  logging_steps: 10
+  save_steps: 100
+lora:
+  r: 64
+  alpha: 128
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]

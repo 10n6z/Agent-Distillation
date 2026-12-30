@@ -107,7 +107,8 @@ train problems:
 | timeout | 14 |
 
 No session tampered with the tests. SFT sets built from the passing sessions: trajectory 3,989 (3,970 of them ran
-the tests), QA 3,989, reasoning 3,932. Not yet used for training.
+the tests), QA 3,989, reasoning 3,932. The trajectory set trains the `retrain-t/` student (Next options, item 2);
+QA and reasoning are not yet used for training.
 
 ## Next options
 
@@ -115,7 +116,8 @@ the tests), QA 3,989, reasoning 3,932. Not yet used for training.
    own sessions that pass the hidden tests. It keeps its own reasoning style and test-and-fix loop, the two things
    that make the untuned model strong.
 2. **Retrain T on the Track B data.** 3,989 sessions in which the teacher almost always runs the tests. Still the
-   teacher's short thinking style, so the gain is uncertain.
+   teacher's short thinking style, so the gain is uncertain. Done: no gain (202/500, 40.4%); see
+   [`retrain-t/README.md`](../retrain-t/README.md).
 3. **RL on the untuned model.** Reward: passing the tests, inside OpenCode. Likely the largest gain and the most work.
 
 ## Files

@@ -1,0 +1,155 @@
+{
+ "base": {
+  "resolved": 245,
+  "n": 500,
+  "by_difficulty": {
+   "interview": [
+    83,
+    167
+   ],
+   "competition": [
+    45,
+    166
+   ],
+   "introductory": [
+    117,
+    167
+   ]
+  },
+  "source": {
+   "tool": 316,
+   "None": 183,
+   "chat": 1
+  },
+  "status": {
+   "resolved": 245,
+   "no_solution": 183,
+   "failed": 72
+  },
+  "answered": 317,
+  "precision": 0.773,
+  "session_seconds_median": 3468,
+  "session_seconds_max": 42052,
+  "sessions_ran_run_tests": [
+   294,
+   500
+  ],
+  "shim": {
+   "requests": 5723,
+   "status": {
+    "ok": 5505,
+    "truncated_think": 215,
+    "bad_tool_call": 3
+   },
+   "median_gen_tokens_per_turn": 293,
+   "max_prompt_tokens": 65652
+  }
+ },
+ "t": {
+  "resolved": 214,
+  "n": 500,
+  "by_difficulty": {
+   "interview": [
+    66,
+    167
+   ],
+   "competition": [
+    36,
+    166
+   ],
+   "introductory": [
+    112,
+    167
+   ]
+  },
+  "source": {
+   "tool": 388,
+   "None": 111,
+   "chat": 1
+  },
+  "status": {
+   "failed": 175,
+   "no_solution": 111,
+   "resolved": 214
+  },
+  "answered": 389,
+  "precision": 0.55,
+  "session_seconds_median": 3495,
+  "session_seconds_max": 65057,
+  "sessions_ran_run_tests": [
+   389,
+   500
+  ],
+  "vs_base": {
+   "ref_only": 73,
+   "student_only": 42,
+   "mcnemar_exact_p": 0.0049281538522553126
+  },
+  "shim": {
+   "requests": 9185,
+   "status": {
+    "ok": 8980,
+    "truncated_think": 188,
+    "bad_tool_call": 17
+   },
+   "median_gen_tokens_per_turn": 134,
+   "max_prompt_tokens": 66396
+  }
+ },
+ "t-tf": {
+  "resolved": 202,
+  "n": 500,
+  "by_difficulty": {
+   "interview": [
+    67,
+    167
+   ],
+   "competition": [
+    27,
+    166
+   ],
+   "introductory": [
+    108,
+    167
+   ]
+  },
+  "source": {
+   "tool": 377,
+   "None": 121,
+   "chat": 2
+  },
+  "status": {
+   "failed": 177,
+   "resolved": 202,
+   "no_solution": 121
+  },
+  "answered": 379,
+  "precision": 0.533,
+  "session_seconds_median": 5245,
+  "session_seconds_max": 82527,
+  "sessions_ran_run_tests": [
+   377,
+   500
+  ],
+  "vs_base": {
+   "ref_only": 83,
+   "student_only": 40,
+   "mcnemar_exact_p": 0.0001319598471893272
+  },
+  "vs_t": {
+   "ref_only": 51,
+   "student_only": 39,
+   "mcnemar_exact_p": 0.24610644971627793
+  },
+  "shim": {
+   "requests": 9588,
+   "status": {
+    "ok": 9363,
+    "truncated_think": 204,
+    "bad_tool_call": 21
+   },
+   "median_gen_tokens_per_turn": 63,
+   "max_prompt_tokens": 67242
+  }
+ }
+}

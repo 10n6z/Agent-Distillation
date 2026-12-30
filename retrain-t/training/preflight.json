@@ -1,0 +1,43 @@
+{
+  "examples_over_limit": [
+    {
+      "line": 1340,
+      "tokens": 37129
+    }
+  ],
+  "has_validation_set": false,
+  "mask_probe": {
+    "probe_passed": true,
+    "reasoning_supervised": true,
+    "supervised_tokens": 75
+  },
+  "max_length": 32768,
+  "method": "trajectory",
+  "model": "Qwen/Qwen3-8B",
+  "model_revision_requested": "b968826d9c46dd6066d109eabc6255188de91218",
+  "over_limit": 1,
+  "oversize_policy": "skip",
+  "retained": 3988,
+  "seen": 3989,
+  "source": "/gpt-lab/long/retrain-t/data/trajectory_train.jsonl",
+  "supervise_reasoning": true,
+  "supervised_tokens_all": {
+    "max": 27984,
+    "mean": 1595.27,
+    "min": 214,
+    "p50": 889,
+    "p90": 3440,
+    "p95": 4948,
+    "p99": 10780
+  },
+  "tokenizer_commit": null,
+  "tokens_all": {
+    "max": 37129,
+    "mean": 5247.7,
+    "min": 3257,
+    "p50": 4536,
+    "p90": 7440,
+    "p95": 9076,
+    "p99": 15339
+  }
+}
