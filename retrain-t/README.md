@@ -1,6 +1,6 @@
 # retrain-t: Qwen3-8B trajectory student retrained on the tests-full teacher data
 
-Date: 2026-12-28 to RESULT_DATE. Work folder: gpu004 `/gpt-lab/long/retrain-t`. Issue #2.
+Date: 2026-12-28 to 2026-12-30. Work folder: gpu004 `/gpt-lab/long/retrain-t`. Issue #2.
 
 Question: does the trajectory (T) student get better when its training sessions are the gpu003 `tests-full` teacher
 sessions, in which gpt-oss-120b almost always runs the public tests? Only the data changes; recipe, harness and
@@ -8,7 +8,41 @@ grader are those of `distill8b/`.
 
 ## Result
 
-RESULT_PENDING
+No gain. The new T student solves 202 of 500 (40.4%): significantly worse than untuned Qwen3-8B (245, 49.0%;
+exact McNemar p = 0.0001) and not significantly different from the earlier T student (214, 42.8%; p = 0.25). Data in
+which the teacher almost always runs the public tests did not close the gap to the untuned model.
+
+| Run | Resolved | Intro (167) | Interview (167) | Competition (166) |
+|---|---|---|---|---|
+| Qwen3-8B, untuned, thinking on | **245 (49.0%)** | 117 (70.1%) | 83 (49.7%) | 45 (27.1%) |
+| Earlier T student (`distill8b`), thinking on | 214 (42.8%) | 112 (67.1%) | 66 (39.5%) | 36 (21.7%) |
+| New T student (`tests-full` data), thinking on | 202 (40.4%) | 108 (64.7%) | 67 (40.1%) | 27 (16.3%) |
+
+Paired on the same 500 problems:
+
+| Comparison | Solved only by the reference | Solved only by the new T student | Exact McNemar p |
+|---|---|---|---|
+| vs untuned | 83 | 40 | 0.0001 |
+| vs earlier T | 51 | 39 | 0.25 |
+
+How the sessions ended:
+
+| Run | Resolved | Wrong | No solution | Solution came from (tool / chat / none) | Correct when it answered | Sessions that ran `run_tests.py` | Median generated tokens per turn | Session time median / max |
+|---|---|---|---|---|---|---|---|---|
+| Untuned | 245 | 72 | 183 | 316 / 1 / 183 | 77% | 294 | 293 | 58 min / 11.7 h |
+| Earlier T | 214 | 175 | 111 | 388 / 1 / 111 | 55% | 389 | 134 | 58 min / 18.1 h |
+| New T | 202 | 177 | 121 | 377 / 2 / 121 | 53% | 377 | 63 | 87 min / 22.9 h |
+
+What changed with the new data: the student still runs the public tests in most sessions (377 of 500), as the
+earlier T student did, so test use was not what it lacked. It thinks even less per turn (median 63 generated tokens
+vs 134 for the earlier T student and 293 untuned), and its answers are correct about as rarely (53% vs 55%, untuned
+77%). The losses are on competition problems (27 vs 36 earlier T, 45 untuned). This fits the reading in
+`distill8b/README.md`: training on the teacher's short reasoning pulls the student away from the longer reasoning
+of the RL-trained base model, and more test-running in the data does not make up for it. That is interpretation; it
+was not tested directly.
+
+The shim numbers of the new run also count the requests of the sessions that were stopped when the evaluation was
+moved from one GPU to four (see Setup) and then rerun.
 
 ## Data
 
@@ -50,7 +84,8 @@ cut out) and tool list are the same, so the `distill8b` evaluation harness match
 
 | Path | What |
 |---|---|
-| `results/grades.jsonl`, `results/report_stats.json` | Per-problem verdicts and the numbers in this report |
+| `results/grades.jsonl`, `results/grades_summary.json` | Per-problem verdicts and their summary |
+| `results/report_stats.json` | Numbers in this report (from `analysis/report_stats.py`; also covers untuned and earlier T) |
 | `training/` | `training_result.json`, `trainer_state.json`, `preflight.json` |
 | `configs/qwen3-8b_trajectory.yaml` | Training recipe |
 | `scripts/` | Harness setup, training, serving, evaluation and the unattended finish chain (`finish_t.sh`) |
